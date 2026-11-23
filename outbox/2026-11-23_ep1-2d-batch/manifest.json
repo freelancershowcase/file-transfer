@@ -1,0 +1,491 @@
+{
+  "name": "2026-11-23_ep1-2d-batch",
+  "source": "Claude",
+  "files": [
+    {
+      "path": "claude-assets/bag-sour-shock-cutout.png",
+      "bytes": 375664,
+      "sha256": "952ac330a86628144d89779f6f20f052f174cf9791a01b579ccddbdb609b0772"
+    },
+    {
+      "path": "claude-assets/bg-desert.png",
+      "bytes": 59347,
+      "sha256": "7985640b9f475352e7cc10b9024ecf1f9a7af713d4d378ff10de294c4816c074"
+    },
+    {
+      "path": "claude-assets/bg-desert.svg",
+      "bytes": 1004,
+      "sha256": "def1a26266ff53e54123444102b4948cfd8c6db8161477959fefbb7915040488"
+    },
+    {
+      "path": "claude-assets/bg-evidence-room.png",
+      "bytes": 93339,
+      "sha256": "b6a191a9aed8f6bccb0de3bc6aa352d6c903914fa4838dcf9abec3ecaef9ad6d"
+    },
+    {
+      "path": "claude-assets/bg-evidence-room.svg",
+      "bytes": 3189,
+      "sha256": "15fc52c6b6473fce274ac5ffa9e7a5dd5400939173a0a27f25e4b74f9e2a955d"
+    },
+    {
+      "path": "claude-assets/bubble-pip.png",
+      "bytes": 8639,
+      "sha256": "6c6828d91acd442dc5be60a01a195c1bd54b25f1f075a8fd2370da490aca1f8e"
+    },
+    {
+      "path": "claude-assets/bubble-pip.svg",
+      "bytes": 473,
+      "sha256": "beeff5c7c014e2afc4389846a2fbce06da27cd1da3b667b2184fcaee8b11ca1f"
+    },
+    {
+      "path": "claude-assets/bubble-zing.png",
+      "bytes": 8771,
+      "sha256": "c8be4ed41f8290102a6288c94c5cbaeb96cf03a1564ab568f76eca679ed2bde5"
+    },
+    {
+      "path": "claude-assets/bubble-zing.svg",
+      "bytes": 473,
+      "sha256": "5736ae43b0bdf2cc01db65e359a249c12e83fb5148bb3d2c84871dd75c0c30a7"
+    },
+    {
+      "path": "claude-assets/carrot-face.png",
+      "bytes": 2956,
+      "sha256": "be65e2123e4a31615dd35aeb0961e181071bed851f7fc0b23960d71452378ce5"
+    },
+    {
+      "path": "claude-assets/carrot-face.svg",
+      "bytes": 616,
+      "sha256": "3b21d4a196e564b7ed25744f1327e4a174e637b2f08dd554a01f474194abc2de"
+    },
+    {
+      "path": "claude-assets/carrot-name-tag.png",
+      "bytes": 9252,
+      "sha256": "fbc0eba7f76bc190699da17feb6b8cf34877f8949c61efa89b52e556b5ec3f25"
+    },
+    {
+      "path": "claude-assets/carrot-name-tag.svg",
+      "bytes": 548,
+      "sha256": "1340760cb24eec3a7caee787dd8cb68ae83ed8a515b70d1dfdb3c08fe528aad2"
+    },
+    {
+      "path": "claude-assets/ceiling-crack.png",
+      "bytes": 3107,
+      "sha256": "a3baf0a112f66f768ab98bdc2273e78494330c6b23851dc98acf7ba4f5960801"
+    },
+    {
+      "path": "claude-assets/cracker-sticker.png",
+      "bytes": 10169,
+      "sha256": "d0388406db0edb523aaf3206041d726c89db46e98c893ae15abb06838a3fd7d9"
+    },
+    {
+      "path": "claude-assets/cracker-sticker.svg",
+      "bytes": 2122,
+      "sha256": "98b5dc9df04266aa5c99d411ef1898a7593177c72e58e5539fa171c75ad08c68"
+    },
+    {
+      "path": "claude-assets/high-shelf.png",
+      "bytes": 2297,
+      "sha256": "f058b7dbd6a2aeb6023ede86e0f9edd01b28a8494e2cc33a2a742c39fd521a7c"
+    },
+    {
+      "path": "claude-assets/lower-third-follow.png",
+      "bytes": 16896,
+      "sha256": "c886ee980d28dfefad441c1600a3d92a856dcc7d46a9626e258b0190e783ec87"
+    },
+    {
+      "path": "claude-assets/lower-third-follow.svg",
+      "bytes": 457,
+      "sha256": "922ce1069f228ae17f65abd1b49ce92d3c0a6d1f93565dcfddaf926d97039ead"
+    },
+    {
+      "path": "claude-assets/meter-label-1-whisper.png",
+      "bytes": 3479,
+      "sha256": "b60a1a45b10f12e05ca32cff35dd5449b7e4b101cb25a36fe4abf4b1645fb3e5"
+    },
+    {
+      "path": "claude-assets/meter-label-1-whisper.svg",
+      "bytes": 218,
+      "sha256": "5bce4c415b1dbb01ccd3649299ce8fc9847ed4cd62f1c8295079011204f19a37"
+    },
+    {
+      "path": "claude-assets/meter-label-2-chewing.png",
+      "bytes": 3760,
+      "sha256": "9c093f001da55d6db9063146ddf5f4f8cd50f56604dade453d75e5c1b3bf8404"
+    },
+    {
+      "path": "claude-assets/meter-label-2-chewing.svg",
+      "bytes": 218,
+      "sha256": "111d6c09fe1f8a7b452e281c8cfd6f8d21925bd46ab6c9c239f66eeaed22fbd8"
+    },
+    {
+      "path": "claude-assets/meter-label-3-broccoli.png",
+      "bytes": 3581,
+      "sha256": "54b2b06e5cacd8f711204b3401f3633a8bdd1ffe4a947275ead1d6b88b54f5d1"
+    },
+    {
+      "path": "claude-assets/meter-label-3-broccoli.svg",
+      "bytes": 219,
+      "sha256": "6264928f3eaf2918d3b20ac8020a7267ba9c45cb40c502cf84c2800fa7ce5114"
+    },
+    {
+      "path": "claude-assets/meter-label-4-divorce.png",
+      "bytes": 3532,
+      "sha256": "85cc91899a1bb87968367c77cb61199c26e818cf9c5094b97a7d29a366effd1e"
+    },
+    {
+      "path": "claude-assets/meter-label-4-divorce.svg",
+      "bytes": 218,
+      "sha256": "7e16e71aca910942bbbed685b720d627c1f856374f48e056f44c59b2b466f35a"
+    },
+    {
+      "path": "claude-assets/mirage-shimmer.png",
+      "bytes": 6986,
+      "sha256": "c4726faaf6dad8a6f22246690256def1a6d46f9b4c849d8a1f60541481775bb5"
+    },
+    {
+      "path": "claude-assets/note-height-chart.png",
+      "bytes": 10312,
+      "sha256": "677d7c52e41db431167196eafce4c1320f4d0eb7f3b012e5b18042b8406933bc"
+    },
+    {
+      "path": "claude-assets/note-height-chart.svg",
+      "bytes": 627,
+      "sha256": "428573f890970e69a922948ee3ceb5780adffde8db59e04a8686e21b258b794e"
+    },
+    {
+      "path": "claude-assets/note-rejected-names.png",
+      "bytes": 27021,
+      "sha256": "102711b40c8ea65d6855b56461045f3c38d4036404ae1514ad8524282403b0d4"
+    },
+    {
+      "path": "claude-assets/note-rejected-names.svg",
+      "bytes": 1170,
+      "sha256": "39a9da5f61c1e32faca5877b2cb932b0711d744124a9d9d4c72203fffd0dff6a"
+    },
+    {
+      "path": "claude-assets/pip-head.png",
+      "bytes": 256325,
+      "sha256": "2e527c7b43b00bc55b881fcd2da76b15b6878b9e938dcd85f417d40673278089"
+    },
+    {
+      "path": "claude-assets/pip.png",
+      "bytes": 501690,
+      "sha256": "b9ac212a6055c8e52ebe895bc854b3dfd3521d4fdd7de84a2d6d83816aadd529"
+    },
+    {
+      "path": "claude-assets/sand-mound.png",
+      "bytes": 6832,
+      "sha256": "6cd7efa386b174b6e3dad32e3bd580b0acfd6c3c2631d2c028b310afb64acf5b"
+    },
+    {
+      "path": "claude-assets/sfx-luuure-hook.png",
+      "bytes": 13717,
+      "sha256": "34439c5066820ef002012982dd2302dba1aec3197af92c8177aff381b0fa25b5"
+    },
+    {
+      "path": "claude-assets/sfx-luuure-hook.svg",
+      "bytes": 457,
+      "sha256": "b10c42f8478f077ce4fd4d0990f5e2e331166ceb6fd3ec9c764535d7dfbf6d04"
+    },
+    {
+      "path": "claude-assets/shelf-price-tag.png",
+      "bytes": 15838,
+      "sha256": "cc3357e94771388275d3266138277406ba490b812ed763601e9ad7e3e9e55e35"
+    },
+    {
+      "path": "claude-assets/stool-knocked-over.png",
+      "bytes": 3014,
+      "sha256": "c2a2d9b846085ff5fc36aaad1a6658c07e7fb6e31396a9498ccb1405365ced1a"
+    },
+    {
+      "path": "claude-assets/table.png",
+      "bytes": 4787,
+      "sha256": "7fbb7465443809bde3ff2ac3c7a96d32f92978851af698edb520d77c739b2582"
+    },
+    {
+      "path": "claude-assets/tag-sources.png",
+      "bytes": 9407,
+      "sha256": "3f92bf0a933bda0a1e2d427a869057b3926a49293d110a559c3ad96e71acaca1"
+    },
+    {
+      "path": "claude-assets/tag-sources.svg",
+      "bytes": 329,
+      "sha256": "449368029957e8c9c80e5a876aa61fa8e20ce6cdec7d502dbaeaeee6c35b941a"
+    },
+    {
+      "path": "claude-assets/title-card.png",
+      "bytes": 51995,
+      "sha256": "70dd18eebcf523d645c4e123b8cbe04231a77f75a944fad9bf0e3b2af4eaefaf"
+    },
+    {
+      "path": "claude-assets/title-card.svg",
+      "bytes": 780,
+      "sha256": "167c02a1b99cf96b4e455825ce1b6d65f505215a6016c271aa5b1badef694f9a"
+    },
+    {
+      "path": "claude-assets/trick-tab-01.png",
+      "bytes": 8809,
+      "sha256": "0a109113f65a83d85359914d941f2aa1b0feb8fabd30bcb817b296981c04f8d3"
+    },
+    {
+      "path": "claude-assets/trick-tab-01.svg",
+      "bytes": 417,
+      "sha256": "0567a9f472079f6f2174009ae5897ed1bea1b75b95843e5272bc8304fef43db2"
+    },
+    {
+      "path": "claude-assets/trick-tab-02.png",
+      "bytes": 18064,
+      "sha256": "2cbc939de95613e2acd6ecd25c0aebc51e923b24331bb786a6961746b422caf4"
+    },
+    {
+      "path": "claude-assets/trick-tab-02.svg",
+      "bytes": 424,
+      "sha256": "d88905c46cae1cbc9f2ff3142c8ab1edb6c68fb6c9b502778233c5b961381b14"
+    },
+    {
+      "path": "claude-assets/trick-tab-03.png",
+      "bytes": 16801,
+      "sha256": "77444d72dee446d47797512933bb8914b9621fe9b67857a5005d4244f7f285e2"
+    },
+    {
+      "path": "claude-assets/trick-tab-03.svg",
+      "bytes": 424,
+      "sha256": "b85c598af2c5b4366ffbf0ce5e681c1ab0d2aa8a1767acf51f7986bb66359d28"
+    },
+    {
+      "path": "claude-assets/trick-tab-04.png",
+      "bytes": 13071,
+      "sha256": "807796e80260e65415bb7799d4a976dfb2b3e0da5f8dbd3b5cab9e220497fd2d"
+    },
+    {
+      "path": "claude-assets/trick-tab-04.svg",
+      "bytes": 421,
+      "sha256": "e73eb059d54cffdf0e51d5b6334ccb98847a6efb1080112441c53de4b093a8c9"
+    },
+    {
+      "path": "claude-assets/trick-tab-05.png",
+      "bytes": 13590,
+      "sha256": "9175caf6340279a17b3684248d6219f1164e08e25e50ea5e48743488b8611acc"
+    },
+    {
+      "path": "claude-assets/trick-tab-05.svg",
+      "bytes": 418,
+      "sha256": "64f09e30a74b35b8bc31dbd8f715d20ca7e5dcbf69e2ce6e29688017d41b8825"
+    },
+    {
+      "path": "claude-assets/zing-head.png",
+      "bytes": 205938,
+      "sha256": "464844845681d6b5c0a6f7cdd4a27a5a1db8849936c608e9f17011b0f6bf7f3f"
+    },
+    {
+      "path": "claude-assets/zing.png",
+      "bytes": 435776,
+      "sha256": "07bfc6267e0c5f5c7c1659efec9daf45c871fd93556d6d522d355c5ed59fe9f4"
+    },
+    {
+      "path": "compose.py",
+      "bytes": 11184,
+      "sha256": "ef4ef6c3ee6521959768859df0b337497d1e5cf030f12916954aa80952092a80"
+    },
+    {
+      "path": "cutouts-clean/R1-hiker.png",
+      "bytes": 1876943,
+      "sha256": "1850199e4e8db1575352e4232173077cce73abc6f108019d47bdc3259fa128da"
+    },
+    {
+      "path": "cutouts-clean/R10-magnifying-glass.png",
+      "bytes": 1198963,
+      "sha256": "c91261d62656b89427b012d3a8a297c045d4b60ca9be69a0cd5d574ff5a849fb"
+    },
+    {
+      "path": "cutouts-clean/R11-broom-handle.png",
+      "bytes": 173206,
+      "sha256": "9d8ad0002fd8844ece90115a98ed8b838943ab0cc3dcc14f60627fa5e376b42b"
+    },
+    {
+      "path": "cutouts-clean/R2-cow-skull.png",
+      "bytes": 1849802,
+      "sha256": "3f492cf45e7190fcd92aa9a97ca5187dd53c1a300dbc33188ede614b6474300a"
+    },
+    {
+      "path": "cutouts-clean/R3-cracker-packets.png",
+      "bytes": 4189036,
+      "sha256": "376a278c5a24ddee2b14dbfce39b9c1dc68bf37d33cdd6fca604dbf957dd2165"
+    },
+    {
+      "path": "cutouts-clean/R4-carrot.png",
+      "bytes": 952266,
+      "sha256": "060dfc3ac9e1fac1d8373f559bbcdf97cc2cce63cd714e3945addc63e157f72a"
+    },
+    {
+      "path": "cutouts-clean/R5-locked-cookie-jar.png",
+      "bytes": 4234117,
+      "sha256": "b232fef69619167e3a6bf7f7fb449b16510ddecde5903813877587180346d587"
+    },
+    {
+      "path": "cutouts-clean/R6-sound-meter.png",
+      "bytes": 3008344,
+      "sha256": "211e2f2736e5dd6f106b6cfffde142ad445295f0416b24c362d8814bc0dfa882"
+    },
+    {
+      "path": "cutouts-clean/R7-pendant-lamp.png",
+      "bytes": 915784,
+      "sha256": "0fffdd09f18d4055a69debcd9ca9a5c9729a27d2b234a62f2be267cb8b85e97c"
+    },
+    {
+      "path": "cutouts-clean/R8-instant-film.png",
+      "bytes": 3228334,
+      "sha256": "e98be8680c1b214deb8ec32df0284644cc61bd290dbda87c5e880cf5f891e9ba"
+    },
+    {
+      "path": "ep1-keyframes-sheet.jpg",
+      "bytes": 211144,
+      "sha256": "c561e19168b894ec4bea996c1fe31d87daf76918edfbb97e14b9b740c86ca2ed"
+    },
+    {
+      "path": "keyframes/K01-aisle-price-tag.png",
+      "bytes": 1909057,
+      "sha256": "b5a7732c15b71620ab7081169ce0a3e029719aec9b1582ce98b77efb7503269a"
+    },
+    {
+      "path": "keyframes/K02-evidence-room.png",
+      "bytes": 326659,
+      "sha256": "25164f128005e05a8aaff31b8a87dc85c22dc03b45be2862ef3503a100b8256e"
+    },
+    {
+      "path": "keyframes/K03-desert-shine.png",
+      "bytes": 485810,
+      "sha256": "7fda2c09fc212984478d59cd89c6e1ced29ccd48d16e8743ccd420507c56c625"
+    },
+    {
+      "path": "keyframes/K04-crackers-face.png",
+      "bytes": 750617,
+      "sha256": "1a69445cf4c98173f859129e7c0ad14d1088a686a51654a473e2218ea512c109"
+    },
+    {
+      "path": "keyframes/K05-carrot-witness.png",
+      "bytes": 224159,
+      "sha256": "3759598a004cd434efb398f33bd16ee1c3bb417297dd35c0890ef4af44508f2b"
+    },
+    {
+      "path": "keyframes/K06-macro-dessert-name.png",
+      "bytes": 2114937,
+      "sha256": "7cce6be4e76097afc969b67420f3caf85fe34e631674d827a03bce4b590cf5a5"
+    },
+    {
+      "path": "keyframes/K07-lineup-forbidden.png",
+      "bytes": 1709474,
+      "sha256": "b0238c0d41ed7be2cd1069736b0b14a7c0e4209cfbdf87e3cad9a022bc3de581"
+    },
+    {
+      "path": "keyframes/K08-cookie-jar-forbidden.png",
+      "bytes": 381951,
+      "sha256": "c43725dbc81740983297dd34620e40bb20289c4eb8edf0043a4de87d5f801164"
+    },
+    {
+      "path": "keyframes/K09-meter-crunch.png",
+      "bytes": 1163728,
+      "sha256": "e7c50d1276928125312da201d0abaf6384c0c1cb0d636813b34252f1ee3c870e"
+    },
+    {
+      "path": "keyframes/K10-endcard.png",
+      "bytes": 1101530,
+      "sha256": "7cbe9c77fdb2ea4f0384fd0fb6685e08b5d4b0e67f3c42cebf9495b9ded0f949"
+    },
+    {
+      "path": "layers/ceiling-crack.png",
+      "bytes": 3025,
+      "sha256": "a95ec2f77a95e30d49543e0a87db79637157957e66ec8f5b05a7bf4262422673"
+    },
+    {
+      "path": "layers/ceiling-crack.svg",
+      "bytes": 296,
+      "sha256": "8a91db1ee6d9802a37cd5a3b8800c77ef4b2cdfe463b8873e3e1664f126ec724"
+    },
+    {
+      "path": "layers/high-shelf.png",
+      "bytes": 2251,
+      "sha256": "71021b91227208ab9e474e20355f7387d187e9889e64bf1ff989fd72ed69bcd8"
+    },
+    {
+      "path": "layers/high-shelf.svg",
+      "bytes": 262,
+      "sha256": "5298eb02623030c7ebc52da237d9f894a26a09c35044273f0286ee170a3e2d76"
+    },
+    {
+      "path": "layers/meter-body-no-needle.png",
+      "bytes": 3017222,
+      "sha256": "0de1c07f9a8b129cbfb1bcd9d062940fc268f207667e0fb520cb299434b58a1c"
+    },
+    {
+      "path": "layers/meter-rest.png",
+      "bytes": 3022259,
+      "sha256": "745187415fb2f83e4cc851972293289af048d4b5b670b0ec9c21467871bd222b"
+    },
+    {
+      "path": "layers/meter-slammed.png",
+      "bytes": 3023000,
+      "sha256": "7ab9a370c17227530417c7ef151ff2c552124330ccc314ed7fb10b7114ad9ba6"
+    },
+    {
+      "path": "layers/mirage-shimmer.png",
+      "bytes": 6854,
+      "sha256": "d3f8b1ea84368c673029fa5c2588d44dfeb146184191c76948e5967315c2c217"
+    },
+    {
+      "path": "layers/mirage-shimmer.svg",
+      "bytes": 600,
+      "sha256": "3587b343de499848176b4aa2645506983b50e08d4747338222dcafefbcba2f41"
+    },
+    {
+      "path": "layers/polaroid-suspect.png",
+      "bytes": 2120249,
+      "sha256": "6dc5abb9b127f435f127b5e2dbe7f2ab269c743aea37271660a4a4803b61110f"
+    },
+    {
+      "path": "layers/sand-mound.png",
+      "bytes": 6898,
+      "sha256": "86cb4b0323e4b4186c546961f0e66548d642d349ace4cb6d77950def460d0ed4"
+    },
+    {
+      "path": "layers/sand-mound.svg",
+      "bytes": 164,
+      "sha256": "600dd9556cf0142fae2d37e6a389531f44c73d4ed4725c33ff6410e134425cba"
+    },
+    {
+      "path": "layers/shelf-price-tag.png",
+      "bytes": 16159,
+      "sha256": "2e67f1ebec2a3ea5edfc60f12993b467d96ba2ce01edd1f3076c95dc48b544dc"
+    },
+    {
+      "path": "layers/shelf-price-tag.svg",
+      "bytes": 429,
+      "sha256": "a2db4c4aefab6ee5b71917213fc2662d9fe36c1132d2bb9c6477f90814323303"
+    },
+    {
+      "path": "layers/stool-knocked-over.png",
+      "bytes": 2948,
+      "sha256": "23539ca2471877c6f26d6fa87e765680e254c51abe365174eb4242aea86dc83e"
+    },
+    {
+      "path": "layers/stool-knocked-over.svg",
+      "bytes": 311,
+      "sha256": "75a31d14a546caefa70452500318b6205787f464b5fe9dbb139f7b8037b97782"
+    },
+    {
+      "path": "layers/table.png",
+      "bytes": 4805,
+      "sha256": "76117600e78ab42b7469dd0b001cd4418de394c0797905d4097ea8cce4c68753"
+    },
+    {
+      "path": "layers/table.svg",
+      "bytes": 264,
+      "sha256": "d90a650c354706344fb30ffb344a63d7ad17c6b94bca423538b2d018837eabe7"
+    },
+    {
+      "path": "make_assets.py",
+      "bytes": 9804,
+      "sha256": "89f611a78632170335a79d33036a8c894e8489bdc510f5e5e9f4aea08a5a0bc8"
+    }
+  ]
+}
