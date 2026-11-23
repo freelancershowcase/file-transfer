@@ -1,0 +1,47 @@
+{
+  "name": "2026-11-23_prompt-2-motion-clips",
+  "source": "Prompt 2 \u2022 Motion clips",
+  "created": "2026-11-23T15:11:41",
+  "files": [
+    {
+      "path": "M5-Psst-follow-her.mp4",
+      "bytes": 15016986,
+      "sha256": "28d32c211ad01d338f567a7b205b746363108db444f3c830e93a0d50b7071984"
+    },
+    {
+      "path": "M4-Nobody-has-to-know.mp4",
+      "bytes": 8951116,
+      "sha256": "68a66fb447f4dfc0978a8527dc70b8641c6b22cbcfdec25a7567706b0fa59daa"
+    },
+    {
+      "path": "M3-Zing-smug-crackle.mp4",
+      "bytes": 6717042,
+      "sha256": "65bdc20d7b396e63a0c64da5359ac4b58c654ee78b840b0af338428b3b565d28"
+    },
+    {
+      "path": "M2-Same-crackers.mp4",
+      "bytes": 13537669,
+      "sha256": "86c6ee10453012bbfccd031cd77e1b311dad053b136f90f85144c966f1c7eb7e"
+    },
+    {
+      "path": "M1-Zing-reflection.mp4",
+      "bytes": 9459246,
+      "sha256": "92d99bbd6be0f1fca46f2ab71f11e15f0e506b8a22375c76fd86a7ea81f2eafc"
+    },
+    {
+      "path": "C2-crunch-macro.mp4",
+      "bytes": 568207,
+      "sha256": "9b6ab1c9e0128a6a68aef2dff0a937ff085e3523c2464f77990e734a00462802"
+    },
+    {
+      "path": "C1-shelf-grab.mp4",
+      "bytes": 870326,
+      "sha256": "0b55f462d084c3a4aca6fee0a181db98708c51d36f2a487e173df3a2e47c6476"
+    },
+    {
+      "path": "C1-shelf-grab.mp4",
+      "bytes": 870326,
+      "sha256": "0b55f462d084c3a4aca6fee0a181db98708c51d36f2a487e173df3a2e47c6476"
+    }
+  ]
+}
