@@ -1,0 +1,137 @@
+{
+  "name": "2026-11-23_buddies-filming-sets-production-files",
+  "source": "Buddies filming sets \u2022 Production files",
+  "created": "2026-11-23T08:56:48",
+  "files": [
+    {
+      "path": "Buddies-Filming-Shot-List.pdf",
+      "bytes": 64338,
+      "sha256": "962b28303f6193af27a38cd40f82c3bec8ee3995e3dae054a59cc49af5d0cc6f"
+    },
+    {
+      "path": "04-Studio/CAM_endcard-plate.png",
+      "bytes": 2179410,
+      "sha256": "a55e7d745b048e79c53abd8c94502c50c731f7a6b82daa23bbd91f3a1f8fed83"
+    },
+    {
+      "path": "04-Studio/CAM_endcard-product.png",
+      "bytes": 2648813,
+      "sha256": "6f836fc25e430ae493f51c894c1ca61f7167dd72991f387379bee64867329c3e"
+    },
+    {
+      "path": "04-Studio/CAM_studio_orbit-plate.png",
+      "bytes": 2550570,
+      "sha256": "8a210cdb20d1276e7e9cd6369b13a397c02d24ca40a93b7e7edeae219e9f88d6"
+    },
+    {
+      "path": "04-Studio/CAM_studio_orbit-product.png",
+      "bytes": 3300885,
+      "sha256": "95873aa255eaa69b0d1175cf9c199ff662ac6617c3517c9af5530a4161815c98"
+    },
+    {
+      "path": "04-Studio/CAM_studio_orbit-preview.mp4",
+      "bytes": 1387712,
+      "sha256": "cd6751cf9fee35bf003b2b6fa44b07fcd878ab5da603eca79ee0d004d5b0945b"
+    },
+    {
+      "path": "04-Studio/04-Studio.blend",
+      "bytes": 11635119,
+      "sha256": "9274766fca0f322fe3f7d4aceca701f6379bc8fda000b090928e70240d9a6651"
+    },
+    {
+      "path": "03-Sofa/CAM_crunch_macro-plate.png",
+      "bytes": 3419169,
+      "sha256": "1fa8f2f0d0829fac9302116383209d7f08c48441a51b1fce53ee77614b8281d2"
+    },
+    {
+      "path": "03-Sofa/CAM_crunch_macro-product.png",
+      "bytes": 3741763,
+      "sha256": "d3c67f504c72998660add67585a83c324bf24c97b37810fe115496eeef5bb3e8"
+    },
+    {
+      "path": "03-Sofa/CAM_couch_grab-plate.png",
+      "bytes": 3371699,
+      "sha256": "fae844da35e6d38c2d2039f0d6716064efea4a77fcb7173f7b469cc4ee19a8e4"
+    },
+    {
+      "path": "03-Sofa/CAM_couch_grab-product.png",
+      "bytes": 3685137,
+      "sha256": "3df8a0fe4dfe84d6eb933ef8b27104da3d943e21ba886eeb94651d5f73f25b34"
+    },
+    {
+      "path": "03-Sofa/03-Sofa.blend",
+      "bytes": 4463582,
+      "sha256": "1c6b854d5f09a3c6cfe5333931635e75e803c243026e3c90746a04f3fe66d62f"
+    },
+    {
+      "path": "02-Lineup/CAM_turntable-preview.mp4",
+      "bytes": 612412,
+      "sha256": "e8b09375bfb02009a2c9a2894a235b5349bc6abf07114b9485afe9a8e2c7ce15"
+    },
+    {
+      "path": "02-Lineup/CAM_evidence_macro-plate.png",
+      "bytes": 2227781,
+      "sha256": "74224eebcad94c9e32796f84c19cfcd45b6e1a8a4fb8de2502cc0dc969249775"
+    },
+    {
+      "path": "02-Lineup/CAM_evidence_macro-product.png",
+      "bytes": 3448396,
+      "sha256": "c98c14d4e28773d94529bc799466f70fab94e8f5b9ac2d2afc8ec9e542d35cf6"
+    },
+    {
+      "path": "02-Lineup/CAM_turntable-plate.png",
+      "bytes": 2393495,
+      "sha256": "04f6be8728006355851589b13d3c30bf9c9d65208acf8e82129ed3ec707826dc"
+    },
+    {
+      "path": "02-Lineup/CAM_turntable-product.png",
+      "bytes": 3064985,
+      "sha256": "f66128a0db2c0fc4f55adbb32efea06552a9e6cf2cbbde046226fb0be4ea40e1"
+    },
+    {
+      "path": "02-Lineup/CAM_lineup_wide-plate.png",
+      "bytes": 2336326,
+      "sha256": "cd3ad8790ec5e882f872f722b12a4b42c471f461ed8004d57b74b26e812f2f90"
+    },
+    {
+      "path": "02-Lineup/CAM_lineup_wide-product.png",
+      "bytes": 2905452,
+      "sha256": "13c8a4466ebec17e43a45499a99286bbab86ee35aa30039b2913c1716241c682"
+    },
+    {
+      "path": "02-Lineup/02-Lineup.blend",
+      "bytes": 11658253,
+      "sha256": "9987b020d663fc066b9685b1d20c641196e322b51a040fee83ecf309f1638786"
+    },
+    {
+      "path": "01-Aisle/CAM_hook_push-preview.mp4",
+      "bytes": 2193376,
+      "sha256": "aa75b9f262d6a05882e60d4a0c2bbf4e49df2af0a9d47fe4973ade8ceaf2533c"
+    },
+    {
+      "path": "01-Aisle/CAM_hand_reach-plate.png",
+      "bytes": 4092383,
+      "sha256": "18f03c94e7c96e2818c254f02029919092815f94263c255cf1fd159ba5aa0f88"
+    },
+    {
+      "path": "01-Aisle/CAM_hook_push-product.png",
+      "bytes": 4246345,
+      "sha256": "c6d0916148a193f74d58ba0842b679f5f1d0798fde96c7bd469ee199eed7a007"
+    },
+    {
+      "path": "01-Aisle/CAM_hand_reach-product.png",
+      "bytes": 4187920,
+      "sha256": "74001a0d68e7f47242c75a03573638d61272c808d43831947cd4989ea2355ad1"
+    },
+    {
+      "path": "01-Aisle/CAM_hook_push-plate.png",
+      "bytes": 4152083,
+      "sha256": "7258abd60c675daf4c5bdf06cc836059bdae4b88f21cf4fd653e19ae941ca920"
+    },
+    {
+      "path": "01-Aisle/01-Aisle.blend",
+      "bytes": 4496670,
+      "sha256": "b0d4f64f481bc04270fcdf68ae59f8af608b832b666396ed2331225769cb427d"
+    }
+  ]
+}
