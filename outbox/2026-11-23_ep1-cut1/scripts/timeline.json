@@ -1,0 +1,950 @@
+{
+ "scenes": [
+  {
+   "name": "S1",
+   "t0": 0,
+   "t1": 5.338
+  },
+  {
+   "name": "S2",
+   "t0": 5.338,
+   "t1": 7.538
+  },
+  {
+   "name": "S3",
+   "t0": 7.538,
+   "t1": 20.034
+  },
+  {
+   "name": "S4",
+   "t0": 20.034,
+   "t1": 34.883
+  },
+  {
+   "name": "S5",
+   "t0": 34.883,
+   "t1": 43.478
+  },
+  {
+   "name": "S6",
+   "t0": 43.478,
+   "t1": 56.559
+  },
+  {
+   "name": "S7",
+   "t0": 56.559,
+   "t1": 67.801
+  },
+  {
+   "name": "S8",
+   "t0": 67.801,
+   "t1": 70.987
+  },
+  {
+   "name": "S9",
+   "t0": 70.987,
+   "t1": 79.887
+  }
+ ],
+ "vo": [
+  {
+   "id": "s1a",
+   "t": 0.15,
+   "take": "01_yas_lure",
+   "text": "Let me show you how junk food luuures you in.",
+   "dur": 2.79,
+   "words": [
+    [
+     "Let",
+     0
+    ],
+    [
+     "me",
+     0.134
+    ],
+    [
+     "show",
+     0.343
+    ],
+    [
+     "you",
+     0.482
+    ],
+    [
+     "how",
+     0.691
+    ],
+    [
+     "drunk",
+     0.9
+    ],
+    [
+     "food",
+     1.317
+    ],
+    [
+     "lures",
+     1.665
+    ],
+    [
+     "you",
+     2.221
+    ],
+    [
+     "in",
+     2.5
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s1b",
+   "t": 3.29,
+   "take": "01_yas_lure",
+   "text": "The bait's a vegetable.",
+   "dur": 1.698,
+   "words": [
+    [
+     "the",
+     0
+    ],
+    [
+     "base",
+     0.136
+    ],
+    [
+     "of",
+     0.762
+    ],
+    [
+     "vegetable.",
+     1.11
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s3a",
+   "t": 7.938,
+   "take": "03_yas_shine",
+   "text": "Shine.",
+   "dur": 0.937,
+   "words": [
+    [
+     "Shine:",
+     0.087
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s3b",
+   "t": 8.995,
+   "take": "03_yas_shine",
+   "text": "People liked glossy things even more after salty crackers.",
+   "dur": 3.643,
+   "words": [
+    [
+     "People",
+     0
+    ],
+    [
+     "liked",
+     0.26
+    ],
+    [
+     "glossy",
+     0.677
+    ],
+    [
+     "things",
+     1.303
+    ],
+    [
+     "even",
+     1.721
+    ],
+    [
+     "more",
+     1.999
+    ],
+    [
+     "after",
+     2.277
+    ],
+    [
+     "salty",
+     2.555
+    ],
+    [
+     "crackers.",
+     3.042
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s3c",
+   "t": 12.818,
+   "take": "03_yas_shine",
+   "text": "One theory is that shine reminds us of water.",
+   "dur": 2.94,
+   "words": [
+    [
+     "One",
+     0.047
+    ],
+    [
+     "theory",
+     0.325
+    ],
+    [
+     "is",
+     0.812
+    ],
+    [
+     "that",
+     0.951
+    ],
+    [
+     "shine",
+     1.16
+    ],
+    [
+     "reminds",
+     1.647
+    ],
+    [
+     "us",
+     2.064
+    ],
+    [
+     "of",
+     2.273
+    ],
+    [
+     "water.",
+     2.482
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s3z",
+   "t": 16.108,
+   "take": "03_zing_fanbase",
+   "text": "I attract a very grounded fanbase.",
+   "dur": 3.626,
+   "words": [
+    [
+     "I",
+     0.064
+    ],
+    [
+     "attract",
+     0.517
+    ],
+    [
+     "a",
+     1.196
+    ],
+    [
+     "very",
+     1.574
+    ],
+    [
+     "grounded",
+     1.876
+    ],
+    [
+     "family.",
+     2.479
+    ]
+   ],
+   "who": "zing"
+  },
+  {
+   "id": "s4a",
+   "t": 20.384,
+   "take": "04_yas_faces_carrots",
+   "text": "Cartoon faces.",
+   "dur": 1.38,
+   "words": [
+    [
+     "Cartoon",
+     0.087
+    ],
+    [
+     "Faces:",
+     0.783
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s4b",
+   "t": 21.884,
+   "take": "04_yas_faces_carrots",
+   "text": "Kids aged four to six said identical crackers tasted better with a famous character on the pack.",
+   "dur": 5.756,
+   "words": [
+    [
+     "Kids",
+     0
+    ],
+    [
+     "aged",
+     0.309
+    ],
+    [
+     "four",
+     0.657
+    ],
+    [
+     "to",
+     0.935
+    ],
+    [
+     "six",
+     1.075
+    ],
+    [
+     "said",
+     1.631
+    ],
+    [
+     "identical",
+     1.909
+    ],
+    [
+     "crackers",
+     2.466
+    ],
+    [
+     "tasted",
+     3.022
+    ],
+    [
+     "better",
+     3.509
+    ],
+    [
+     "with",
+     3.788
+    ],
+    [
+     "a",
+     3.996
+    ],
+    [
+     "famous",
+     4.135
+    ],
+    [
+     "character",
+     4.483
+    ],
+    [
+     "on",
+     5.04
+    ],
+    [
+     "the",
+     5.179
+    ],
+    [
+     "pack",
+     5.318
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s4p",
+   "t": 27.99,
+   "take": "04_pip_face",
+   "text": "Who made you the face?",
+   "dur": 2.504,
+   "words": [
+    [
+     "Who",
+     0.084
+    ],
+    [
+     "made",
+     0.537
+    ],
+    [
+     "you",
+     0.99
+    ],
+    [
+     "the",
+     1.443
+    ],
+    [
+     "face?",
+     1.745
+    ]
+   ],
+   "who": "pip"
+  },
+  {
+   "id": "s4z",
+   "t": 30.694,
+   "take": "04_zing_anatomy",
+   "text": "Anatomy, baby.",
+   "dur": 1.903,
+   "words": [
+    [
+     "Another",
+     0
+    ],
+    [
+     "me,",
+     0.719
+    ],
+    [
+     "baby.",
+     1.172
+    ]
+   ],
+   "who": "zing"
+  },
+  {
+   "id": "s4c",
+   "t": 33.047,
+   "take": "04_yas_faces_carrots",
+   "text": "Worked less on carrots.",
+   "dur": 1.536,
+   "words": [
+    [
+     "Worked",
+     0
+    ],
+    [
+     "less",
+     0.399
+    ],
+    [
+     "on",
+     0.677
+    ],
+    [
+     "carrots",
+     0.886
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s5a",
+   "t": 35.183,
+   "take": "05_yas_dessert",
+   "text": "Dessert names.",
+   "dur": 1.067,
+   "words": [
+    [
+     "Dessert",
+     0
+    ],
+    [
+     "names:",
+     0.607
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s5b",
+   "t": 36.37,
+   "take": "05_yas_dessert",
+   "text": "More diners chose vegetables when they had indulgent names.",
+   "dur": 3.963,
+   "words": [
+    [
+     "More",
+     0.087
+    ],
+    [
+     "diners",
+     0.365
+    ],
+    [
+     "chose",
+     0.922
+    ],
+    [
+     "vegetables",
+     1.339
+    ],
+    [
+     "than",
+     2.104
+    ],
+    [
+     "they",
+     2.243
+    ],
+    [
+     "had",
+     2.452
+    ],
+    [
+     "indulgence",
+     2.661
+    ],
+    [
+     "names.",
+     3.496
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s5z",
+   "t": 40.733,
+   "take": "05_zing_family",
+   "text": "My family name is \u2018finish that\u2019.",
+   "dur": 2.395,
+   "words": [
+    [
+     "My",
+     0
+    ],
+    [
+     "family",
+     0.193
+    ],
+    [
+     "name",
+     0.721
+    ],
+    [
+     "is",
+     1.023
+    ],
+    [
+     "Finish",
+     1.325
+    ],
+    [
+     "That.",
+     1.928
+    ]
+   ],
+   "who": "zing"
+  },
+  {
+   "id": "s6a",
+   "t": 43.778,
+   "take": "06_yas_forbidden",
+   "text": "Make it forbidden.",
+   "dur": 1.1,
+   "words": [
+    [
+     "Being",
+     0
+    ],
+    [
+     "forbidden,",
+     0.368
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s6b",
+   "t": 44.998,
+   "take": "06_yas_forbidden",
+   "text": "Preschoolers ate more of a snack later if it had been restricted.",
+   "dur": 4.217,
+   "words": [
+    [
+     "preschoolers",
+     0.087
+    ],
+    [
+     "ate",
+     0.922
+    ],
+    [
+     "more",
+     1.13
+    ],
+    [
+     "of",
+     1.339
+    ],
+    [
+     "a",
+     1.478
+    ],
+    [
+     "snack",
+     1.617
+    ],
+    [
+     "later",
+     2.104
+    ],
+    [
+     "if",
+     2.591
+    ],
+    [
+     "it",
+     2.8
+    ],
+    [
+     "had",
+     3.009
+    ],
+    [
+     "been",
+     3.217
+    ],
+    [
+     "restricted.",
+     3.426
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s6c",
+   "t": 49.565,
+   "take": "06_yas_forbidden",
+   "text": "My \u2018bad influence\u2019 label, though?",
+   "dur": 2.16,
+   "words": [
+    [
+     "My",
+     0.087
+    ],
+    [
+     "bad",
+     0.435
+    ],
+    [
+     "influence",
+     0.852
+    ],
+    [
+     "label,",
+     1.409
+    ],
+    [
+     "though,",
+     1.826
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s6d",
+   "t": 51.875,
+   "take": "06_yas_forbidden",
+   "text": "That part\u2019s my theory.",
+   "dur": 1.308,
+   "words": [
+    [
+     "dappers",
+     0.087
+    ],
+    [
+     "my",
+     0.713
+    ],
+    [
+     "theory.",
+     0.922
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s6p",
+   "t": 53.533,
+   "take": "06_pip_upstairs",
+   "text": "If anyone asks, we were upstairs.",
+   "dur": 2.726,
+   "words": [
+    [
+     "If",
+     0
+    ],
+    [
+     "anyone",
+     0.183
+    ],
+    [
+     "asks,",
+     0.787
+    ],
+    [
+     "we",
+     1.391
+    ],
+    [
+     "were",
+     1.693
+    ],
+    [
+     "upstairs.",
+     1.994
+    ]
+   ],
+   "who": "pip"
+  },
+  {
+   "id": "s7a",
+   "t": 56.859,
+   "take": "07_yas_crunch",
+   "text": "Crunch.",
+   "dur": 0.81,
+   "words": [
+    [
+     "Crunch",
+     0
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s7b",
+   "t": 57.819,
+   "take": "07_yas_crunch",
+   "text": "Playing bites back louder made the same chips seem crisper and fresher.",
+   "dur": 5.057,
+   "words": [
+    [
+     "playing",
+     0
+    ],
+    [
+     "bites",
+     0.349
+    ],
+    [
+     "back",
+     0.836
+    ],
+    [
+     "louder",
+     1.184
+    ],
+    [
+     "made",
+     1.949
+    ],
+    [
+     "the",
+     2.297
+    ],
+    [
+     "same",
+     2.436
+    ],
+    [
+     "chips",
+     2.645
+    ],
+    [
+     "seem",
+     3.202
+    ],
+    [
+     "crisper",
+     3.619
+    ],
+    [
+     "and",
+     4.175
+    ],
+    [
+     "fresher.",
+     4.454
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s7c",
+   "t": 64.976,
+   "take": "07_yas_crunch",
+   "text": "Anything I chew can be used against me.",
+   "dur": 2.525,
+   "words": [
+    [
+     "Anything",
+     0.087
+    ],
+    [
+     "I",
+     0.574
+    ],
+    [
+     "chew",
+     0.713
+    ],
+    [
+     "can",
+     1.2
+    ],
+    [
+     "be",
+     1.409
+    ],
+    [
+     "used",
+     1.548
+    ],
+    [
+     "against",
+     1.826
+    ],
+    [
+     "me.",
+     2.383
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s8a",
+   "t": 68.101,
+   "take": "08_yas_designed",
+   "text": "I designed Buddies.",
+   "dur": 1.19,
+   "words": [
+    [
+     "I",
+     0
+    ],
+    [
+     "designed",
+     0.02
+    ],
+    [
+     "Buddies",
+     0.577
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s8b",
+   "t": 69.541,
+   "take": "08_yas_designed",
+   "text": "The snack\u2019s fictional.",
+   "dur": 1.196,
+   "words": [
+    [
+     "The",
+     0
+    ],
+    [
+     "Snacks",
+     0.121
+    ],
+    [
+     "Fictional.",
+     0.608
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s9a",
+   "t": 71.287,
+   "take": "09_yas_buy",
+   "text": "Would you buy it with the carrot watching?",
+   "dur": 2.645,
+   "words": [
+    [
+     "Would",
+     0
+    ],
+    [
+     "you",
+     0.309
+    ],
+    [
+     "buy",
+     0.518
+    ],
+    [
+     "it",
+     0.935
+    ],
+    [
+     "with",
+     1.144
+    ],
+    [
+     "the",
+     1.352
+    ],
+    [
+     "carrot",
+     1.492
+    ],
+    [
+     "watching?",
+     1.978
+    ]
+   ],
+   "who": "yas"
+  },
+  {
+   "id": "s9z",
+   "t": 74.382,
+   "take": "09_zing_follow",
+   "text": "Follow Jaz Designs",
+   "dur": 1.95,
+   "words": [
+    [
+     "Follow",
+     0
+    ],
+    [
+     "Jazz",
+     0.795
+    ],
+    [
+     "Designs",
+     1.323
+    ]
+   ],
+   "who": "zing"
+  },
+  {
+   "id": "s9p",
+   "t": 76.372,
+   "take": "09_pip_follow",
+   "text": "for more design conspiracies.",
+   "dur": 2.115,
+   "words": [
+    [
+     "for",
+     0.094
+    ],
+    [
+     "more",
+     0.321
+    ],
+    [
+     "design",
+     0.623
+    ],
+    [
+     "conspiracies.",
+     1.075
+    ]
+   ],
+   "who": "pip"
+  }
+ ],
+ "total": 79.887
+}
