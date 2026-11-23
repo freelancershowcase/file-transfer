@@ -1,0 +1,32 @@
+{
+  "name": "2026-11-23_episode-01---music-and-sound-effects",
+  "source": "Episode 01 - Music and sound effects",
+  "created": "2026-11-23T17:56:23",
+  "files": [
+    {
+      "path": "05-Buddies-Cue-Sheet.csv",
+      "bytes": 1479,
+      "sha256": "5f05a37e2e0338a4548377fa04b08ebf4704207a1371c42dbdf8881c8be4c914"
+    },
+    {
+      "path": "04-Buddies-Isolated-SFX.zip",
+      "bytes": 2255894,
+      "sha256": "7d984b8050f3e9ae93ce3a3ee24aa3b77f8a7cc643cb9f188d3bfe2e917319a9"
+    },
+    {
+      "path": "03-Buddies-FX.wav",
+      "bytes": 17856044,
+      "sha256": "c3764aedce4f799996703e87b1541af0f995b091b9796d7d9776858ea98e8bf1"
+    },
+    {
+      "path": "02-Buddies-Music.wav",
+      "bytes": 17856044,
+      "sha256": "c27d5f6f9fc9ecb62ba53cd45f63b81a1c10ffacfc18bd80621e89dc1081e79a"
+    },
+    {
+      "path": "01-Buddies-Music-and-FX.wav",
+      "bytes": 17856044,
+      "sha256": "289115e29d7a213df1e7df0c347a153523f2f5d7d8118434b117fe6fd0768af5"
+    }
+  ]
+}
