@@ -145,7 +145,7 @@ elif NAME.startswith('02'):
     for m in bpy.data.materials:
         if m.name.startswith('Grey vinyl') and m.use_nodes:
             next(n for n in m.node_tree.nodes if n.type=='BSDF_PRINCIPLED').inputs['Base Color'].default_value=(0.22,0.22,0.21,1)
-    focus_cam('CAM_lineup_wide',1.0,8.0); focus_cam('CAM_turntable',None,8.0)
+    focus_cam('CAM_lineup_wide',1.0,8.0); focus_cam('CAM_turntable','BAG_SLOT_turntable',8.0)
 
 elif NAME.startswith('03'):
     # night: TV does the work, the lamp is a small warm pool; real fabric
@@ -246,7 +246,7 @@ elif NAME.startswith('04'):
     for st,(dx,dy) in ((root,(-0.75,-0.55)),(stand2,(0.8,-0.35))):
         st.location=(tp.x+dx, tp.y+dy, 0)
         d=mathutils.Vector((tp.x,tp.y))-mathutils.Vector((st.location.x,st.location.y))
-        st.rotation_euler=(st.rotation_euler.x, st.rotation_euler.y, math.atan2(d.y,d.x)+math.pi/2)
+        st.rotation_mode="XYZ"; st.rotation_euler=(st.rotation_euler.x, st.rotation_euler.y, math.atan2(d.y,d.x)+math.pi/2)
     cam=bpy.data.cameras.new('CAM_bts_wide'); co=bpy.data.objects.new('CAM_bts_wide',cam); bpy.data.collections['CAMERAS'].objects.link(co)
     cam.lens=24; co.location=(tp.x+0.2, tp.y-2.6, 1.05)
     co.rotation_euler=(mathutils.Vector((tp.x,tp.y,0.45))-co.location).to_track_quat('-Z','Y').to_euler()

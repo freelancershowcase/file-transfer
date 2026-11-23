@@ -8,6 +8,51 @@
       "sha256": "dadb36c0fb3fe415c7da581f4786edd9ef1f7ad1bee2dac354b51789299820e7"
     },
     {
+      "path": "blend/01-Aisle.blend",
+      "bytes": 4723774,
+      "sha256": "38ab60e9e79d651f845825800752807f649241f1427c049f865f4dcc9ca80370"
+    },
+    {
+      "path": "blend/02-Lineup.blend",
+      "bytes": 17738290,
+      "sha256": "9e02b0af2bb8849371e0986775749ab7b1f5227442e7289fbf19b0da12fffe21"
+    },
+    {
+      "path": "blend/03-Sofa.blend",
+      "bytes": 5302056,
+      "sha256": "949a02f7f0128902311ae62cd03adaf4eea9798ee0353c6ddf91fde03fde8915"
+    },
+    {
+      "path": "blend/04-Studio.blend",
+      "bytes": 23273633,
+      "sha256": "63189d728d47e42c2f58e25200d85d36a629bec518aa20b0f66c077016f80084"
+    },
+    {
+      "path": "renders/CAM_bts_wide.png",
+      "bytes": 2011238,
+      "sha256": "07211a272bcce2d9059910a4c113d481b5ecf79a5fd56f4237756636adb61459"
+    },
+    {
+      "path": "renders/CAM_couch_grab.png",
+      "bytes": 2590942,
+      "sha256": "1ee7dbed0076e4f707f99343fbcdaf7a87bf232427fd53ee51589f1d46132322"
+    },
+    {
+      "path": "renders/CAM_crunch_macro.png",
+      "bytes": 2705095,
+      "sha256": "84a3a6e04667d8c33d7b1b0d3a56195fbab002024db842e073a93c3b3f3b8a5d"
+    },
+    {
+      "path": "renders/CAM_endcard.png",
+      "bytes": 1405916,
+      "sha256": "5bfb6cea0a2b0826e18248779b884a515fc7bdd53df6a307244d14e66b6575a5"
+    },
+    {
+      "path": "renders/CAM_evidence_macro.png",
+      "bytes": 2814646,
+      "sha256": "6c62083047bfb5de9888b46b3a77ba05809f2feeca90ccfc2f1a2f92814ccab2"
+    },
+    {
       "path": "renders/CAM_hand_reach.png",
       "bytes": 2523439,
       "sha256": "3cb8318ec416f9ed1ac7c2928dbbcb67977895c595815e9d4b7dd823e95bd77b"
@@ -23,29 +68,19 @@
       "sha256": "cb3e3098370a996bae4a55a322f8945221c973e7a4ac8cf12286218ae556db16"
     },
     {
-      "path": "blend/01-Aisle.blend",
-      "bytes": 4723774,
-      "sha256": "38ab60e9e79d651f845825800752807f649241f1427c049f865f4dcc9ca80370"
+      "path": "renders/CAM_studio_orbit.png",
+      "bytes": 2331425,
+      "sha256": "7eaabe1f2a3910702983e44af171468c2b4b13e36a31b7202322bc0d1288cb2b"
     },
     {
-      "path": "blend/02-Lineup.blend",
-      "bytes": 17738270,
-      "sha256": "adc1ced10c2663169c39fea8d91a8fcb0cc00769a7d597c6fa8f9b034e33a9cc"
-    },
-    {
-      "path": "blend/03-Sofa.blend",
-      "bytes": 5302056,
-      "sha256": "949a02f7f0128902311ae62cd03adaf4eea9798ee0353c6ddf91fde03fde8915"
-    },
-    {
-      "path": "blend/04-Studio.blend",
-      "bytes": 23273664,
-      "sha256": "7a9dad35cb0994e6fc13928d274fedb1857ebb14ee298a4248f2f702c9d87bd5"
+      "path": "renders/CAM_turntable.png",
+      "bytes": 2528030,
+      "sha256": "569826eb642fd89b3768b874b9a21aedcb0057daa7559bab100c3ad2336b2ea0"
     },
     {
       "path": "tools/naturalize.py",
-      "bytes": 16264,
-      "sha256": "224cd73131813d6d6885e898966692c750ddadf374fef7d7ca0d89af8480900f"
+      "bytes": 16304,
+      "sha256": "cffcdabfc64d000d8492e3a0b950cfaed6049ee95df34aacc72a12ae3019129d"
     },
     {
       "path": "tools/preview.py",
