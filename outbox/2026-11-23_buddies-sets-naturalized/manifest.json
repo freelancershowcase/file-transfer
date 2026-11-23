@@ -1,0 +1,56 @@
+{
+  "name": "2026-11-23_buddies-sets-naturalized",
+  "source": "Claude",
+  "files": [
+    {
+      "path": "CREDITS.txt",
+      "bytes": 762,
+      "sha256": "dadb36c0fb3fe415c7da581f4786edd9ef1f7ad1bee2dac354b51789299820e7"
+    },
+    {
+      "path": "renders/CAM_hand_reach.png",
+      "bytes": 2523439,
+      "sha256": "3cb8318ec416f9ed1ac7c2928dbbcb67977895c595815e9d4b7dd823e95bd77b"
+    },
+    {
+      "path": "renders/CAM_hook_push.png",
+      "bytes": 2651842,
+      "sha256": "26c856dab130827220d09155f499bc61f762e01ed75f2eff44c1ea3d94bfa239"
+    },
+    {
+      "path": "renders/CAM_lineup_wide.png",
+      "bytes": 2347905,
+      "sha256": "cb3e3098370a996bae4a55a322f8945221c973e7a4ac8cf12286218ae556db16"
+    },
+    {
+      "path": "blend/01-Aisle.blend",
+      "bytes": 4723774,
+      "sha256": "38ab60e9e79d651f845825800752807f649241f1427c049f865f4dcc9ca80370"
+    },
+    {
+      "path": "blend/02-Lineup.blend",
+      "bytes": 17738270,
+      "sha256": "adc1ced10c2663169c39fea8d91a8fcb0cc00769a7d597c6fa8f9b034e33a9cc"
+    },
+    {
+      "path": "blend/03-Sofa.blend",
+      "bytes": 5302056,
+      "sha256": "949a02f7f0128902311ae62cd03adaf4eea9798ee0353c6ddf91fde03fde8915"
+    },
+    {
+      "path": "blend/04-Studio.blend",
+      "bytes": 23273664,
+      "sha256": "7a9dad35cb0994e6fc13928d274fedb1857ebb14ee298a4248f2f702c9d87bd5"
+    },
+    {
+      "path": "tools/naturalize.py",
+      "bytes": 16264,
+      "sha256": "224cd73131813d6d6885e898966692c750ddadf374fef7d7ca0d89af8480900f"
+    },
+    {
+      "path": "tools/preview.py",
+      "bytes": 358,
+      "sha256": "b06c9969b4ef0c6fe01f8164be021c1ee10d8a3b9af4b87c95d8b1b229a67583"
+    }
+  ]
+}

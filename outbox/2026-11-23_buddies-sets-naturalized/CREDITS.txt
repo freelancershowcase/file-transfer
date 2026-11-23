@@ -1,0 +1,10 @@
+Third-party assets in these files
+
+1. "Simple Studio Light" by AleixoAlonso
+   https://sketchfab.com/3d-models/simple-studio-light-771d351d2329444fab348909ebfd160b
+   Licence: CC-BY-4.0. Used as the two light stands in 04-Studio.blend (CAM_bts_wide).
+   Credit line to paste wherever the video or stills are shared:
+   This work is based on "Simple Studio Light" (https://sketchfab.com/3d-models/simple-studio-light-771d351d2329444fab348909ebfd160b) by AleixoAlonso (https://sketchfab.com/AleixoAlonso) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+2. blue_photo_studio_2k.hdr, supplied by Yas. Used as reflection lighting in 02-Lineup and 04-Studio.
+   Confirm its source and licence before publishing (most Poly Haven HDRIs are CC0).
