@@ -12,14 +12,34 @@ Every transfer folder has a `manifest.json` listing each file, its size and its 
 
 ## Send files to Claude
 
-1. Open `transfer.ipynb` in Colab: https://colab.research.google.com/github/freelancershowcase/file-transfer/blob/main/transfer.ipynb
-2. First time only: click the key icon in the left sidebar, add a secret named `GITHUB_TOKEN` with your fine-grained token, and switch on notebook access. Never paste the token into a cell.
-3. In section 1, paste the Drive folder link, then Runtime › Run all.
-4. Tell Claude the folder name it prints at the end.
+1. Open a blank notebook at https://colab.new
+2. First time in each notebook: click the key icon in the left sidebar, add a secret named `GITHUB_TOKEN` with your fine-grained token, and switch on notebook access. Never paste the token into a cell.
+3. Paste this cell, put your Drive folder link in the last line, and run it:
+
+```python
+import urllib.request
+from google.colab import userdata
+req = urllib.request.Request(
+    "https://api.github.com/repos/freelancershowcase/file-transfer/contents/tools/colab_transfer.py",
+    headers={"Authorization": "Bearer " + userdata.get("GITHUB_TOKEN"), "Accept": "application/vnd.github.raw"})
+exec(urllib.request.urlopen(req).read().decode())
+
+send("PASTE_DRIVE_FOLDER_LINK_HERE")
+```
+
+4. Colab asks you to sign in to Google once so it can read your Drive. At the end it prints a folder name like `inbox/2026-11-23_buddies-sets`. Send Claude that name.
 
 ## Get files from Claude
 
-Claude pushes to `outbox/` and gives you the folder name. In section 2 of the same notebook, type that name and run it. The files land in `My Drive/file-transfer/<folder name>`, already put back together.
+Use the same cell, but replace the last line with the folder name Claude gives you:
+
+```python
+get("2026-11-23_some-folder")
+```
+
+The files land in `My Drive/file-transfer/<folder name>`, with split files put back together and checked.
+
+`transfer.ipynb` does the same with form fields. It only opens from GitHub if Colab's GitHub sign-in has access to this private repo, so the paste-in cell is the easier route.
 
 ## Token
 
