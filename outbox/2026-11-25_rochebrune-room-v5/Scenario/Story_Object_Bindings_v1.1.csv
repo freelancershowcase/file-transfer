@@ -1,0 +1,29 @@
+id,object_file,node,owner,path,view,state,unlock,reveals,evidence_links,endings,scene_or_use,scenario_note
+henri_chair,WoodenChair_01,Henri_head_chair,Henri,succession,wide;birthday,placed,,The chair in the toast stays empty all evening,A,3;6,Arrival; E3; E6,Original head chair. Always empty at the wake. Distinct from both birthday guest chairs.
+retake_chair,chinese_screen_panels + dining chair,Prop_ServiceScreen;Prop_RetakeChair,Nadia;Elise,retake,wide,hidden,heard:E,Nadia's birthday place card in the chair moved into frame,G,,G; chair comparison,Scuffed chair replaces the first take’s spare at the same mark in the retake. Shown in footage v02: Nadia’s place card stands up from the back slat beside Étienne’s head.
+nadia_cigarette_case,cigarette_case,Prop_CigaretteCase,Nadia,retake,wide,placed,note needs heard:E,Henri's engraving; Nadia's note: pledge first then the name,E;F,,D3 corroboration; chess preview,Engraving always readable: For N. Your move. Papa. Henri gave it to her twenty years ago. Note after E.
+colette_appointment_book,binder_notebook,Prop_AppointmentBook,Colette,families,wide;birthday,placed,page needs heard:voicemail,Weekly visits to an affected family,B,,F1; E1/E2/E5,After voicemail pin Thursdays and Louise’s name.
+family_voicemail,cassette_player,Prop_VoicemailTape,Thirty-one families via Colette,families,sideboard,placed,opened:correspondence,"""I've started saying it already happened.""",B,,F1,Private cassette only. Never reproduce the voice at the public screening.
+claire_suitcase,vintage_suitcase,Prop_ClaireSuitcase,Owen via Claire,owen,wide,hidden,talked:owen_sale_terms,Claire's letter and repayment,,4,F2; E3/E4,Claire left it after her last visit; Henri kept it locked in the archive room; Elise found it while digitizing. Green ribbon on the handle. Key under Prop_ReelTin after the sale-terms conversation.
+surveyor_binoculars,vintage_binocular,Prop_SurveyorBinoculars,Owen via buyer,sale,wide,placed,,Buyer walked the grounds during mourning week,H,4,F3; E3/E4/E6,Tuesday east gate tag goes with Prop_MemorialProgram and the buyer’s message at the bottom of the email thread Owen forwarded with the draft (H).
+flood_life_jacket,life_jacket,Prop_FloodLifeJacket,Etienne,flood,wide,placed,,Chapel name; Etienne's night of the flood,,2,Étienne interview; E4,Étienne’s flood rescue is real. One strap sewn back with blue thread; he caught the buckle in his shirt. Gives him something to put on his CV.
+photographer_camera,Camera_01,Prop_PhotographerCamera,Company photographer,arrival,sideboard;wide,placed,,Memorial portrait package at the family rate,,2;6,Arrival; E2; E6,The photographer’s spare body; he shoots offscreen. Price card Prop_PortraitPriceCard: package at arrival; later house listing and the second family photo.
+henri_pocket_watch,vintage_pocket_watch,Prop_PocketWatch,Henri now Etienne,succession,,later (hidden node),sideboard scene,Colette gave Etienne Henri's watch as the heir's due,F,,Étienne interview; E1/E2/E4,Hidden node at the sideboard by the goblets. Reveal when the sideboard interview starts. Set down only after showing F.
+henri_chess_set,chess_set,Prop_ChessSet,Henri and Nadia,nadia,,later (hidden node),private meeting with Nadia,Their Sunday game paused since the birthday,,3,Stewardship preview; E3,"Hidden 34 cm folding board on the window table. When it appears, move Dressing_ConsoleBouquet to Mark_BouquetMoved on the sill."
+binder,,Prop_Binder,,,,,,,,,B/C/D/F/H,Core papers and current proposals. H has the buyer message and draft in the full game.
+camcorder,,Prop_Camcorder,,,,,,,,,A/G,"Two takes, first-recipient pin, Elise’s camera plan at the desk."
+table_recorder,,Prop_TableRecorder,,,,,,,,,E,Table-mic recording separate from the family voicemail.
+screening_projector,,Prop_Projector;Prop_ProjectionSurface,,,,,,,,,Arrival; screening,"Installing update 3 of 7 at arrival (screen above the sideboard), then the private test and public or family screening."
+archive_projector,,Prop_ArchiveProjector,,,,,,,,,F2 optional,Film reel tin Prop_ReelTin beside it; the suitcase key lies under it.
+grandfather_clock,,Furniture_GrandfatherClock,,,,,,,,,Wake,"Dining room. Stopped at 6:40, a family mourning practice. Hands set to 6:40 in the model."
+ancestor_portrait,,Decor_AncestorPortrait,,,,,,,,,Wake,A photograph of Henri’s grandfather. Not the E2 family photograph (Decor_FamilyPhotograph).
+place_cards,,Dressing_Tabletop,,,,,,,,,Arrival; E2/E6,On the table settings. Colette moves from the armchair to her place beside the head chair for the grace beat. Partner’s place and grace branch.
+tea_set,,Dressing_ConsoleTea,,,,,,,,,Arrival; E3/E5/E6,"Two cups, the packed plate and family hospitality."
+green_armchair,,Furniture_ArmChair_Green,,,,,,,,,Arrival,Colette’s rosary.
+wine_goblets,,Dressing_SideboardWine;Dressing_SideboardGoblets,,,,,,,,,Wake; birthday,"Birthday bottle and clean glasses, returned for wake."
+brass_vase,,Decor_BrassVase,,,,,,,,,Dressing,No puzzle or dialogue gate.
+correspondence,,Prop_Correspondence,,,,,,,,,F1,Inspection region under the cassette. Opens the private message.
+memorial_program,,Prop_MemorialProgram,,,,,,,,,F3,Printed program beside the camcorder. Henri died on Monday.
+family_photo,,Decor_FamilyPhotograph,,,,placed,,,,,E2; E6,"North wall right of the hearth, heavy gilt frame, placeholder print from the cast portraits. E2: taken down; the wall behind is paler. The two wake group photos still need images."
+reel_tin,made for scene,Prop_ReelTin,Elise,owen,sideboard,placed,talked:owen_sale_terms,Suitcase key,,,F2,Elise: “Key’s under the reel tin.”
+bouquet_mark,marker,Mark_BouquetMoved,,,,,,,,,Chessboard preview,Where the bouquet goes when the chess set appears.

@@ -1,0 +1,130 @@
+{
+  "folder": "2026-11-25_rochebrune-room-v5",
+  "files": [
+    {
+      "path": "Rochebrune_Dining_Room.blend",
+      "bytes": 226385782,
+      "sha256": "53ce0c697bedac881e59e53b35fdac5bb7d0aeda5b517afa6a619c9b51770b06",
+      "parts": [
+        "Rochebrune_Dining_Room.blend.part001",
+        "Rochebrune_Dining_Room.blend.part002",
+        "Rochebrune_Dining_Room.blend.part003"
+      ]
+    },
+    {
+      "path": "Rochebrune_Assets_and_Credits.md",
+      "bytes": 6706,
+      "sha256": "327eab362acaca9b574d65e8b4e714cf5c6a47d4e4446cdfc06a77cd20be5555"
+    },
+    {
+      "path": "Rochebrune_Dining_Room.glb",
+      "bytes": 70846272,
+      "sha256": "86fa3b7b98daaf8725ef6e1a7c4ffb91cc43105055e6655222365f1345cfa0fa"
+    },
+    {
+      "path": "Rochebrune_Room_Handoff.md",
+      "bytes": 8698,
+      "sha256": "537ee2b13f32a970bdf454bb13e2cac417d1b51c035e50ac2ed706fdd30b16d4"
+    },
+    {
+      "path": "evening_field_2k.hdr",
+      "bytes": 6452315,
+      "sha256": "53d86ba493334b860a3b33efbfd3da738c70c33697d934096c595d4d6063059f"
+    },
+    {
+      "path": "Renders/Birthday_Locked.png",
+      "bytes": 1616546,
+      "sha256": "5bed612125394952def46bbf264eda9b835c37f93ed8a4526ca1e407b6972784"
+    },
+    {
+      "path": "Renders/Crimson_Wake.png",
+      "bytes": 1629740,
+      "sha256": "bdacac3ac491f0cafb6fe7fbbfab9f869534d50355faa42620d658c2dac52821"
+    },
+    {
+      "path": "Renders/Sideboard_Detail.png",
+      "bytes": 1383200,
+      "sha256": "185b0b2b1bcace57848b3a8d7cd173ed2b12e79027aafc2e16d8689ca122eb0e"
+    },
+    {
+      "path": "fire/fire.gdshader",
+      "bytes": 1493,
+      "sha256": "e7d5a2414509b9ed6b473cba312e43d74f7035e6fa35b21ed2fda1c6a09f8c4c"
+    },
+    {
+      "path": "fire/flame.png",
+      "bytes": 170017,
+      "sha256": "acec868542f836ad99ce45b45f714e032b75323c995b361203723a0fea142e14"
+    },
+    {
+      "path": "fire/flame_noise.png",
+      "bytes": 48857,
+      "sha256": "b3459c36075fb64ea552f86a193d491dda2c54278faebb004ca05a775bebf27d"
+    },
+    {
+      "path": "Footage/01_Original_Birthday_Toast.en.srt",
+      "bytes": 214,
+      "sha256": "644a2b9d4df06abc0c0c560f2ac3ab1fcd52d186b65d1a2f898ce1290a80a373"
+    },
+    {
+      "path": "Footage/01_Original_Birthday_Toast.mp4",
+      "bytes": 1734824,
+      "sha256": "c0331d946e523422528fea38b8706c309147db97c700a6c443e7bd7cf12d860f"
+    },
+    {
+      "path": "Footage/01_Original_Birthday_Toast.ogv",
+      "bytes": 4164138,
+      "sha256": "5f0cb4cc10ecd1cf272a917403cede165794b4413ae91af94be7b36e6cbda8bb"
+    },
+    {
+      "path": "Footage/02_Approved_Birthday_Toast.en.srt",
+      "bytes": 189,
+      "sha256": "65ffb6e113285c6adfdafc0546503ac9473cc0ccdf80753b16ea8d81c89afe24"
+    },
+    {
+      "path": "Footage/02_Approved_Birthday_Toast.mp4",
+      "bytes": 1752292,
+      "sha256": "7622c59e3501601ec6c7ebec7980637aeecb0c43f2c30f8155fadd46ebba355b"
+    },
+    {
+      "path": "Footage/02_Approved_Birthday_Toast.ogv",
+      "bytes": 3671509,
+      "sha256": "aebbbba8e50a54a7b1d4065a6191ba9c46f07f2e5f74112c30a6d020f7893250"
+    },
+    {
+      "path": "Footage/plate_first.png",
+      "bytes": 1629012,
+      "sha256": "2a3ffccb039055bdf5c2ecb4d4a971a5c897cc3fea3f3ea35b91bc27aedc0869"
+    },
+    {
+      "path": "Footage/plate_retake.png",
+      "bytes": 1629347,
+      "sha256": "045643af267db7b05c4f47b0136f3f6450c8c25ab6ea3d6b551aae387be284a7"
+    },
+    {
+      "path": "Scenario/Rochebrune_Story_Objects.md",
+      "bytes": 9265,
+      "sha256": "b91e18ff33255aee3268cc2f7713f2f0c9490ceff14f1c61ae313d63100c6f4e"
+    },
+    {
+      "path": "Scenario/Scenario_v1.1_Changes.md",
+      "bytes": 3734,
+      "sha256": "0ce096d35f3298a76536f4d6a1f8d925ea40e32e367abd61089290d4b7f30efe"
+    },
+    {
+      "path": "Scenario/Story_Object_Bindings_v1.1.csv",
+      "bytes": 5764,
+      "sha256": "427ab8e542519c659b7855a71762bc7ce996748e9a2aff75027e3224d9887ecd"
+    },
+    {
+      "path": "Scenario/The_Second_Toast_Scenario_v1.1.docx",
+      "bytes": 36004,
+      "sha256": "7efd5d03511f6dc6bce1dbe874ec953462a03e9e1889b31946953c681d12a19c"
+    },
+    {
+      "path": "Scenario/The_Second_Toast_Scenario_v1.1.md",
+      "bytes": 56798,
+      "sha256": "ae44bb09444362c50279679fc06a6d5640593ee58a9e40109c9fcd2e804eacb3"
+    }
+  ]
+}
