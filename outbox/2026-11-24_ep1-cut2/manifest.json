@@ -1,0 +1,31 @@
+{
+  "name": "2026-11-24_ep1-cut2",
+  "source": "Claude",
+  "files": [
+    {
+      "path": "ep1-design-conspiracies-cut2.mp4",
+      "bytes": 34029905,
+      "sha256": "5661951309fcb638c47e095025e55aed9a2d3cf5a84a4254c3d4feaeec6e6976"
+    },
+    {
+      "path": "ep1_mix2.wav",
+      "bytes": 24836352,
+      "sha256": "cb364176cf76ef6a7a57d75d38bd5df188a0b53a1e456948626a7ec364a0d527"
+    },
+    {
+      "path": "scripts/edit.py",
+      "bytes": 5114,
+      "sha256": "1aaf00f8c3d8e6a57412eb71e798542fa354cf989246cee7701ef7c775bd7200"
+    },
+    {
+      "path": "scripts/mix2.py",
+      "bytes": 3731,
+      "sha256": "ef9a6e297f4e17c7a903bf13b4defe7424a1921cc9e4a24d91649a1436f616a9"
+    },
+    {
+      "path": "scripts/render2.py",
+      "bytes": 26802,
+      "sha256": "42fb99191d08447ff4a0d95c23447e01381e503535c849c100114f9389fe6ab6"
+    }
+  ]
+}
