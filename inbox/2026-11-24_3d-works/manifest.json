@@ -1,0 +1,27 @@
+{
+  "name": "2026-11-24_3d-works",
+  "source": "3D works",
+  "created": "2026-11-24T19:56:12",
+  "files": [
+    {
+      "path": "Fireplace.glb",
+      "bytes": 55969532,
+      "sha256": "5669fcaa4f0280f29d98485bd768cf26758bd541ba3dab89ae413f91aa0cecd7"
+    },
+    {
+      "path": "isometric room .png",
+      "bytes": 4723430,
+      "sha256": "225eeab07305c3b93f04f409e15a589bc38cddf21b462def0d4b34cf0eeee8dc"
+    },
+    {
+      "path": "Lumiere-beauty-instagram-story-CONTRAST.png",
+      "bytes": 1528418,
+      "sha256": "18c311cf3f020c92fb3b4cdf515faee451c11f507d708d0041f66203fb60f9f7"
+    },
+    {
+      "path": "Ocean scene",
+      "bytes": 13199663,
+      "sha256": "bdd0b0ab91bada63178cd3db13e8beee60ced7d1b10308b88df5acc0892ff174"
+    }
+  ]
+}
