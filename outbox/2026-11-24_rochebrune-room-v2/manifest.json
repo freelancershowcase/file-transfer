@@ -1,0 +1,42 @@
+{
+  "name": "2026-11-24_rochebrune-room-v2",
+  "source": "The Second Toast - Rochebrune room v2",
+  "created": "2026-11-24T21:57:29",
+  "files": [
+    {
+      "path": "Rochebrune_Assets_and_Credits.md",
+      "bytes": 5451,
+      "sha256": "97376c0d8917a6dc46fb3da5ea16c19bfefc9792bc24cba01d6ab863876cc1c1"
+    },
+    {
+      "path": "Rochebrune_Birthday_Locked.png",
+      "bytes": 1506385,
+      "sha256": "cb081d14c5cc0f0c08cbfca61d5263de65d9070ced48a86c24c6d8fbf60a0c8c"
+    },
+    {
+      "path": "Rochebrune_Crimson_Wake.png",
+      "bytes": 1552645,
+      "sha256": "939f238d922819af9594f8bbbc987589ec84260cf1310f55c967556561ef149c"
+    },
+    {
+      "path": "Rochebrune_Dining_Room.blend",
+      "bytes": 4888225,
+      "sha256": "c4071605ceb0a96a16066010e7f24313710364162f55c21fa729707899923cac"
+    },
+    {
+      "path": "Rochebrune_Dining_Room.glb",
+      "bytes": 12294896,
+      "sha256": "d705667396d487341fe0338e2b99bac1f77adff4a610fba5dd513812b1971956"
+    },
+    {
+      "path": "Rochebrune_Room_Handoff.md",
+      "bytes": 5859,
+      "sha256": "bb6e569e169fda33d97fcca445f684741b9926f79990cf6bd89e89b7fdfbd5f6"
+    },
+    {
+      "path": "Rochebrune_Sideboard_Detail.png",
+      "bytes": 1345323,
+      "sha256": "43f4e9c6abd8fa1ade3a58f8a13ec10f61021c5fa0636f9f6acbefe4923f9d92"
+    }
+  ]
+}
