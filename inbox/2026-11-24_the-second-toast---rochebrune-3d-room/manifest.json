@@ -1,0 +1,32 @@
+{
+  "name": "2026-11-24_the-second-toast---rochebrune-3d-room",
+  "source": "The Second Toast - Rochebrune 3D Room",
+  "created": "2026-11-24T17:16:52",
+  "files": [
+    {
+      "path": "Rochebrune_Sideboard_Detail.png",
+      "bytes": 1454063,
+      "sha256": "a762260875010e8231f4dc25746c10a365c32c9d59283d1dae09016d026c1e1e"
+    },
+    {
+      "path": "Rochebrune_Crimson_Wake.png",
+      "bytes": 2443559,
+      "sha256": "1416bd057af6645a8537dd1d0c31ea280787ee8c0107f3df786b408c9a9a3ee1"
+    },
+    {
+      "path": "Rochebrune_Dining_Room.glb",
+      "bytes": 12111272,
+      "sha256": "a58b0572da38642fa4efcb6c05fcaead8e8bd3e122144ece871a86cde4dcd8d7"
+    },
+    {
+      "path": "Rochebrune_Room_Handoff.md",
+      "bytes": 3856,
+      "sha256": "4052fa4da43282ca359e79dba3f4aab9bfdbc08015dae449b2712ac114dc38c1"
+    },
+    {
+      "path": "Rochebrune_Dining_Room.blend",
+      "bytes": 4625843,
+      "sha256": "d91ced0e3a7d6b6bab6af2879b53b5a6c7cf5282354b9384277340817f52cb01"
+    }
+  ]
+}
