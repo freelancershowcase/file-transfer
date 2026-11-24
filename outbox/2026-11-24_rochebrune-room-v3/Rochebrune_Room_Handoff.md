@@ -1,0 +1,82 @@
+# Rochebrune dining room, version 3
+
+*The Second Toast* takes place in this dining room on the evening of Henri De Smet's wake. Version 2 fixes the bugs found in version 1 and relights the room: warm candle and wall light at the table, cool blue-hour light from the window. The scene is still built in meters with the same names, anchors and collision.
+
+| File | Use |
+|---|---|
+| Rochebrune_Dining_Room.blend | Editable source. Open in Blender 5.3 or later (it was saved in 5.3, so older versions may refuse it). Textures are packed. |
+| Rochebrune_Dining_Room.glb | Engine import, 31 MB. Same node structure as version 1, plus the new furniture, the chandelier and one new game light. |
+| Rochebrune_Crimson_Wake.png | Render from CAM_Wake_Wide. |
+| Rochebrune_Sideboard_Detail.png | Render from CAM_Sideboard_Inspection. |
+| Rochebrune_Birthday_Locked.png | Render from CAM_Birthday_Locked. |
+| Rochebrune_Assets_and_Credits.md | Every asset in the room, where it is, and the credits text. |
+| evening_field_2k.hdr | The sky for Godot's WorldEnvironment. |
+
+## Version 3: furnished
+
+The room now has the downloaded assets placed, the window shows the Poly Haven evening_field sky, and the screen shows the projector update the priest is waiting for. Rochebrune_Assets_and_Credits.md lists every asset, its node name, its position and its credit.
+
+New named nodes for the game: Furniture_ArmChair_Green, Furniture_Console_North, Furniture_GothicCabinet_Hall, Furniture_GrandfatherClock, Decor_BrassVase, Decor_AncestorPortrait, Prop_ArchiveProjector, Dressing_ConsoleTea, Dressing_SideboardWine, Dressing_SideboardGoblets. Each piece of furniture has its own -colonly collision box (32 in total now). The place cards are part of Dressing_Tabletop_Mesh.
+
+Changes that affect the game:
+- Room_WindowView is gone. The window now shows the world sky, so in Godot add a WorldEnvironment with evening_field_2k.hdr as the sky or the window will look empty.
+- Chandelier_Mount is gone. Light_Chandelier now pivots at the ceiling.
+- Prop_ProjectionSurface uses the material "Projector update screen". Replace it with the video when the toast plays.
+- The sconce north of the window moved 25 cm toward the window.
+
+## Version 2 changes
+
+| Problem in version 1 | Fix |
+|---|---|
+| The ceiling used the limestone texture tiled every meter, so it looked water-stained. | Painted lime plaster with a soft tonal variation and a fine bump. |
+| The walnut texture repeated every 1.6 m, so the grain on the sideboard and table looked huge. | Grain repeats three times tighter. Polished walnut has a thin clear coat. |
+| Denoising was off, so renders were grainy. | Denoising on, 128 samples, adaptive. |
+| Brass and silver were half metal and the silver was yellow. Crystal glass was yellow. Plates were beige. | Real metal values, neutral silver, clear crystal, ivory porcelain. |
+| No chandelier over a 4.4 m dining table. The warm light on the table came from invisible lamps. | A Flemish-style brass chandelier with eight candle lights in crimson shades. Two invisible fill lights removed or turned down. |
+| The window light hit the ceiling and the glass was saturated blue. | The window light is aimed down at the floor and table, cooler and less saturated. Glass is near clear. |
+| The view outside was a flat picture of stick trees. | Blurred and darkened so it reads as rain and dusk out of focus. Replace it with the Poly Haven HDRI in the asset list for a real view. |
+| The projection screen clipped to pure white. | Matte grey screen fabric. |
+| The fire flames clipped to white because two fire lights sat a few centimetres away and the flames reflected them. | Flames no longer reflect light and glow a deeper orange. The cone shapes are still the static sculpted fire, so use a particle fire in Godot. |
+| Glass rims rendered black because light ran out of bounces inside the glass. | More transmission bounces. |
+| The binder read as a green box. | Brass label holder on the spine and three index tabs at the back. |
+| Henri's chair was named with a curly apostrophe (’), which is easy to mistype in code. | Renamed Henri_head_chair and Collision_Henri_head_chair-colonly. Update any script that used the old name. |
+| Anchor_Camille_Entry existed but was not listed. | Listed below. |
+
+## Layout and staging
+
+The room is 6.72 × 9.54 m with a 3.53 m ceiling. The entrance faces the table and the limestone hearth. The projector, green binder, camcorder and tabletop recorder sit on the west sideboard. The east aisle runs beside the window from the entrance to the hearth. The chandelier hangs over the middle of the table with its lowest point about 2.5 m above the floor.
+
+| Scene element | Find it by name |
+|---|---|
+| Main dialogue and room view | CAM_Wake_Wide |
+| Same angle for both historic takes | CAM_Birthday_Locked |
+| Close shot of the clue props | CAM_Sideboard_Inspection |
+| Character start and checked path | Walk_Spawn, Walk_Aisle_Waypoint, Walk_Fireplace_Waypoint |
+| Story props | Prop_Projector, Prop_Binder, Prop_Camcorder, Prop_TableRecorder, Prop_ProjectionSurface |
+| Dialogue and interaction markers | Anchor_Nadia, Anchor_Etienne, Anchor_Camille_Entry, Anchor_Binder, Anchor_Tape, Anchor_Projector, Anchor_Screen |
+| Chandelier | Light_Chandelier |
+| Henri's empty seat | Henri_head_chair |
+
+## Lighting
+
+Blender uses area lights for the window and soft fills. Godot cannot import area lights, so the GLB carries point lights that stand in for them:
+
+- The three wall lights and their plaster bounces
+- The three votives and two fire lights
+- Chandelier warm light (one light standing in for the six candles; it is hidden in Blender renders)
+- GameFill_BlueHour for the window side
+
+In Godot, add a WorldEnvironment with the evening_field HDRI from the asset list as the sky, at low energy, so the glass and brass have something to reflect.
+
+## Swap in your own furniture
+
+1. Find any Furniture_ root, Light_Chandelier or the chair roots. Each pivot is at floor level, except the chandelier, which pivots at the ceiling.
+2. Import the replacement at the same pivot and match its size in meters. The table is 1.45 × 4.42 m and 0.806 m high. The sideboard top is about 1.03 m high.
+3. Hide or delete the old mesh. Resize the collision proxy under the furniture root to fit.
+4. Keep the east aisle clear and check the route with a capsule of 0.29 m radius and 1.76 m height.
+
+## Bring it into Godot
+
+Import the GLB and instance its scene. Attach the controller at Walk_Spawn and wire the evidence interactions to the named anchors. Meshes ending in -colonly import as collision only. Keep the paper clues legible in the inspection UI and use the 3D objects as interaction points.
+
+This version was checked in Blender 5.3: every name listed above exists in the GLB, there are 32 collision bodies, and the GLB has about 394,000 triangles. It was not opened in Godot. Walk the route once after importing.
