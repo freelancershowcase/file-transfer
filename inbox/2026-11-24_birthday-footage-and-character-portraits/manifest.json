@@ -1,0 +1,217 @@
+{
+  "name": "2026-11-24_birthday-footage-and-character-portraits",
+  "source": "Birthday footage and character portraits",
+  "created": "2026-11-24T20:25:27",
+  "files": [
+    {
+      "path": "Character_Expression_Guide.jpg",
+      "bytes": 307365,
+      "sha256": "5ab6401fbe8d51c6eaf5521bfef2a8ebaedb878162feaebd25301bbaf4d5b37e"
+    },
+    {
+      "path": "The_Second_Toast_Birthday_and_Cast_v01.zip",
+      "bytes": 59670946,
+      "sha256": "ad7026169e79e53b07d429b07500a052adb750964b443438b01ba33a209ce941"
+    },
+    {
+      "path": "expression_cues.csv",
+      "bytes": 7322,
+      "sha256": "146d7ff5731debc35dfefed14643a3cc1ebdec0d31e30582d0159e69416faeff"
+    },
+    {
+      "path": "01_Original_Birthday_Toast.mp4",
+      "bytes": 1607462,
+      "sha256": "fada090c1f47efac4fc2bf530f35573f74e29e8124e06b855a33b78ded5b51f5"
+    },
+    {
+      "path": "02_Approved_Birthday_Toast.mp4",
+      "bytes": 1540891,
+      "sha256": "65f0ecdf03e99be1d7e0ce92c92316bc14e657676539ff0cb8a9abec8b8509fc"
+    },
+    {
+      "path": "03_Between_Takes_Table_Mic.wav",
+      "bytes": 3072044,
+      "sha256": "28500ae1f352b8c83c4edb4679b59a4ee64b4605b1a5bd86c76fc9981f4ca6ec"
+    },
+    {
+      "path": "Character portraits/Colette De Smet/colette_profile_listening.png",
+      "bytes": 469929,
+      "sha256": "1d5c41959058fa0ea8b7a60fab057d07eaf6ad64c069e878f583cbb66a135f30"
+    },
+    {
+      "path": "Character portraits/Colette De Smet/colette_hosting.png",
+      "bytes": 415327,
+      "sha256": "ad525ca8038d196a71cf3a24a5c92684add303316212eb0d22fe01377669e6be"
+    },
+    {
+      "path": "Character portraits/Colette De Smet/colette_correcting.png",
+      "bytes": 415456,
+      "sha256": "55aa78f52bee4ffeaeffd32346424cd95b8214c687e9ef27ab8965dbfedda535"
+    },
+    {
+      "path": "Character portraits/Colette De Smet/colette_letting_go.png",
+      "bytes": 424994,
+      "sha256": "c1c2845668d0ce7bdeb6e4b67754211aaa1d86346557dc510701cf32852c7617"
+    },
+    {
+      "path": "Character portraits/Colette De Smet/colette_bristling.png",
+      "bytes": 416650,
+      "sha256": "2281f2538aae45877b5b96ef472483abe0ad5b9efeebb47b87041ec6ea73fd8f"
+    },
+    {
+      "path": "Character portraits/\u00c9tienne De Smet/etienne_profile_listening.png",
+      "bytes": 395062,
+      "sha256": "64e51d88f2e1223f2687d7079619bf15ce5089e3fef2a332060e56391b5ae092"
+    },
+    {
+      "path": "Character portraits/\u00c9tienne De Smet/etienne_wounded.png",
+      "bytes": 387046,
+      "sha256": "9d20c28348194773bf13b71ad27d95abfee064e46747ca0a6bbb03b72e14eb5a"
+    },
+    {
+      "path": "Character portraits/\u00c9tienne De Smet/etienne_hopeful.png",
+      "bytes": 377922,
+      "sha256": "96d7bc8c1333f127a38912c4ce6b8e2ceaa0c2ac285773d520ddc4b46d26f351"
+    },
+    {
+      "path": "Character portraits/\u00c9tienne De Smet/etienne_composed.png",
+      "bytes": 370828,
+      "sha256": "7d4b735d3928ae1c32d728803fc24d246a7e71c28e7175e12fbca2c5e26b4b94"
+    },
+    {
+      "path": "Character portraits/\u00c9tienne De Smet/etienne_exposed.png",
+      "bytes": 371933,
+      "sha256": "14e9c906ea0a2dfe93a409ad7ef54cb220872bfe6386b911f2f1f3e07989e86d"
+    },
+    {
+      "path": "Character portraits/Elise Han/elise_resolute.png",
+      "bytes": 498555,
+      "sha256": "4291624e103b78f3a98d481dddac77ae0dac12b2ddc46284ba5211ce5ba5ac78"
+    },
+    {
+      "path": "Character portraits/Elise Han/elise_withdrawing.png",
+      "bytes": 503867,
+      "sha256": "1507ace78ea7f13e3b373ba6ed7ac5f88b58f02371a752b36911347d9a334290"
+    },
+    {
+      "path": "Character portraits/Elise Han/elise_profile_monitoring.png",
+      "bytes": 503274,
+      "sha256": "0b2a2f54a1c733be9aa49a047dc8bd3f6dcaa6ac5045c7539a058ea7651e5dd0"
+    },
+    {
+      "path": "Character portraits/Elise Han/elise_conspiratorial.png",
+      "bytes": 503746,
+      "sha256": "e903ccc0789625561328f2a49d632b07d2e76303764bde027dc8c2e917c69631"
+    },
+    {
+      "path": "Character portraits/Elise Han/elise_profile_looking_back.png",
+      "bytes": 422981,
+      "sha256": "23438bdd2291f7ebd679d7223393cefc0e9d7553ad8676b2b86c6c8f69ac697c"
+    },
+    {
+      "path": "Character portraits/Elise Han/elise_appraising.png",
+      "bytes": 505329,
+      "sha256": "53aacb065d21d5b4145af0bae3efac911029bae4ce388d4dc8de68485323d15b"
+    },
+    {
+      "path": "Character portraits/Owen Mercer/owen_profile_considering.png",
+      "bytes": 444376,
+      "sha256": "bbe270d0c056c49b6e7940f56fa8a0d0a25c508ef03522798b6ba8902ef10211"
+    },
+    {
+      "path": "Character portraits/Owen Mercer/owen_sociable.png",
+      "bytes": 455165,
+      "sha256": "f23b00ef2dc247c7a4c76b09d9626bae903353afca3eae1f8dd49c0196fc002f"
+    },
+    {
+      "path": "Character portraits/Owen Mercer/owen_disarmed.png",
+      "bytes": 455605,
+      "sha256": "2f6182370965b2837009a32acbc5b67fccd1be1385ea313dd0dd5be46a8147fb"
+    },
+    {
+      "path": "Character portraits/Owen Mercer/owen_calculating.png",
+      "bytes": 454629,
+      "sha256": "92b38bb4705d9e7ef509469fde06b64086f41b4ed46946c3c035d3a9a44d4d07"
+    },
+    {
+      "path": "Character portraits/Owen Mercer/owen_committed.png",
+      "bytes": 457389,
+      "sha256": "483c45cd54f9d66b7d346f839a08c7c5fb3ef3e50c68dc4b5663abcbf81a3cae"
+    },
+    {
+      "path": "Character portraits/Henri De Smet/henri_performing.png",
+      "bytes": 516575,
+      "sha256": "72bd7e6d072eebff6216cee779a1125dddc5a8d7e8ff631f2662bb129dec706f"
+    },
+    {
+      "path": "Character portraits/Henri De Smet/henri_waiting.png",
+      "bytes": 485976,
+      "sha256": "6a4d2d9a90d4235cb4ea58cce4f9b2e35e511d15faa84435ba5d5682e8ea8917"
+    },
+    {
+      "path": "Character portraits/Henri De Smet/henri_profile_waiting.png",
+      "bytes": 486075,
+      "sha256": "50fcba1ba92d44a103e33709ef2c9cb97533abd9bc98b4cbe9a56dc9caf99829"
+    },
+    {
+      "path": "Character portraits/Henri De Smet/henri_observing.png",
+      "bytes": 481837,
+      "sha256": "357c379ea3e6bdac167127e9422939c79826331235c7da9b9179b7ce2765cda8"
+    },
+    {
+      "path": "Character portraits/Henri De Smet/henri_offering.png",
+      "bytes": 483794,
+      "sha256": "8531a2fbe93cf1c4a3fbf449a5d100908fb6f6bd9b8d0b9e508c97b44f5cbfab"
+    },
+    {
+      "path": "Character portraits/Nadia De Smet/nadia_insistent.png",
+      "bytes": 388545,
+      "sha256": "a75ce0af84496932af8530ceecc3f10e1a42bfe7aff9f0abeebd7c04187d144f"
+    },
+    {
+      "path": "Character portraits/Nadia De Smet/nadia_weary_tenderness.png",
+      "bytes": 379518,
+      "sha256": "fdb454cbf6a05887dfd24912412d1d7c4e78224171d7035fb3dee4fe768feddf"
+    },
+    {
+      "path": "Character portraits/Nadia De Smet/nadia_profile_listening.png",
+      "bytes": 425651,
+      "sha256": "9110e585be7f7a83b75655ed9169a4cc13009373087df6ad904f2124566cf735"
+    },
+    {
+      "path": "Character portraits/Nadia De Smet/nadia_assessing.png",
+      "bytes": 382033,
+      "sha256": "6bc540052c513971b9bb9345042fe994752196ea26eaa1e223f6d3e300e4df09"
+    },
+    {
+      "path": "Character portraits/Nadia De Smet/nadia_accountable.png",
+      "bytes": 382328,
+      "sha256": "f19011936a608a97acf34bf7773e960754cf997cabca99c7c70ed976a7809292"
+    },
+    {
+      "path": "Character portraits/Camille De Smet/camille_profile_reviewing.png",
+      "bytes": 400239,
+      "sha256": "8a6265e07f2417e4bb69b0c5d07843898ea028fd0e8eb75a6135021f1409c8c8"
+    },
+    {
+      "path": "Character portraits/Camille De Smet/camille_decided.png",
+      "bytes": 404756,
+      "sha256": "09411407c8353823ef4045e4ce3205a93678901ce0975440edcad1f1b25ca450"
+    },
+    {
+      "path": "Character portraits/Camille De Smet/camille_skeptical.png",
+      "bytes": 400855,
+      "sha256": "7f2ee229db0938d09807433bf5f309b2e07b7a726bf3baf50fcd2fcd188b8fbc"
+    },
+    {
+      "path": "Character portraits/Camille De Smet/camille_tender.png",
+      "bytes": 410751,
+      "sha256": "c337767a86380702ea61a0bb1a67c9073d40a5dbc51a4cc75fd3f058ae1cfd1c"
+    },
+    {
+      "path": "Character portraits/Camille De Smet/camille_listening.png",
+      "bytes": 399780,
+      "sha256": "ab807a7470a87a2e226bf4cb66a209001b21062be2247b9639c5d634851e1398"
+    }
+  ]
+}

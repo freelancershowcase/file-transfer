@@ -1,0 +1,37 @@
+character,display_name,expression,asset,scene,trigger,direction
+henri,Henri De Smet,observing,Characters/henri/henri_observing.png,"Birthday, both takes",Henri checks the room before raising his glass.,Hold through the room tone.
+henri,Henri De Smet,offering,Characters/henri/henri_offering.png,Original birthday take,Henri addresses the person who signed for the thirty-one.,Look beyond the frame. Keep the recipient unnamed.
+henri,Henri De Smet,waiting,Characters/henri/henri_waiting.png,Original birthday take,"After the promise of the chair, he waits.",Leave space for an answer before the cut.
+henri,Henri De Smet,performing,Characters/henri/henri_performing.png,Approved birthday take,The family applauds the endorsement.,The polished smile arrives with the applause.
+etienne,Étienne De Smet,composed,Characters/etienne/etienne_composed.png,Private meeting,He offers to bring the proposal already in the binder.,Let the practiced answer land before breaking his composure.
+etienne,Étienne De Smet,exposed,Characters/etienne/etienne_exposed.png,"Investigation, sideboard",He asks whether he appears in the first take.,"Switch on the question, before Camille answers."
+etienne,Étienne De Smet,hopeful,Characters/etienne/etienne_hopeful.png,Approved birthday take,His grandfather finally speaks his name.,Keep his eyes on Henri as the unseen guests clap.
+etienne,Étienne De Smet,wounded,Characters/etienne/etienne_wounded.png,"Investigation, private interview",He admits he waited in the hall to be called in.,Hold through the admission that he wanted to hear his name once.
+nadia,Nadia De Smet,assessing,Characters/nadia/nadia_assessing.png,"Investigation, first approach",Camille asks what Henri meant to say.,Let her gauge how much Camille already knows.
+nadia,Nadia De Smet,accountable,Characters/nadia/nadia_accountable.png,"Investigation, transfer shown",She acknowledges signing the transfer in her own name.,Meet Camille’s gaze on the admission.
+nadia,Nadia De Smet,insistent,Characters/nadia/nadia_insistent.png,"The House Toast, breakfast",She gives Étienne the callback register.,Keep the look through his request for an easy first call.
+nadia,Nadia De Smet,weary_tenderness,Characters/nadia/nadia_weary_tenderness.png,"Investigation, after admission",She recalls the woman who stopped checking her diary.,Let her look away before answering.
+elise,Elise Han,appraising,Characters/elise/elise_appraising.png,"Arrival, after the projection",She asks which take Camille received.,Give Camille a beat to realize the question is literal.
+elise,Elise Han,conspiratorial,Characters/elise/elise_conspiratorial.png,"Arrival, invited to co-edit",She asks for a chair after spending the birthday on her feet.,Let the shared joke release tension.
+elise,Elise Han,withdrawing,Characters/elise/elise_withdrawing.png,"Arrival, solo edit chosen",Camille asks her to leave the footage.,She still explains where the mic recording begins.
+elise,Elise Han,resolute,Characters/elise/elise_resolute.png,"On the Record, public screening",She and Camille have agreed what evidence to show.,Switch as she gives the verified cut her backing.
+colette,Colette De Smet,hosting,Characters/colette/colette_hosting.png,Arrival,She asks Camille to sit beside her.,Treat it first as a genuine invitation.
+colette,Colette De Smet,correcting,Characters/colette/colette_correcting.png,"Arrival, seating exchange",She expected the breakfast chairs and voting chairs to match.,Keep the hospitality while the implication lands.
+colette,Colette De Smet,bristling,Characters/colette/colette_bristling.png,"Private meeting, listing discussed",Étienne speaks about her home while she is in the room.,Switch on “I live there.”
+colette,Colette De Smet,letting_go,Characters/colette/colette_letting_go.png,"The House on the Market, epilogue",She and Camille lift the family portrait from the wall.,Hold while her hands are still on the frame.
+camille,Camille De Smet,listening,Characters/camille/camille_listening.png,"Arrival, edit station",Elise says there were two takes.,Use as the listener reaction while the recorder is handed over.
+camille,Camille De Smet,skeptical,Characters/camille/camille_skeptical.png,"Investigation, sideboard",Étienne asks whether he appears in the first take.,Camille asks him to recall where he actually stood.
+camille,Camille De Smet,tender,Characters/camille/camille_tender.png,"The House on the Market, epilogue",Camille takes the weight of the family portrait.,Stay with Colette through the silence.
+camille,Camille De Smet,decided,Characters/camille/camille_decided.png,"Private meeting, revised proposal",Camille asks both relatives to back the listing.,Bring the documents into view before switching the portrait.
+owen,Owen Mercer,sociable,Characters/owen/owen_sociable.png,"Buyer route, opening conversation",Owen invites Camille to hear the terms.,Play the ease of someone accustomed to making a deal.
+owen,Owen Mercer,calculating,Characters/owen/owen_calculating.png,"Buyer route, private meeting",Camille asks what the heirs will give up.,Take a beat to price the holdback before answering.
+owen,Owen Mercer,disarmed,Characters/owen/owen_disarmed.png,Optional conversation about Claire,Elise’s letter changes how he understands his mother’s role.,Leave the sale out of his reaction for a moment.
+owen,Owen Mercer,committed,Characters/owen/owen_committed.png,"The Clean Exit, amended offer",Owen secures the written repayment and branch provisions.,Return to the table with the cost of his agreement settled.
+henri,Henri De Smet,profile_waiting,Characters/henri/henri_profile_waiting.png,"Birthday, editorial coverage",The family watches Henri wait for an answer.,Alternate portrait for the evidence viewer. The original evidence video stays on its locked camera.
+etienne,Étienne De Smet,profile_listening,Characters/etienne/etienne_profile_listening.png,"Investigation, sideboard",Étienne sees the frozen image of his grandfather.,He turns toward the paused playback.
+nadia,Nadia De Smet,profile_listening,Characters/nadia/nadia_profile_listening.png,"Private meeting, stewardship route",Nadia listens to the proposed distribution delay.,Hold her in profile until she gives her terms.
+owen,Owen Mercer,profile_considering,Characters/owen/owen_profile_considering.png,"Buyer route, private meeting",Owen reads the suggested holdback.,Let him look down before he answers.
+colette,Colette De Smet,profile_listening,Characters/colette/colette_profile_listening.png,"Private meeting, deed to the house",She overhears the heirs discussing where she will live.,Hold the profile before she speaks up.
+elise,Elise Han,profile_monitoring,Characters/elise/elise_profile_monitoring.png,"Screening, projection desk",Elise watches the frame before taking her cue from Camille.,Keep the monitor outside the portrait silhouette.
+camille,Camille De Smet,profile_reviewing,Characters/camille/camille_profile_reviewing.png,"Investigation, editing desk",Camille listens to the gap between takes.,"Use while the microphone audio plays, with the transcript available."
+elise,Elise Han,profile_looking_back,Characters/elise/elise_profile_looking_back.png,"The Empty Chair, departure",Elise looks back toward the table before leaving.,Hold before the last exchange with Camille.
