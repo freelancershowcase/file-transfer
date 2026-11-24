@@ -1,0 +1,17 @@
+{
+  "name": "2026-11-25_story-objects-plan",
+  "source": "The Second Toast - story objects plan",
+  "created": "2026-11-25T00:03:16",
+  "files": [
+    {
+      "path": "Rochebrune_Story_Objects.md",
+      "bytes": 8528,
+      "sha256": "e203bc057e9ad7bc0622b7e618c85fda6ce1bbaa668152428e8145f54a48ee53"
+    },
+    {
+      "path": "story_objects.csv",
+      "bytes": 1759,
+      "sha256": "684b5847f82177b97abd5f32c35980beb12e49144fb4a87f43bd0eb100339355"
+    }
+  ]
+}

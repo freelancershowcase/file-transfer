@@ -1,0 +1,12 @@
+id,object_file,node,owner,path,view,state,unlock,reveals,evidence_links,endings
+henri_chair,WoodenChair_01,Henri_head_chair,Henri,succession,wide;birthday,placed,,The chair in the toast stays empty all evening,A,3;6
+retake_chair,chinese_screen_panels + dining chair,Prop_ServiceScreen;Prop_RetakeChair,Nadia;Elise,retake,wide,hidden,heard:E,Nadia's birthday place card in the chair moved into frame,G,
+nadia_cigarette_case,cigarette_case,Prop_CigaretteCase,Nadia,retake,wide,placed,note needs heard:E,Henri's engraving; Nadia's note: pledge first then the name,E;F,
+colette_appointment_book,binder_notebook,Prop_AppointmentBook,Colette,families,wide;birthday,placed,page needs heard:voicemail,Weekly visits to an affected family,B,
+family_voicemail,cassette_player,Prop_VoicemailTape,Thirty-one families via Colette,families,sideboard,placed,opened:correspondence,"""I've started saying it already happened.""",B,
+claire_suitcase,vintage_suitcase,Prop_ClaireSuitcase,Owen via Claire,owen,wide,hidden,talked:owen_sale_terms,Claire's letter and repayment,,4
+surveyor_binoculars,vintage_binocular,Prop_SurveyorBinoculars,Owen via buyer,sale,wide,placed,,Buyer walked the grounds during mourning week,H,4
+flood_life_jacket,life_jacket,Prop_FloodLifeJacket,Etienne,flood,wide,placed,,Chapel name; Etienne's night of the flood,,2
+photographer_camera,Camera_01,Prop_PhotographerCamera,Company photographer,arrival,sideboard;wide,placed,,Memorial portrait package at the family rate,,2;6
+henri_pocket_watch,vintage_pocket_watch,,Henri now Etienne,succession,,later,sideboard scene,Colette gave Etienne Henri's watch as the heir's due,F,
+henri_chess_set,chess_set,,Henri and Nadia,nadia,,later,private meeting with Nadia,Their Sunday game paused since the birthday,,3
