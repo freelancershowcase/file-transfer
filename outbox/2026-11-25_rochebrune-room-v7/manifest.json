@@ -1,0 +1,75 @@
+{
+  "folder": "2026-11-25_rochebrune-room-v7",
+  "files": [
+    {
+      "path": "Rochebrune_Room_Handoff.md",
+      "bytes": 10144,
+      "sha256": "7de2a37e294562b4f9733b1daeff7e82a83bf8bff67d92247a6e9a8d97f71e1b"
+    },
+    {
+      "path": "Rochebrune_Test_Project/README.txt",
+      "bytes": 327,
+      "sha256": "5d7272d86f641b72f7201abb12ddf5121a05fbd4ae7f1ea2b35470fdaacf1477"
+    },
+    {
+      "path": "Rochebrune_Test_Project/main.tscn",
+      "bytes": 180,
+      "sha256": "cd4880cc561aafc0baa8d775811361c27ea0f1ba95908f94835ded6eadb5807a"
+    },
+    {
+      "path": "Rochebrune_Test_Project/project.godot",
+      "bytes": 582,
+      "sha256": "70e5b71733ccc044150a0c91492366110e314d3fddaeb1b833f1c1e9678a6d89"
+    },
+    {
+      "path": "Rochebrune_Test_Project/room/Rochebrune_Dining_Room.glb",
+      "bytes": 63433140,
+      "sha256": "f21c29d174e73b0f11527abe982e3cab05bbfcbbbb8cb5d5fca9d8b78df21b63"
+    },
+    {
+      "path": "Rochebrune_Test_Project/fire/fire.gdshader",
+      "bytes": 1493,
+      "sha256": "e7d5a2414509b9ed6b473cba312e43d74f7035e6fa35b21ed2fda1c6a09f8c4c"
+    },
+    {
+      "path": "Rochebrune_Test_Project/fire/flame.png",
+      "bytes": 170017,
+      "sha256": "acec868542f836ad99ce45b45f714e032b75323c995b361203723a0fea142e14"
+    },
+    {
+      "path": "Rochebrune_Test_Project/fire/flame_noise.png",
+      "bytes": 48857,
+      "sha256": "b3459c36075fb64ea552f86a193d491dda2c54278faebb004ca05a775bebf27d"
+    },
+    {
+      "path": "Rochebrune_Test_Project/sky/rochebrune_blue_hour.hdr",
+      "bytes": 5828765,
+      "sha256": "8f15f2a15935118921ce7cd4b33e967003120ea22c5a33dfc83017a713658b93"
+    },
+    {
+      "path": "Rochebrune_Test_Project/scripts/fly_camera.gd",
+      "bytes": 3569,
+      "sha256": "431a380be6cd641692eda18d38e55ff189e5ee12cd800038f86fa8ad5e78b2a7"
+    },
+    {
+      "path": "Rochebrune_Test_Project/scripts/room_tester.gd",
+      "bytes": 17597,
+      "sha256": "036737b8afbab130134963d2bafd74e2aa86ad2d60b5477807e73b2a34f73871"
+    },
+    {
+      "path": "Source/fix_glb.py",
+      "bytes": 2227,
+      "sha256": "6eb1636c77d847419d70ddca1cce5ff444474d1366bcf27ca90e1d548358aff8"
+    },
+    {
+      "path": "Stills/01_Wake_Arrival.png",
+      "bytes": 2322896,
+      "sha256": "db44152979a922548d0333c2e877991a2b27629d4c609265d666a0861752ade2"
+    },
+    {
+      "path": "Stills/02_Wake_The_Empty_Chair.png",
+      "bytes": 2434254,
+      "sha256": "3b0351511171d8ab29ee25b34817bb33a04ffc0031214228664a8500ca54ca3a"
+    }
+  ]
+}
