@@ -1,0 +1,19 @@
+[remap]
+
+importer="csv_translation"
+type="Translation"
+uid="uid://bq2qm7dwc3752"
+
+[deps]
+
+files=["res://story/bindings.object.translation", "res://story/bindings.node.translation", "res://story/bindings.owner.translation", "res://story/bindings.path.translation", "res://story/bindings.view.translation", "res://story/bindings.state.translation", "res://story/bindings.unlock.translation", "res://story/bindings.reveals.translation", "res://story/bindings.evidence.translation", "res://story/bindings.endings.translation", "res://story/bindings.scene.translation", "res://story/bindings.scenario.translation"]
+
+source_file="res://story/bindings.csv"
+dest_files=["res://story/bindings.object.translation", "res://story/bindings.node.translation", "res://story/bindings.owner.translation", "res://story/bindings.path.translation", "res://story/bindings.view.translation", "res://story/bindings.state.translation", "res://story/bindings.unlock.translation", "res://story/bindings.reveals.translation", "res://story/bindings.evidence.translation", "res://story/bindings.endings.translation", "res://story/bindings.scene.translation", "res://story/bindings.scenario.translation"]
+
+[params]
+
+compress=1
+delimiter=0
+unescape_keys=false
+unescape_translations=true

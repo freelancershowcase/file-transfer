@@ -1,0 +1,123 @@
+{
+  "_about": "What the crosshair calls each thing, and its verb: look, take or talk. Edit freely.",
+  "henri_chair": [
+    "Henri's chair",
+    "look"
+  ],
+  "retake_chair": [
+    "The service screen",
+    "look"
+  ],
+  "nadia_cigarette_case": [
+    "Cigarette case",
+    "look"
+  ],
+  "colette_appointment_book": [
+    "Appointment book",
+    "look"
+  ],
+  "family_voicemail": [
+    "Voicemail tape",
+    "take"
+  ],
+  "claire_suitcase": [
+    "Claire's suitcase",
+    "look"
+  ],
+  "surveyor_binoculars": [
+    "Binoculars",
+    "take"
+  ],
+  "flood_life_jacket": [
+    "Life jacket",
+    "look"
+  ],
+  "photographer_camera": [
+    "The photographer's camera",
+    "look"
+  ],
+  "henri_pocket_watch": [
+    "Henri's pocket watch",
+    "take"
+  ],
+  "henri_chess_set": [
+    "Folding chessboard",
+    "look"
+  ],
+  "family_photo": [
+    "Family photograph",
+    "look"
+  ],
+  "reel_tin": [
+    "Reel tin",
+    "take"
+  ],
+  "binder": [
+    "Binder",
+    "look"
+  ],
+  "camcorder": [
+    "Camcorder",
+    "look"
+  ],
+  "table_recorder": [
+    "Tabletop recorder",
+    "look"
+  ],
+  "screening_projector": [
+    "Projector",
+    "look"
+  ],
+  "archive_projector": [
+    "Archive projector",
+    "look"
+  ],
+  "correspondence": [
+    "Letters",
+    "take"
+  ],
+  "memorial_program": [
+    "Memorial program",
+    "take"
+  ],
+  "grandfather_clock": [
+    "Grandfather clock",
+    "look"
+  ],
+  "ancestor_portrait": [
+    "Old portrait",
+    "look"
+  ],
+  "place_cards": [
+    "Place cards",
+    "look"
+  ],
+  "tea_set": [
+    "Tea set",
+    "look"
+  ],
+  "green_armchair": [
+    "Armchair",
+    "look"
+  ],
+  "wine_goblets": [
+    "Goblets",
+    "look"
+  ],
+  "brass_vase": [
+    "Brass vase",
+    "look"
+  ],
+  "bouquet_gap": [
+    "Where the flowers stood",
+    "look"
+  ],
+  "bouquet_mark": [
+    "The flowers",
+    "look"
+  ],
+  "birthday_store": [
+    "Things from the birthday",
+    "look"
+  ]
+}

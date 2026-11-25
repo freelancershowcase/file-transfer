@@ -1,0 +1,421 @@
+{
+  "_about": "Where everyone is, scene by scene. Coordinates are Godot metres: x runs west (-) to east (+, the windows), z runs north (-, the fireplace) to south (+, the hall entry). A scene lists only the people in the room; anyone not listed leaves. Poses: standing (feet on the floor), seated (forearms on the tabletop; the mark sits at the table edge in front of the chair), armchair (Colette with the armchair). 'camille' in a scene moves Camille to that spot when the scene starts and turns her toward 'look', so seated people are always seen across the table. 'cues' fire when a line or staging paragraph contains 'when'. 'welcome' is Colette's walk at arrival: each stop moves her (colette_to, through the listed marks in order), turns Camille toward the person introduced and plays the lines written under '## ARRIVAL · The welcome walk' (### At the door, ### Elise ...), or the beat in brackets until they're written. 'endings' sets who sits in Henri's chair and who gives the second toast.",
+  "people": {
+    "colette": {
+      "name": "Colette",
+      "height": 1.62,
+      "face": "hosting"
+    },
+    "etienne": {
+      "name": "Étienne",
+      "height": 1.82,
+      "face": "composed"
+    },
+    "nadia": {
+      "name": "Nadia",
+      "height": 1.71,
+      "face": "assessing"
+    },
+    "owen": {
+      "name": "Owen",
+      "height": 1.86,
+      "face": "sociable"
+    },
+    "elise": {
+      "name": "Elise",
+      "height": 1.65,
+      "face": "appraising"
+    }
+  },
+  "marks": {
+    "armchair": {
+      "x": -2.75,
+      "z": -3.3,
+      "pose": "armchair",
+      "seat_h": 0.44
+    },
+    "beside_head_w": {
+      "x": -1.4,
+      "z": -1.53,
+      "pose": "seated"
+    },
+    "beside_head_e": {
+      "x": -0.02,
+      "z": -1.53,
+      "pose": "seated"
+    },
+    "east_3": {
+      "x": -0.02,
+      "z": -0.5,
+      "pose": "seated"
+    },
+    "east_2": {
+      "x": -0.02,
+      "z": 0.53,
+      "pose": "seated"
+    },
+    "west_3": {
+      "x": -1.4,
+      "z": -0.5,
+      "pose": "seated"
+    },
+    "west_2": {
+      "x": -1.4,
+      "z": 0.53,
+      "pose": "seated"
+    },
+    "sideboard_north": {
+      "x": -2.18,
+      "z": -0.4,
+      "pose": "standing"
+    },
+    "glasses": {
+      "x": -2.2,
+      "z": 2.35,
+      "pose": "standing"
+    },
+    "desk": {
+      "x": -2.15,
+      "z": 0.95,
+      "pose": "standing"
+    },
+    "projector": {
+      "x": -2.15,
+      "z": 1.75,
+      "pose": "standing"
+    },
+    "window": {
+      "x": 2.7,
+      "z": -0.7,
+      "pose": "standing"
+    },
+    "window_table": {
+      "x": 2.1,
+      "z": -3.05,
+      "pose": "standing"
+    },
+    "console": {
+      "x": -1.2,
+      "z": -3.4,
+      "pose": "standing"
+    },
+    "hearth_w": {
+      "x": -0.15,
+      "z": -2.8,
+      "pose": "standing"
+    },
+    "hearth_e": {
+      "x": 0.75,
+      "z": -2.8,
+      "pose": "standing"
+    },
+    "hearth_far_e": {
+      "x": 1.55,
+      "z": -3.0,
+      "pose": "standing"
+    },
+    "hearth_far_w": {
+      "x": -1.1,
+      "z": -3.0,
+      "pose": "standing"
+    },
+    "door": {
+      "x": 0.15,
+      "z": 3.45,
+      "pose": "standing"
+    },
+    "w_corridor_s": {
+      "x": -1.98,
+      "z": 3.0,
+      "pose": "standing"
+    },
+    "near_elise": {
+      "x": -1.98,
+      "z": 2.3,
+      "pose": "standing"
+    },
+    "near_nadia": {
+      "x": -2.1,
+      "z": -0.02,
+      "pose": "standing"
+    },
+    "w_corridor_n": {
+      "x": -1.98,
+      "z": -2.95,
+      "pose": "standing"
+    },
+    "near_etienne": {
+      "x": 0.2,
+      "z": -2.95,
+      "pose": "standing"
+    },
+    "near_owen": {
+      "x": 1.55,
+      "z": -2.55,
+      "pose": "standing"
+    },
+    "head": {
+      "x": -0.71,
+      "z": -2.22,
+      "pose": "seated",
+      "seat_h": 0.47
+    }
+  },
+  "scenes": {
+    "ARRIVAL": {
+      "cast": {
+        "colette": "armchair",
+        "nadia": "sideboard_north",
+        "etienne": "hearth_e",
+        "owen": "window_table",
+        "elise": "projector"
+      },
+      "cues": [
+        {
+          "when": "Colette leaves the armchair",
+          "who": "colette",
+          "to": "beside_head_w"
+        },
+        {
+          "when": "I expected to put the chairs in the same places",
+          "who": "colette",
+          "face": "correcting"
+        },
+        {
+          "when": "My grandchild is going to say grace",
+          "who": "colette",
+          "face": "hosting"
+        }
+      ]
+    },
+    "ARRIVAL/At the table · Grace and the projector test": {
+      "cast": {
+        "colette": "beside_head_w",
+        "nadia": "sideboard_north",
+        "etienne": "hearth_e",
+        "owen": "window_table",
+        "elise": "projector"
+      },
+      "camille": {
+        "x": 0.75,
+        "z": -1.05,
+        "look": "colette"
+      },
+      "cues": [
+        {
+          "when": "I expected to put the chairs in the same places",
+          "who": "colette",
+          "face": "correcting"
+        },
+        {
+          "when": "My grandchild is going to say grace",
+          "who": "colette",
+          "face": "hosting"
+        },
+        {
+          "when": "Which take did Colette give you?",
+          "who": "elise",
+          "face": "conspiratorial"
+        },
+        {
+          "when": "Then leave me a chair",
+          "who": "elise",
+          "face": "withdrawing"
+        }
+      ]
+    },
+    "INVESTIGATE": {
+      "cast": {
+        "colette": "console",
+        "etienne": "sideboard_north",
+        "nadia": "window",
+        "owen": "hearth_far_e",
+        "elise": "projector"
+      },
+      "cues": [
+        {
+          "when": "Am I in the first one?",
+          "who": "etienne",
+          "face": "exposed"
+        },
+        {
+          "when": "I was in the hall waiting",
+          "who": "etienne",
+          "face": "wounded"
+        },
+        {
+          "when": "Do you want me to leave it there",
+          "who": "etienne",
+          "face": "hopeful"
+        },
+        {
+          "when": "If you wanted a cigarette",
+          "who": "nadia",
+          "face": "assessing"
+        },
+        {
+          "when": "I remember him practising where to look",
+          "who": "nadia",
+          "face": "weary_tenderness"
+        },
+        {
+          "when": "I used to say she got out early",
+          "who": "nadia",
+          "face": "weary_tenderness"
+        },
+        {
+          "when": "She had my good dish",
+          "who": "colette",
+          "face": "letting_go"
+        },
+        {
+          "when": "I liked having somewhere to go on Thursday",
+          "who": "colette",
+          "face": "letting_go"
+        },
+        {
+          "when": "Mom tied a green ribbon",
+          "who": "owen",
+          "face": "disarmed"
+        },
+        {
+          "when": "She kept the receipt",
+          "who": "owen",
+          "face": "disarmed"
+        },
+        {
+          "when": "An abandoned pair of binoculars",
+          "who": "owen",
+          "face": "calculating"
+        }
+      ]
+    },
+    "PRIVATE MEETING": {
+      "cast": {
+        "colette": "glasses",
+        "etienne": "sideboard_north",
+        "nadia": "window_table",
+        "owen": "window",
+        "elise": "projector"
+      }
+    },
+    "SCREENING": {
+      "cast": {
+        "colette": "beside_head_w",
+        "etienne": "beside_head_e",
+        "nadia": "east_3",
+        "owen": "west_3",
+        "elise": "projector"
+      },
+      "camille": {
+        "x": -2.2,
+        "z": 1.15,
+        "look": "etienne"
+      }
+    },
+    "VOTE": {
+      "cast": {
+        "colette": "beside_head_w",
+        "etienne": "beside_head_e",
+        "nadia": "east_3",
+        "owen": "west_3",
+        "elise": "west_2"
+      },
+      "camille": {
+        "x": -0.71,
+        "z": 2.95,
+        "look": "colette"
+      }
+    },
+    "E6": {
+      "cast": {
+        "owen": "hearth_far_w",
+        "nadia": "hearth_w",
+        "etienne": "hearth_e",
+        "colette": "hearth_far_e"
+      },
+      "camille": {
+        "x": 0.2,
+        "z": 1.2,
+        "look": "nadia"
+      }
+    }
+  },
+  "welcome_camille": {
+    "x": 0.55,
+    "z": 4.05,
+    "look": "colette"
+  },
+  "welcome": [
+    {
+      "key": "At the door",
+      "beat": "Colette meets Camille at the door. She takes their coat herself instead of leaving it to staff, and tells them the film is at nine and the vote is at breakfast."
+    },
+    {
+      "key": "Elise",
+      "colette_to": [
+        "w_corridor_s",
+        "near_elise"
+      ],
+      "introduce": "elise",
+      "beat": "Elise at the projector: she filmed the birthday and has one question for Camille later, which take. Colette introduces her by what she does, never as family."
+    },
+    {
+      "key": "Nadia",
+      "colette_to": [
+        "near_nadia"
+      ],
+      "introduce": "nadia",
+      "beat": "Nadia at the sideboard: Henri's daughter, runs operations. Colette gets a small fact about her wrong on purpose, and Nadia lets it go."
+    },
+    {
+      "key": "Étienne",
+      "colette_to": [
+        "w_corridor_n",
+        "near_etienne"
+      ],
+      "introduce": "etienne",
+      "beat": "Étienne by the hearth: already running the business. Colette's pride in him shows, and so does how much he needs it."
+    },
+    {
+      "key": "Owen",
+      "colette_to": [
+        "near_owen"
+      ],
+      "introduce": "owen",
+      "beat": "Owen at the window table: Claire's son, over from Boston, backs the sale. A joke from him; Colette answers it a beat too late."
+    }
+  ],
+  "endings": {
+    "E1": {
+      "henri_chair": "etienne",
+      "toast_by": "colette",
+      "beat": "Colette stands and toasts Henri, with Étienne already in his chair. The house is safe; the families have no date. It has to land as warm and a little wrong."
+    },
+    "E2": {
+      "henri_chair": "etienne",
+      "toast_by": "colette",
+      "beat": "Colette toasts the families before the house, from her own place, not the head. Étienne in the chair for the last breakfast in this room."
+    },
+    "E3": {
+      "henri_chair": "",
+      "toast_by": "nadia",
+      "beat": "Nadia raises a coffee cup, not a glass, to the next ninety days. The head chair stays empty and nobody looks at it."
+    },
+    "E4": {
+      "henri_chair": "",
+      "toast_by": "owen",
+      "beat": "Owen toasts Claire, with no joke in it. The chair has already been pushed in for the buyer's people."
+    },
+    "E5": {
+      "henri_chair": "",
+      "toast_by": "elise",
+      "beat": "Elise toasts the people on the list, with her name on the film's last card. Camille is the only one at the table who joins her."
+    },
+    "E6": {
+      "henri_chair": "",
+      "toast_by": "",
+      "beat": "Nobody gives it. The family raise their glasses in the photograph and Camille's place is empty. A toast to whom?"
+    }
+  }
+}

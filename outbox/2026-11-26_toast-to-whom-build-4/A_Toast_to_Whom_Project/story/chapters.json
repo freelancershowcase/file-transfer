@@ -1,0 +1,26 @@
+{
+  "_about": "The six chapters. 'card' shows on screen when the chapter starts; 'goal' is the line at the top of the notebook. Times are the wake's evening, not the stopped clock. Edit any text freely; the game reads this file at start.",
+  "stuck_seconds": 180,
+  "chapters": [
+    {"id": "arrival",   "number": "I",   "time": "Thursday, 7:10 pm", "title": "Arrival",       "phase": "ARRIVAL",
+     "goal": "Say hello. Colette wants you beside her at the table for grace."},
+    {"id": "toast",     "number": "II",  "time": "7:45 pm",           "title": "The toast",     "phase": "INVESTIGATE",
+     "goal": "Find out what changed between the two toasts. Prove D1, D2 and D3 at the edit desk."},
+    {"id": "family",    "number": "III", "time": "8:40 pm",           "title": "The family",    "phase": "INVESTIGATE",
+     "goal": "The toast is solved. Look into the family's own questions, or tell Colette you're ready for the screening."},
+    {"id": "promise",   "number": "IV",  "time": "9:20 pm",           "title": "One promise",   "phase": "PRIVATE MEETING",
+     "goal": "There is time to get one promise before the film. Pick who to ask, or go without a deal."},
+    {"id": "screening", "number": "V",   "time": "9:50 pm",           "title": "The screening", "phase": "SCREENING",
+     "goal": "Choose what the guests get to see."},
+    {"id": "breakfast", "number": "VI",  "time": "Friday, 8:05 am",   "title": "Breakfast",     "phase": "VOTE",
+     "goal": "Five cards by the cups. Three hands decide. Yours is one of them."}
+  ],
+  "people": [
+    ["Colette", "Henri's widow. Helped found the business and lives in the house it owns."],
+    ["Étienne", "Your cousin, Henri's grandson. Already running the business for now."],
+    ["Nadia", "Henri's daughter from his first marriage. Runs operations."],
+    ["Owen", "Henri's grandson through Claire, raised in Boston. Backs the sale."],
+    ["Elise", "Your stepsister. Filmed the birthday and edits the tribute with you. No vote."],
+    ["Henri", "Your grandfather. Died on Monday. Only the recordings give him a voice."]
+  ]
+}
