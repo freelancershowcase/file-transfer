@@ -1702,9 +1702,19 @@
       "sha256": "1da970a1335728307c4b60105b79e9ae18f0123bcdffd49e8052758858eeee98"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/nadia/standing/accountable.png.import",
+      "bytes": 962,
+      "sha256": "7e6f558dd8edabf681d4c3ce626ab5b9f62d55b86dfb1a3a9b953f985f8dfa81"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/nadia/standing/assessing.png",
       "bytes": 241211,
       "sha256": "4050f065c2ec75485de322015a654c507be10f18fde7dcb5f8fc18c30e718b11"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/nadia/standing/assessing.png.import",
+      "bytes": 956,
+      "sha256": "08623cbafaa8a59e188b9692b47bcfdfc104d56a79022cc5d30c2135552f9425"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/nadia/standing/insistent.png",
@@ -1712,9 +1722,19 @@
       "sha256": "92414da4c123799d2cd1b0a3d5a9adad181842ae72be7d83e5d747d3268f8122"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/nadia/standing/insistent.png.import",
+      "bytes": 956,
+      "sha256": "fd5c313287edd0fc18fd91a1dd8ea15b3c4b8eb8d652220737af9b5bc1530d54"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/nadia/standing/weary_tenderness.png",
       "bytes": 243804,
       "sha256": "d1a7f3c7638f26df7fd1f68d3fb1eab629ee92dc17c4258501db9b25cbcfa516"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/nadia/standing/weary_tenderness.png.import",
+      "bytes": 976,
+      "sha256": "517778ff53066f8655d92a6e146b742167cb826c8c4944d97bff70a70f7fcc03"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/nadia/seated/accountable.png",
@@ -1722,9 +1742,19 @@
       "sha256": "64e88bc43b3dac23d2f2a8391a769e2d687dbf9cb0d7f85ebd8de4514fadab64"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/nadia/seated/accountable.png.import",
+      "bytes": 960,
+      "sha256": "7c2cdbeb2e0f0fa0efa20a2f58a0ea6ae4dbb9cfeb27f0fb4931dda92c5358e7"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/nadia/seated/assessing.png",
       "bytes": 218623,
       "sha256": "b7b9e422cedbe1f27cb8efa26e1b65fef2588d13640c70c020819f67c540c3a8"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/nadia/seated/assessing.png.import",
+      "bytes": 954,
+      "sha256": "a2770dc89ad6557948cd9451502081e47d105f8f2956fd38f9f6c910e5923bea"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/nadia/seated/insistent.png",
@@ -1732,9 +1762,19 @@
       "sha256": "987280e361ff18d25d43ca4177bbb3f9fd7bbb8e964b056a87ffe8d0bdb1318b"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/nadia/seated/insistent.png.import",
+      "bytes": 953,
+      "sha256": "4f3d0bb6ed1eb4fda4bb77a27fd662942db0a6c7147b329ee1cf470fd001f59a"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/nadia/seated/weary_tenderness.png",
       "bytes": 218535,
       "sha256": "df57f5084ee130fe8dacfe1a0f8440fb1b64ea0c268067177a33cbdaeb8963f3"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/nadia/seated/weary_tenderness.png.import",
+      "bytes": 975,
+      "sha256": "e3c227c43e0119f0f23670c43ad43f526f766aafe31818149c5ca194211e7cc7"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/elise/standing/appraising.png",
@@ -1742,9 +1782,19 @@
       "sha256": "46397e5d2a5f7f88840b5289bdb23441656aa9c0b1d9b2bd1b939fbe34c5a155"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/elise/standing/appraising.png.import",
+      "bytes": 959,
+      "sha256": "542bfc19f9b2178508bb619583a067fc67bc4f3b1da0a44fd8d243ad4156037c"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/elise/standing/conspiratorial.png",
       "bytes": 281146,
       "sha256": "6a8a6848fb53b252b57c4ab5505f3419d86fd3b74ffacd38e04841078893098a"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/elise/standing/conspiratorial.png.import",
+      "bytes": 971,
+      "sha256": "c8ef4ca0223f5c4460d696cd4531878a9732c81e752ebd6cbc836e74c5d6300e"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/elise/standing/resolute.png",
@@ -1752,9 +1802,19 @@
       "sha256": "bde4fa6fe6da5650dcdcde72e36170b7994872435aad0968e65342a1e7d4d72d"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/elise/standing/resolute.png.import",
+      "bytes": 953,
+      "sha256": "48750e5b1bb14342e041f171e786accee7e79bcee10d4eba4108643bebe4dba4"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/elise/standing/withdrawing.png",
       "bytes": 282332,
       "sha256": "22ce83a017d1cc7f0bd4ad33c2c1c84704d81aec492490a04201338a7fe57946"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/elise/standing/withdrawing.png.import",
+      "bytes": 962,
+      "sha256": "541a519d30aeb304254ed5399b6791cc602aaa09a1ff64aa8c658ce446d90859"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/elise/seated/appraising.png",
@@ -1762,9 +1822,19 @@
       "sha256": "0e29df6afc2b7eddd85360576d838184ab350693b022fca8d3943e8ca5be8b02"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/elise/seated/appraising.png.import",
+      "bytes": 957,
+      "sha256": "e58fab5a4285815145a1f9a054312f4ffe43a0f34aacdb3640378f62c0085477"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/elise/seated/conspiratorial.png",
       "bytes": 267410,
       "sha256": "28c311ea396e67029bfd0de2cb3248d17375d2b68985d44f7c93fff4ee11153e"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/elise/seated/conspiratorial.png.import",
+      "bytes": 969,
+      "sha256": "92bc9062fa36dbb0ca41869e24968a38e879f2e81fa546c850803615777f05bc"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/elise/seated/resolute.png",
@@ -1772,9 +1842,19 @@
       "sha256": "f9a8b389fe9f62f53873787cbfb6cf2d4a73474f7c74a18e569dc73214371dc7"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/elise/seated/resolute.png.import",
+      "bytes": 951,
+      "sha256": "7b1be9f79d593820fa7ed690c981f0984fb34f0fa76ac373876413cdf13b5539"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/elise/seated/withdrawing.png",
       "bytes": 264725,
       "sha256": "b1ecef8ac99b9343e4f9b9cf86b601ba207c226996b952aea4db3f6033928f75"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/elise/seated/withdrawing.png.import",
+      "bytes": 960,
+      "sha256": "772cc90c935f93aadba9a9158349f8d0e364bab9b799e17d1f899f31214c0a39"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/owen/standing/calculating.png",
@@ -1782,9 +1862,19 @@
       "sha256": "7dc32dfd9fd3510350fe7b04e6a423d8ca110c0442267f6c195d05cb2c2f73dc"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/owen/standing/calculating.png.import",
+      "bytes": 961,
+      "sha256": "4523c2809650346c389c3a5c2de3f57d6088f70347a08b2f0d8cd3ad2470ac0d"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/owen/standing/committed.png",
       "bytes": 281948,
       "sha256": "f7b902e339acb25b8bc0bca496c3158c71b1b96b1a267386b57b01bb656fc7e2"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/owen/standing/committed.png.import",
+      "bytes": 955,
+      "sha256": "b5ceb3c352d9af86c547a662d0dcf128fbad640f30418c621ef735ba2685693a"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/owen/standing/disarmed.png",
@@ -1792,9 +1882,19 @@
       "sha256": "3b04cddf428c84d55a47f94da3c87d4e94768b308db7f1ecf433b2291f81f0cc"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/owen/standing/disarmed.png.import",
+      "bytes": 952,
+      "sha256": "e0cbd3acf622b437b551e72438ea0dc79c95f4446b1f750241f839603a8f095e"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/owen/standing/sociable.png",
       "bytes": 276681,
       "sha256": "dc6209d5b41bcdfb229a787b198e88bac4184f2c4c7a46461be92480737aaefc"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/owen/standing/sociable.png.import",
+      "bytes": 952,
+      "sha256": "7d4c616b0834da7455647f1670ccbc9cb92905e3bef32bc64aa76a98faf22219"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/owen/seated/calculating.png",
@@ -1802,9 +1902,19 @@
       "sha256": "e066f0dd1977d34bf58d8ae228b6fccfac3f0d4911b5cc6cbee3b8d211b4f6b2"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/owen/seated/calculating.png.import",
+      "bytes": 958,
+      "sha256": "a7c6ca5176eeedbbd176719f8e3fb25f50043a33b6a3fe423042442709df073b"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/owen/seated/committed.png",
       "bytes": 243500,
       "sha256": "ec850ad16d14a721fc92ff478b1867b0cd5db00b05e1c0ac1ba3fc7c52cda532"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/owen/seated/committed.png.import",
+      "bytes": 953,
+      "sha256": "b49dfd297316501266009c8dfb6879d33e4b8371594f16d22800114ced7b773c"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/owen/seated/disarmed.png",
@@ -1812,9 +1922,19 @@
       "sha256": "3acac81313263b57777770c7c4dcfa0fb582fe8ff7cb1beb43a242d8d050de5c"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/owen/seated/disarmed.png.import",
+      "bytes": 949,
+      "sha256": "ac3576a03994a7d1fc652457934990c1e63e7a12e969d8f6063e77d9975b8ee2"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/owen/seated/sociable.png",
       "bytes": 244140,
       "sha256": "f7d1b97abaccddffae0551423c398fad2d468540f8c4ccc0f71605e35c1019f2"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/owen/seated/sociable.png.import",
+      "bytes": 949,
+      "sha256": "4fc1c1f7840dea4eb10b492e8a45ae20d8b2cd3d7fa5d596b1c70f34cec790b7"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/colette/armchair/hosting.png",
@@ -1822,9 +1942,19 @@
       "sha256": "04958ee46c0fddafd38564d5eb6b4b48cf8820d7292af2bfa825df2c03448fd3"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/colette/armchair/hosting.png.import",
+      "bytes": 952,
+      "sha256": "b95713268fff120bceda757b942dc524eb072e2ea489108ca7d19923b54e679c"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/colette/standing/bristling.png",
       "bytes": 255626,
       "sha256": "3c9e8019d9e8b0ff77e6d001610a621dac4e5108c95405921c5bb3e9237cdf7c"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/colette/standing/bristling.png.import",
+      "bytes": 958,
+      "sha256": "f6a0813c4496628a698266a5dee443610d97a0748a2550fce39f3e5e080d09e0"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/colette/standing/correcting.png",
@@ -1832,9 +1962,19 @@
       "sha256": "ccc4b362ecaf7a9255004c9e8c3222e9a1c78f86cfc640ed4c3c8609ac56ac33"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/colette/standing/correcting.png.import",
+      "bytes": 961,
+      "sha256": "0f2d8d9c04979bb08477d566d6c22018929f44813bbec57a910ed841765adc2d"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/colette/standing/hosting.png",
       "bytes": 252652,
       "sha256": "c94c9b0c262ab6626b9bf0abb1f6afa6f943052f9081415bc31d89fd06d6eb64"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/colette/standing/hosting.png.import",
+      "bytes": 952,
+      "sha256": "0458597104334a6e803b049999dd2a9416b8a70c18a017324ef62c649ca3abd9"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/colette/standing/letting_go.png",
@@ -1842,9 +1982,19 @@
       "sha256": "c9cd73a37fab40f72c27482f5c2b7eeebe7fd895bcbb686a5bfb628e54329ed9"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/colette/standing/letting_go.png.import",
+      "bytes": 961,
+      "sha256": "c0ac173151b4fa20a12c2d23c3f8a528498dfdccfa7f7063f39486076de23ed4"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/colette/seated/bristling.png",
       "bytes": 235506,
       "sha256": "794f96afd67232cb4a14cb3bc9ae6e321904cfe5a21ce76bbda5c2ef874e421c"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/colette/seated/bristling.png.import",
+      "bytes": 956,
+      "sha256": "ef3373fd8d1fc417c9c546b8b12a882d15325ae33ddd155dae2df06595c67c51"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/colette/seated/correcting.png",
@@ -1852,9 +2002,19 @@
       "sha256": "bb71b1a0f49eee326c0d633cb38a80b153dd86411071b8cfe7b9a5a60d758925"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/colette/seated/correcting.png.import",
+      "bytes": 959,
+      "sha256": "40846bd72108c506d7bc06f542ffa12d243e2b5a2ca391339aa5d0cb667c411d"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/colette/seated/hosting.png",
       "bytes": 237269,
       "sha256": "3d80576710266b6614a93b971e46fc267b68ebfee9205048e75fd9b9d17db0b9"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/colette/seated/hosting.png.import",
+      "bytes": 950,
+      "sha256": "c4acd2bb0de271c5a8ceb9cafa70d982fffddd41f253eff7a5e25d8e4c889dbf"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/colette/seated/letting_go.png",
@@ -1862,9 +2022,19 @@
       "sha256": "343a98f8ef9e10e6128e14488a472f8bb42fb49d3ee3165898f612c3285073fe"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/colette/seated/letting_go.png.import",
+      "bytes": 959,
+      "sha256": "6bdf71fd39bafdcfdca7cb3f8f56c986f3b3b1b2b8175c228b4ee1b170e14069"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/etienne/standing/composed.png",
       "bytes": 239884,
       "sha256": "ea6906e4c533b506e045d50f002f3f5d3bd665bb3edb6d9f71b779df616e3435"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/etienne/standing/composed.png.import",
+      "bytes": 955,
+      "sha256": "70b3d38482ed913661b53c69e9877e7e5c3bf5c14e45012cf8bbc458fee24e30"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/etienne/standing/exposed.png",
@@ -1872,9 +2042,19 @@
       "sha256": "a9d68c57d11e6075dcd4d174e5d0aba40ae0ed676587e6d9a1013d074e2e6e0b"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/etienne/standing/exposed.png.import",
+      "bytes": 952,
+      "sha256": "e1b54c16caf21b43bb1181373710779124e90b79cf11a9822ea2570ae4e596c2"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/etienne/standing/hopeful.png",
       "bytes": 240213,
       "sha256": "86cbbd654837b9ea43574959012543904fd76d74a9815b80dcadd865532b615e"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/etienne/standing/hopeful.png.import",
+      "bytes": 952,
+      "sha256": "53773f7a3a27d816c5bc3ae93f28148e410a59b602e4c82fbd3d384c51ccf8a0"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/etienne/standing/wounded.png",
@@ -1882,9 +2062,19 @@
       "sha256": "bacf3d89b4bdf6ae6b73c0a91168957b4fdf14f0a09000c5be64b19979685ebc"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/etienne/standing/wounded.png.import",
+      "bytes": 952,
+      "sha256": "b25ba61ca842632c206db2c1a8f8e323b6d3a2d1f1a7bf66063c7009cde6c0fd"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/etienne/seated/composed.png",
       "bytes": 222176,
       "sha256": "242aa73ccaf396584b543eb30d6386ff89cb2fc164fd1f9a637b81e8b8333741"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/etienne/seated/composed.png.import",
+      "bytes": 953,
+      "sha256": "bc72d85bc7e341be14670f52d64c44c740896223c2447e497f33baa0f4377783"
     },
     {
       "path": "A_Toast_to_Whom_Project/characters/etienne/seated/exposed.png",
@@ -1892,14 +2082,29 @@
       "sha256": "9dbed7a07064e6e46acdff06094cb04c3b8432efc96f89e6073c7d4236331452"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/etienne/seated/exposed.png.import",
+      "bytes": 950,
+      "sha256": "8c6c50f2515764a7515077edcf5b795b7c7d3dba9e5ef5dad62992a34b5472ae"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/etienne/seated/hopeful.png",
       "bytes": 222986,
       "sha256": "730b539c5d2dca2a7d0ce6be1c68ac1e7457f0562abcc49c4e602cba1b2f6e73"
     },
     {
+      "path": "A_Toast_to_Whom_Project/characters/etienne/seated/hopeful.png.import",
+      "bytes": 949,
+      "sha256": "95a0065e9aded838cbb15919d4b01a35a88b83647201b4ec020b2585a810764d"
+    },
+    {
       "path": "A_Toast_to_Whom_Project/characters/etienne/seated/wounded.png",
       "bytes": 224898,
       "sha256": "320ef1c63a22734f005f6d2b81e160ccd3395f86ade3a17cdba2ccfc603629c5"
+    },
+    {
+      "path": "A_Toast_to_Whom_Project/characters/etienne/seated/wounded.png.import",
+      "bytes": 950,
+      "sha256": "97a3f84b30e41df25cc2dac52bf950da179c8cf854a41fb19f665075d95d7610"
     },
     {
       "path": "A_Toast_to_Whom_Project/story/bindings.csv",
