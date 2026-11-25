@@ -44,5 +44,5 @@ Continuity fixes only. The plot, the proofs, the endings and the tone are unchan
 
 | Where | Before | After |
 | --- | --- | --- |
-| Chessboard preview | Nadia moves the bouquet during the preview | She moves it before the preview, while Camille looks elsewhere. The move is never shown; the player notices the bare console later. |
+| Chessboard preview | Nadia moves the bouquet during the preview | She moves it before the preview, while Camille looks elsewhere. The move is never shown; the player notices later that the flowers have gone from the window table. |
 | Family photograph | Placeholder print | Yas's garden photograph of the family with Henri and Colette. |

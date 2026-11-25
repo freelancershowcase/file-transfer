@@ -78,28 +78,28 @@
     },
     {
       "path": "Scenario/Rochebrune_Story_Objects.md",
-      "bytes": 9416,
-      "sha256": "9285f0e633ff5c136fa156904ee0d0600a563d119e8da8d08312b64a49d2a8e0"
+      "bytes": 9447,
+      "sha256": "fc955be478a9e614a6306ebac73db9493b5d30725d750243376b559132d0bb29"
     },
     {
       "path": "Scenario/Scenario_v1.1_Changes.md",
-      "bytes": 4119,
-      "sha256": "af23aab416c2664fa7f652b7aa73503a90bd40a9c5ef55384e089e16c0d49c3d"
+      "bytes": 4151,
+      "sha256": "cd5eef7c8b3068311a8ad173d8afb1c030d00674e3d002d58f6c50fd1e92b668"
     },
     {
       "path": "Scenario/Story_Object_Bindings_v1.1.csv",
-      "bytes": 6097,
-      "sha256": "5725b6d1a3c75b7f2173828e3f7ab0bfc21c71152c8d1e151e61c7117c828d18"
+      "bytes": 6153,
+      "sha256": "95100b15588ebce9497e7a6daaa8cd85818feb2b15f2577c4f9010bfc20a8a87"
     },
     {
       "path": "Scenario/The_Second_Toast_Scenario_v1.1.docx",
-      "bytes": 35666,
-      "sha256": "7b158a6230b5a7df1e5d31f63e34b75d76a83cdb5aa11d7fa3061315721201f1"
+      "bytes": 35665,
+      "sha256": "e5020a73fcca404989b3475c5fccb35021e60f85787a456edbe35fb96557fd01"
     },
     {
       "path": "Scenario/The_Second_Toast_Scenario_v1.1.md",
-      "bytes": 56922,
-      "sha256": "10c23e74113b7644303a4919702f99c9ac7ca52da459200952593096718f2426"
+      "bytes": 56926,
+      "sha256": "6b8e86cee083838e6638c529b43fb4d0b875450cbc59eef1eadbaaf7621c57cf"
     }
   ]
 }

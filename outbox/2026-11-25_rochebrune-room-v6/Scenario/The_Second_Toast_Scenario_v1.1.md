@@ -270,7 +270,7 @@ Available with D2 and D3. If either is missing, Camille can say “I need to che
   
 ### At the chessboard · Give somebody outside the family a turn  
   
-Available with D1, D2 and D3. Before this preview, while Camille is looking elsewhere, Nadia moves the bouquet to the window sill and sets Henri’s folding chessboard on the window table. Never show the move. The bare console is something the player notices on a later pass. Their Sunday position has been paused since the birthday. Camille can inspect without committing. If the engraving has not been read, **Nadia** “He used to ring me to remind me whose turn it was. As though I might spend the week playing other fathers.” If the engraving has been read, **Camille** “Your move.” **Nadia** “He liked getting the last word in before it was even my turn.”  
+Available with D1, D2 and D3. Before this preview, while Camille is looking elsewhere, Nadia moves the bouquet to the window sill and sets Henri’s folding chessboard on the window table. Never show the move. The missing flowers are something the player notices on a later pass. Their Sunday position has been paused since the birthday. Camille can inspect without committing. If the engraving has not been read, **Nadia** “He used to ring me to remind me whose turn it was. As though I might spend the week playing other fathers.” If the engraving has been read, **Camille** “Your move.” **Nadia** “He liked getting the last word in before it was even my turn.”  
   
 **Camille** What if none of us gets his job tomorrow?  
   
