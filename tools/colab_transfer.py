@@ -2,6 +2,7 @@
 
     send("https://drive.google.com/drive/folders/...", name="optional-short-name")
     get("2026-11-23_some-folder")
+    send_godot("4.7.2")   # Godot for Claude to test with
 """
 REPO = "freelancershowcase/file-transfer"
 PART_MB = 90
@@ -158,3 +159,39 @@ def get(OUTBOX_FOLDER):
     else:
         shutil.copytree(src, dst, dirs_exist_ok=True)
     print("Saved to", dst)
+
+
+def send_godot(VERSION="4.7.2"):
+    """Download the Linux build of Godot straight from GitHub in Colab and drop it in the inbox,
+    so Claude can run the game headless and catch script errors before sending files back."""
+    import urllib.request
+    clone()
+    api = f"https://api.github.com/repos/godotengine/godot/releases/tags/{VERSION}-stable"
+    rel = json.loads(urllib.request.urlopen(api).read().decode())
+    asset = next((a for a in rel["assets"] if a["name"].endswith("_linux.x86_64.zip") and "mono" not in a["name"]), None)
+    if not asset:
+        print("No Linux build found for", VERSION, "- names seen:", [a["name"] for a in rel["assets"]][:12]); return
+    dest_name = f"{datetime.date.today().isoformat()}_godot-{VERSION.replace('.', '-')}-linux"
+    stage = f"{WORK}/stage/{dest_name}"
+    shutil.rmtree(stage, ignore_errors=True); os.makedirs(stage)
+    path = asset["name"]; full = os.path.join(stage, path)
+    print("Downloading", path, f"({asset['size']/1e6:.0f} MB)")
+    urllib.request.urlretrieve(asset["browser_download_url"], full)
+    size = os.path.getsize(full); item = {"path": path, "bytes": size, "sha256": sha256(full)}
+    limit = PART_MB << 20
+    if size > limit:
+        item["parts"] = []
+        with open(full, "rb") as r:
+            n = 1
+            while chunk := r.read(limit):
+                part = f"{path}.part{n:03d}"
+                with open(os.path.join(stage, part), "wb") as w: w.write(chunk)
+                item["parts"].append(part); n += 1
+        os.remove(full)
+    manifest = {"name": dest_name, "source": asset["browser_download_url"], "created": datetime.datetime.now().isoformat(timespec="seconds"), "files": [item]}
+    json.dump(manifest, open(os.path.join(stage, "manifest.json"), "w"), indent=2)
+    target_dir = os.path.join(CLONE, "inbox", dest_name)
+    shutil.copytree(stage, target_dir, dirs_exist_ok=True)
+    run("git add -A && git commit -q -m " + json.dumps(f"inbox: {dest_name}") + " && git push -q origin HEAD", cwd=CLONE)
+    print("Done. Tell Claude this folder name:  inbox/" + dest_name)
+    return dest_name

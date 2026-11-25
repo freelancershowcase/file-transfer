@@ -1,0 +1,95 @@
+{
+  "folder": "2026-11-25_rochebrune-room-v8",
+  "files": [
+    {
+      "path": "Rochebrune_Dining_Room.blend",
+      "bytes": 218913827,
+      "sha256": "6dff6f73ff106a4292b21073db3ca12931f5cb5cb38eaae2102803c9f47aa347",
+      "parts": [
+        "Rochebrune_Dining_Room.blend.part001",
+        "Rochebrune_Dining_Room.blend.part002",
+        "Rochebrune_Dining_Room.blend.part003"
+      ]
+    },
+    {
+      "path": "Rochebrune_Room_Handoff.md",
+      "bytes": 11319,
+      "sha256": "314343eb113490ef0244749f806451f5c89ef11e87bb1f14ffad8b96c3049c5e"
+    },
+    {
+      "path": "Renders/Sideboard_Check.png",
+      "bytes": 267956,
+      "sha256": "93f84b2bd3c09c34e91c8125845230bad52eed1b87d04c1a19caa60d65e2e420"
+    },
+    {
+      "path": "Renders/Window_Table_Check.png",
+      "bytes": 229374,
+      "sha256": "8935e54b23b5a37d25c74cc06367cc776ffe35f9fb9e9df9ddc2b84537aec047"
+    },
+    {
+      "path": "Rochebrune_Test_Project/README.txt",
+      "bytes": 327,
+      "sha256": "5d7272d86f641b72f7201abb12ddf5121a05fbd4ae7f1ea2b35470fdaacf1477"
+    },
+    {
+      "path": "Rochebrune_Test_Project/main.tscn",
+      "bytes": 180,
+      "sha256": "cd4880cc561aafc0baa8d775811361c27ea0f1ba95908f94835ded6eadb5807a"
+    },
+    {
+      "path": "Rochebrune_Test_Project/project.godot",
+      "bytes": 542,
+      "sha256": "bc3cadb195b6201432da50959be0f1c5c3f5e0320a77666f81ab46627496df38"
+    },
+    {
+      "path": "Rochebrune_Test_Project/room/Rochebrune_Dining_Room.glb",
+      "bytes": 63433452,
+      "sha256": "3a50f21549d8b7f379e3ae037d5dc8ec6db92123abc7cc8a310b07af14d04a56"
+    },
+    {
+      "path": "Rochebrune_Test_Project/fire/fire.gdshader",
+      "bytes": 1493,
+      "sha256": "e7d5a2414509b9ed6b473cba312e43d74f7035e6fa35b21ed2fda1c6a09f8c4c"
+    },
+    {
+      "path": "Rochebrune_Test_Project/fire/flame.png",
+      "bytes": 170017,
+      "sha256": "acec868542f836ad99ce45b45f714e032b75323c995b361203723a0fea142e14"
+    },
+    {
+      "path": "Rochebrune_Test_Project/fire/flame_noise.png",
+      "bytes": 48857,
+      "sha256": "b3459c36075fb64ea552f86a193d491dda2c54278faebb004ca05a775bebf27d"
+    },
+    {
+      "path": "Rochebrune_Test_Project/sky/rochebrune_blue_hour.hdr",
+      "bytes": 5828765,
+      "sha256": "8f15f2a15935118921ce7cd4b33e967003120ea22c5a33dfc83017a713658b93"
+    },
+    {
+      "path": "Rochebrune_Test_Project/scripts/camille.gd",
+      "bytes": 2232,
+      "sha256": "a1482620a3a12ceaa8d0625033a23ac1fc8b7313b22901b7465f7595b63d35db"
+    },
+    {
+      "path": "Rochebrune_Test_Project/scripts/fly_camera.gd",
+      "bytes": 3941,
+      "sha256": "ce78ba00d2366b06ae2bb6a570dbcdfb54ef77002d6701cd7eae02a3b0578379"
+    },
+    {
+      "path": "Rochebrune_Test_Project/scripts/room_tester.gd",
+      "bytes": 18794,
+      "sha256": "414bc8655e6ace289d1b88b72e2ce3d8436ed6ecd3f478e6fd62368ef16c32f1"
+    },
+    {
+      "path": "Source/fix_glb.py",
+      "bytes": 2227,
+      "sha256": "6eb1636c77d847419d70ddca1cce5ff444474d1366bcf27ca90e1d548358aff8"
+    },
+    {
+      "path": "Source/furnish5.py",
+      "bytes": 5147,
+      "sha256": "4af80c9b72ed66f7ba3919cc3b331c191fe700f35fcbdc49f191ac930397dba0"
+    }
+  ]
+}
