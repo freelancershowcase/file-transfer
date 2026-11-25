@@ -1,0 +1,21 @@
+; The Second Toast: Rochebrune room test project.
+; Open this file from the Godot project manager (Import > pick this file).
+
+config_version=5
+
+[application]
+
+config/name="A Toast to Whom?"
+config/description="A mystery at a wake in the Rochebrune dining room. main.tscn is the room tester."
+run/main_scene="res://game.tscn"
+config/features=PackedStringArray("4.3", "Forward Plus")
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+
+[rendering]
+
+anti_aliasing/quality/msaa_3d=2
+lights_and_shadows/positional_shadow/atlas_size=4096

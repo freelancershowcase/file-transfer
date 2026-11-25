@@ -1,0 +1,15 @@
+{
+  "_about": "Which object opens which evidence, and what it needs first. 'items' are entries in route_rules core_evidence_verbatim; 'pins' are keys in spoken_and_object_pins; 'texts' are keys in new_inspection_copy (readable, not pinnable). 'requires' is a flag the player must have; 'sets' is the flag opening it gives. Edit freely.",
+  "camcorder": {"title": "Camcorder · the two birthday takes", "items": ["first_take", "approved_take"], "clips": {"first_take": "original_take", "approved_take": "approved_take"}},
+  "table_recorder": {"title": "Tabletop recorder · between the takes", "items": ["between_takes"], "audio": "res://audio/03_Between_Takes_Table_Mic.wav", "sets": "heard_E"},
+  "binder": {"title": "Binder", "items": ["service_register", "flood_works", "reserve_statement", "estate_packet", "signed_pledge", "current_plan"], "item_sets": {"signed_pledge": "pledge_read"}},
+  "correspondence": {"title": "Correspondence", "texts": ["H_buyers_draft", "H_signed_reply"], "pins": ["buyer_thanks_owen"], "sets": "open_correspondence"},
+  "family_voicemail": {"title": "Voicemail tape", "requires": "open_correspondence", "locked": "The tape is tucked inside the letters. Open the correspondence first.", "pins": ["louise_thursday_request"], "sets": "heard_voicemail"},
+  "colette_appointment_book": {"title": "Colette's appointment book", "requires": "heard_voicemail", "locked": "Household business: deliveries, the florist, the priest's number. Nothing you know to look for yet.", "pins": ["appointments_renard_thursdays"]},
+  "memorial_program": {"title": "Memorial program", "pins": ["program_monday"]},
+  "surveyor_binoculars": {"title": "Binoculars", "pins": ["surveyor_tuesday"]},
+  "reel_tin": {"title": "Reel tin", "requires": "owen_sale_terms", "locked": "A film reel tin, heavier than film.", "gives": "suitcase_key", "gives_text": "Under the tin, a small brass key on green ribbon."},
+  "claire_suitcase": {"title": "Claire's suitcase", "requires": "suitcase_key", "locked": "Locked. The initials C.D.S. on the clasp.", "pins": ["claire_loan_offer", "claire_repaid_receipt"]},
+  "nadia_cigarette_case": {"title": "Nadia's cigarette case", "texts": ["case_engraving"], "sets": "case_read", "extra": {"requires": "heard_E", "texts": ["case_note"]}},
+  "retake_chair": {"title": "Behind the service screen", "requires": "heard_E", "locked": "A folding service screen. Something is stored behind it.", "texts": ["G_plan"], "sets": "seating_seen", "show": "retake_chair"}
+}
