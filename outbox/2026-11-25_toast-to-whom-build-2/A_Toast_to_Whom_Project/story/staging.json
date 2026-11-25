@@ -1,0 +1,64 @@
+{
+  "_about": "Where everyone is, scene by scene. Coordinates are Godot metres: x runs west (-) to east (+, the windows), z runs north (-, the fireplace) to south (+, the hall entry). A scene lists only the people in the room; anyone not listed leaves. 'seated' people show their portrait bust on a chair; 'standing' people use characters/<name>_standing.png when it exists. 'cues' fire when a line or staging paragraph containing 'when' plays.",
+
+  "people": {
+    "colette": {"name": "Colette", "height": 1.62, "face": "hosting"},
+    "etienne": {"name": "Étienne", "height": 1.82, "face": "composed"},
+    "nadia":   {"name": "Nadia",   "height": 1.71, "face": "assessing"},
+    "owen":    {"name": "Owen",    "height": 1.86, "face": "sociable"},
+    "elise":   {"name": "Elise",   "height": 1.65, "face": "appraising"}
+  },
+
+  "marks": {
+    "armchair":        {"x": -2.62, "z": -3.12, "pose": "seated", "seat_h": 0.48},
+    "beside_head_w":   {"x": -1.52, "z": -1.53, "pose": "seated"},
+    "beside_head_e":   {"x": 0.11,  "z": -1.53, "pose": "seated"},
+    "east_3":          {"x": 0.11,  "z": -0.50, "pose": "seated"},
+    "east_2":          {"x": 0.11,  "z": 0.53,  "pose": "seated"},
+    "west_3":          {"x": -1.52, "z": -0.50, "pose": "seated"},
+    "west_2":          {"x": -1.52, "z": 0.53,  "pose": "seated"},
+    "sideboard_north": {"x": -2.20, "z": -0.15, "pose": "standing"},
+    "glasses":         {"x": -2.20, "z": 2.35,  "pose": "standing"},
+    "desk":            {"x": -2.15, "z": 0.95,  "pose": "standing"},
+    "projector":       {"x": -2.15, "z": 1.75,  "pose": "standing"},
+    "window":          {"x": 2.70,  "z": -0.70, "pose": "standing"},
+    "window_table":    {"x": 2.10,  "z": -3.05, "pose": "standing"},
+    "console":         {"x": -1.20, "z": -3.40, "pose": "standing"},
+    "hearth_w":        {"x": -0.55, "z": -3.20, "pose": "standing"},
+    "hearth_e":        {"x": 1.00,  "z": -3.20, "pose": "standing"},
+    "hearth_far_e":    {"x": 1.55,  "z": -3.00, "pose": "standing"},
+    "hearth_far_w":    {"x": -1.10, "z": -3.00, "pose": "standing"}
+  },
+
+  "scenes": {
+    "ARRIVAL": {
+      "cast": {"colette": "armchair", "nadia": "sideboard_north", "etienne": "hearth_e", "owen": "window_table", "elise": "projector"},
+      "cues": [
+        {"when": "Colette leaves the armchair", "who": "colette", "to": "beside_head_w"}
+      ]
+    },
+    "ARRIVAL/At the table · Grace and the projector test": {
+      "cast": {"colette": "beside_head_w", "nadia": "sideboard_north", "etienne": "hearth_e", "owen": "window_table", "elise": "projector"}
+    },
+    "INVESTIGATE": {
+      "cast": {"colette": "console", "etienne": "sideboard_north", "nadia": "window", "owen": "hearth_far_e", "elise": "desk"},
+      "cues": [
+        {"when": "Am I in the first one?", "who": "etienne", "face": "exposed"},
+        {"when": "I was in the hall waiting", "who": "etienne", "face": "wounded"},
+        {"when": "Do you want me to leave it there", "who": "etienne", "face": "hopeful"}
+      ]
+    },
+    "PRIVATE MEETING": {
+      "cast": {"colette": "glasses", "etienne": "sideboard_north", "nadia": "window_table", "owen": "window", "elise": "desk"}
+    },
+    "SCREENING": {
+      "cast": {"colette": "beside_head_w", "etienne": "beside_head_e", "nadia": "east_3", "owen": "west_3", "elise": "desk"}
+    },
+    "VOTE": {
+      "cast": {"colette": "beside_head_w", "etienne": "beside_head_e", "nadia": "east_3", "owen": "west_3", "elise": "west_2"}
+    },
+    "E6": {
+      "cast": {"owen": "hearth_far_w", "nadia": "hearth_w", "etienne": "hearth_e", "colette": "hearth_far_e"}
+    }
+  }
+}

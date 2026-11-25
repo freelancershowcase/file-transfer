@@ -1,0 +1,434 @@
+{
+  "arrival": {
+    "grace": [
+      "led",
+      "moved",
+      "declined"
+    ],
+    "elise_edit": [
+      "joint",
+      "solo"
+    ]
+  },
+  "investigation": {
+    "first_interview": [
+      "none",
+      "nadia",
+      "etienne"
+    ],
+    "free_revisits": true,
+    "deductions": {
+      "D1": [
+        "first_recipient",
+        "register_nadia"
+      ],
+      "D2": [
+        "register_obligation",
+        "reserve_debit",
+        "estate_credit"
+      ],
+      "D3": [
+        "gap_request",
+        "pledge_terms",
+        "pledge_signatures"
+      ],
+      "F1": [
+        "louise_thursday_request",
+        "appointments_renard_thursdays"
+      ],
+      "F2": [
+        "claire_loan_offer",
+        "claire_repaid_receipt"
+      ],
+      "F3": [
+        "program_monday",
+        "surveyor_tuesday",
+        "buyer_thanks_owen"
+      ]
+    },
+    "match": "all and only listed pins in any order; wrong submission retains pins",
+    "free_inspect_before_commit": true,
+    "object_unlocks": {
+      "hearing_E_or_reading_transcript": [
+        "retake_chair",
+        "nadia_case_note"
+      ],
+      "open_correspondence": [
+        "family_voicemail"
+      ],
+      "hear_or_read_voicemail": [
+        "colette_named_page"
+      ],
+      "talk_owen_sale_terms": [
+        "key under reel_tin",
+        "claire_suitcase contents after key retrieval"
+      ],
+      "start_etienne_sideboard_scene": [
+        "henri_pocket_watch"
+      ],
+      "preview_stewardship_meeting": [
+        "henri_chess_set"
+      ]
+    },
+    "other_actions": {
+      "read_F_then_show_watch": "watch_on_table (requires pledge_read, not D3)",
+      "view_case_engraving": "case_read",
+      "inspect_G": "seating_seen",
+      "optional_archive": "claire_film_seen",
+      "read_signed_birthday_pledge": "pledge_read"
+    },
+    "conditional_inspections": {
+      "binder": "Normal binder inspection always available. Set pledge_read only when opening F, the signed pledge document. Play the D2 conversation once on first qualifying inspection after D2.",
+      "camcorder": "Opens clip chooser. original_take plays when Camille selects original.",
+      "family_photo": "Garden-photo inspection in room; E2 unhooking scene only on E2.",
+      "nadia_cigarette_case": "Engraving and cigarette line on first inspection. Note and its exchange unlock only after gap audio or transcript. Neither triggers a first interview.",
+      "retake_chair": "Prop_ServiceScreen is visible and inspectable from arrival. After E recording or transcript, the look-behind action exposes the Prop_RetakeChair interaction. Resolve by node name because both use story_id retake_chair. Show targets the chair, never the screen.",
+      "claire_suitcase": "Suitcase visible and locked at arrival. Show the key interaction at the reel tin after Owen’s sales-terms conversation. Unlock contents only after retrieving the key."
+    }
+  },
+  "private_meeting": {
+    "keep_current": [],
+    "house": [
+      "D2",
+      "D3"
+    ],
+    "steward": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "buyer": [
+      "D2"
+    ]
+  },
+  "meeting_commit": {
+    "keep_current": "skip",
+    "house": "bring_signed_listing_plan",
+    "steward": "accept_weekly_calls_and_90_day_review",
+    "buyer": "secure_written_holdback_and_12_month_branch_guarantee"
+  },
+  "screening": {
+    "approved": {},
+    "no_toast": {},
+    "public": {
+      "elise_edit": "joint",
+      "all_proven": [
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "reviewed_redacted_cut": true,
+      "confirm_public_and_pause": true,
+      "privacy": "Public cards and shared credits only after the two clips. Redact client details. Keep the table mic, correspondence and Louise cassette at the desk; no guest-facing names or private recordings."
+    }
+  },
+  "ballot_private": {
+    "current": {
+      "agreement": "any",
+      "ending": "E1"
+    },
+    "revised": {
+      "agreement": "house",
+      "ending": "E2"
+    },
+    "temporary": {
+      "agreement": "steward",
+      "ending": "E3"
+    },
+    "amended_sale": {
+      "agreement": "buyer",
+      "ending": "E4"
+    },
+    "abstain": {
+      "agreement": "any",
+      "ending": "E6"
+    }
+  },
+  "ballot_public": {
+    "request_review": "E5"
+  },
+  "epilogue_callbacks": {
+    "E1": [
+      "F1",
+      "first_nadia_and_D2",
+      "watch_on_table"
+    ],
+    "E2": [
+      "F1",
+      "grace"
+    ],
+    "E3": [
+      "F2",
+      "F3"
+    ],
+    "E4": [
+      "F2",
+      "F3",
+      "watch_on_table"
+    ],
+    "E5": [
+      "F1"
+    ],
+    "E6": [
+      "F3",
+      "grace",
+      "elise_edit"
+    ]
+  },
+  "fixed_return": {
+    "unproved_or_cancel_meeting": "INVESTIGATE",
+    "confirmed_meeting": "SCREENING",
+    "public_preview_back": "SCREENING",
+    "public_confirm": "SCREENING/committed_public",
+    "standard_cut": "VOTE/private",
+    "public_screening_complete": "VOTE/public",
+    "public_vote_confirm": "E5"
+  },
+  "replay": {
+    "meeting": "Restore the last investigation checkpoint including proofs, first interview, grace/edit choices, read/unlock flags and room state. Clear accepted deal, committed screening, vote, and epilogue markers. Restore visibility to match the checkpoint.",
+    "arrival": "clear all discoveries, choices and persistent callbacks"
+  },
+  "core_evidence_verbatim": [
+    {
+      "id": "approved_take",
+      "title": "Approved birthday toast",
+      "source": "tape",
+      "lines": [
+        {
+          "id": "approved_frame",
+          "text": "[Birthday dinner. Henri raises his glass. Étienne is seated beside him.]"
+        },
+        {
+          "id": "approved_line",
+          "speaker": "henri",
+          "text": "To Étienne. I leave the chair in good hands."
+        },
+        {
+          "id": "approved_end",
+          "text": "[The family applauds. Étienne keeps looking at Henri.]"
+        }
+      ]
+    },
+    {
+      "id": "first_take",
+      "title": "Original birthday toast",
+      "source": "tape",
+      "lines": [
+        {
+          "id": "first_frame",
+          "text": "[Same angle. Henri raises his glass toward someone beyond the frame.]"
+        },
+        {
+          "id": "first_recipient",
+          "speaker": "henri",
+          "text": "To whoever signed for the thirty-one."
+        },
+        {
+          "id": "first_condition",
+          "speaker": "henri",
+          "text": "Help me put it back and you can have this chair."
+        },
+        {
+          "id": "first_cut",
+          "text": "[Henri waits for an answer. The video cuts.]"
+        }
+      ]
+    },
+    {
+      "id": "between_takes",
+      "title": "Table microphone between takes",
+      "source": "tape",
+      "lines": [
+        {
+          "id": "gap_start",
+          "text": "[The camera has stopped. The table microphone is still on.]"
+        },
+        {
+          "id": "gap_request",
+          "speaker": "nadia",
+          "text": "Get him to sign about the house and you can say his name."
+        },
+        {
+          "id": "gap_name",
+          "speaker": "henri",
+          "text": "Étienne?"
+        },
+        {
+          "id": "gap_confirm",
+          "speaker": "nadia",
+          "text": "Yes. The paper first."
+        },
+        {
+          "id": "gap_record",
+          "speaker": "colette",
+          "text": "Elise, keep that running, please."
+        },
+        {
+          "id": "gap_scrape",
+          "text": "[A chair scrapes. The recording ends after a few seconds of room tone. The next take is a separate clip.]"
+        }
+      ]
+    },
+    {
+      "id": "service_register",
+      "title": "Riverside chapel service register",
+      "source": "binder",
+      "lines": [
+        {
+          "id": "register_count",
+          "text": "STATUS AT BIRTHDAY DINNER • 31 prepaid services pending after flood closure."
+        },
+        {
+          "id": "register_obligation",
+          "text": "DESIGNATED MEMORIAL RESERVE • €180,000 for rescheduling the 31 services or issuing refunds."
+        },
+        {
+          "id": "register_nadia",
+          "text": "RESPONSIBLE FOR RESCHEDULE OR REFUND • Nadia De Smet, Operations."
+        }
+      ]
+    },
+    {
+      "id": "flood_works",
+      "title": "Riverside chapel flood works",
+      "source": "binder",
+      "lines": [
+        {
+          "id": "works_scope",
+          "text": "SCOPE • Standing water removal, damaged furniture inventory and contractor access."
+        },
+        {
+          "id": "works_etienne",
+          "text": "WORKS APPROVED BY • Étienne De Smet."
+        }
+      ]
+    },
+    {
+      "id": "reserve_statement",
+      "title": "Memorial reserve statement",
+      "source": "binder",
+      "lines": [
+        {
+          "id": "reserve_debit",
+          "text": "FIVE MONTHS BEFORE THE WAKE • R31 • Outgoing transfer • €180,000."
+        },
+        {
+          "id": "reserve_balance",
+          "text": "BALANCE AFTER TRANSFER • €0."
+        }
+      ]
+    },
+    {
+      "id": "estate_packet",
+      "title": "Rochebrune estate payment papers",
+      "source": "binder",
+      "lines": [
+        {
+          "id": "estate_credit",
+          "text": "ESTATE ACCOUNT • R31 • Incoming credit • €180,000. Settled against the overdue Rochebrune property payment. Settlement receipt attached."
+        },
+        {
+          "id": "estate_henri",
+          "text": "TRANSFER INSTRUCTION • Move the designated memorial reserve to the Rochebrune estate account. Signed Henri De Smet."
+        },
+        {
+          "id": "estate_nadia",
+          "text": "AUTHORIZATION • €180,000 transfer R31 released by Nadia De Smet."
+        }
+      ]
+    },
+    {
+      "id": "signed_pledge",
+      "title": "Pledge signed on the birthday",
+      "source": "binder",
+      "lines": [
+        {
+          "id": "pledge_terms",
+          "text": "We will back listing Domaine de Rochebrune and apply the first €180,000 of the proceeds to restore the designated memorial reserve."
+        },
+        {
+          "id": "pledge_signatures",
+          "text": "SIGNED ON THE NIGHT OF HENRI’S BIRTHDAY • Étienne De Smet and Colette De Smet."
+        }
+      ]
+    },
+    {
+      "id": "current_plan",
+      "title": "Étienne’s proposal dated the day before the wake",
+      "source": "binder",
+      "lines": [
+        {
+          "id": "current_terms",
+          "text": "Appoint Étienne De Smet. Retain Domaine de Rochebrune. Restore the outstanding reserve from future operating profits. Leave the owners’ scheduled payment in place."
+        },
+        {
+          "id": "current_schedule",
+          "text": "Repayment schedule to be decided after appointment."
+        }
+      ]
+    }
+  ],
+  "spoken_and_object_pins": {
+    "louise_thursday_request": "Mrs De Smet, Louise Renard. Thursday, about the groceries. I can manage the bags. What I can’t tell people is when to come. My father’s friends keep asking for the date. I’ve started saying it already happened.",
+    "appointments_renard_thursdays": "Four Thursdays. L. Renard, 4. Groceries. Ring first. She wants to carry her own bags. On the wake Thursday, “L. Renard, 4” is crossed through and marked “rang.”",
+    "claire_loan_offer": "Papa, I can lend you the money. Write down that it’s a loan. Please don’t make my staying a condition. Love, Claire. [Stamped copy, CL-7.]",
+    "claire_repaid_receipt": "CL-7. Loan from Claire De Smet. Repaid in full. Signed receipt enclosed.",
+    "program_monday": "Henri De Smet. Died on Monday. The family welcomes you to Rochebrune on Thursday evening.",
+    "surveyor_tuesday": "Site survey / east gate / Tuesday 08:15.",
+    "buyer_thanks_owen": "To Owen Mercer. Thanks for letting our surveyor in at the east gate on Tuesday morning. We have the distance to the chapel now."
+  },
+  "new_inspection_copy": {
+    "case_engraving": "For N. Your move. Papa.",
+    "case_note": "House first. Both of them sign. Then his name.",
+    "G_plan": "First take. Nadia beyond left edge. Spare chair beside H. Retake. Nadia’s chair moved beside H. É. seated.",
+    "H_buyers_draft": "We will buy the three branches. Sellers remain responsible for all outstanding memorials and refunds.",
+    "H_signed_reply": "Agreed. €180,000 held back from the sellers’ payment for the outstanding memorials and refunds. All three branches to remain open for twelve months after purchase.",
+    "E3_review_slip": "Ninety days. Nadia and Camille check the calls every Thursday. First €180,000 from the owners’ scheduled payment goes to new dates or refunds now."
+  },
+  "version": "1.3",
+  "scope": "Route and cue contract for script.md. Use the v8 room and the v02 birthday clips. The v8 room tester does not load this script.",
+  "script_commands": {
+    "Found": "Emit only after exact existing pins match the corresponding proof. Never award on walking into a section or opening an item.",
+    "Save": "Set only when the linked choice or inspection fires. All grace flags are mutually exclusive. Joint and solo are mutually exclusive. The accepted meeting flags are mutually exclusive. The committed screening flags are mutually exclusive.",
+    "Show": "Reveal the specific object in the current scene. Do not reposition the bouquet on camera.",
+    "Hide": "Remove the active object from view and prevent its normal click action.",
+    "Play": "Resolve approved_take and original_take to the v02 media."
+  },
+  "script_sections": {
+    "ARRIVAL": "All arrival lines. Run photo cue once on the camera action or before INVESTIGATE on the Colette-first path.",
+    "INVESTIGATE": "Four headings under the same phase. Dispatch by their distinct titles and the selected location or successful deduction.",
+    "PRIVATE MEETING": "Open one preview by choice, enforce gates, allow back before acceptance.",
+    "SCREENING": "Dispatch only the chosen cut or private preview. Act on the public preview only after the confirm action. At the committed public screening, play A then the approved take, the three public cards and the shared credit, then proceed to Friday VOTE.",
+    "VOTE": "Show only the matching public or private ballot. Dispatch one ending after confirmation.",
+    "E1–E6": "Separate mutually exclusive epilogues. Inspect the family frame in E2 before hiding it. Show the same morning photo in both E6 variants."
+  },
+  "meeting_flags": {
+    "house": "listing_agreed",
+    "steward": "steward_agreed",
+    "buyer": "sale_agreed"
+  },
+  "screening_flags": {
+    "approved": "approved_tribute",
+    "no_toast": "short_tribute",
+    "public": "public_cut"
+  },
+  "assets": {
+    "room": "Rochebrune room v8",
+    "approved_take": "Footage v02/02_Approved_Birthday_Toast.ogv or .mp4",
+    "original_take": "Footage v02/01_Original_Birthday_Toast.ogv or .mp4",
+    "between_takes": "03_Between_Takes_Table_Mic.wav and captions from birthday-and-cast package",
+    "arrival_photo": "01_Wake_Arrival.png (corrected gilt frame)",
+    "E6_photo": "02_Wake_The_Empty_Chair.png (corrected gilt frame)",
+    "family_photo": "03_Family_Photograph.png, also packed into room v8 Decor_FamilyPhotograph",
+    "clip_evidence_aliases": {
+      "original_take": "first_take",
+      "approved_take": "approved_take"
+    }
+  },
+  "display_title": "A Toast to Whom?",
+  "ballot_policy": {
+    "public": "Only request_review. Ignore accepted private deal flags.",
+    "private": "Current plan and abstention always. Add only the matching secured deal.",
+    "abstain": "No motion reaches three votes. No sale motion is tabled if the buyer meeting did not secure it."
+  }
+}
