@@ -1,0 +1,30 @@
+{
+ "folder": "2026-11-26_toast-to-whom-script-1-4",
+ "files": [
+  {
+   "path": "A_Toast_to_Whom_Project/story/chapters.json",
+   "bytes": 2844,
+   "sha256": "e962d91578cd28afe9c597fd5f8873d781db99a03c4ea57dad27b049e543c412"
+  },
+  {
+   "path": "A_Toast_to_Whom_Project/story/script.md",
+   "bytes": 67505,
+   "sha256": "249c7431c0e367763c1b6469c32f5456fde5925401873232b18eb71be6608e08"
+  },
+  {
+   "path": "A_Toast_to_Whom_Project/tools/check_beats.gd",
+   "bytes": 2517,
+   "sha256": "644b54607a54bf3bfa6bcf6309430c1b80d452b6e4d70d6233d04bf582ae9295"
+  },
+  {
+   "path": "A_Toast_to_Whom_Project/tools/player_view.gd",
+   "bytes": 2148,
+   "sha256": "2f242507ae8e07cfdbd072f48827b5b1cd184a735ed52904a3a443a6969b7997"
+  },
+  {
+   "path": "WHAT_CHANGED.md",
+   "bytes": 3341,
+   "sha256": "e655eb59fb17742bfdf9098f89fe569eafb722501c850e576995fc846df7b066"
+  }
+ ]
+}
