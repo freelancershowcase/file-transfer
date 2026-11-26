@@ -1,0 +1,112 @@
+{
+  "_about": "The six chapters. 'card' shows when the chapter starts; 'goal' is the line at the top of the notebook and says what to do next. Times are the wake's evening, not the stopped clock (6:40); the story clock counts from them. The film plays at ten. 'endings' are the lines on the end screen. Edit any text freely; the game reads this file at start.",
+  "stuck_seconds": 180,
+  "chapters": [
+    {
+      "id": "arrival",
+      "number": "I",
+      "time": "Thursday, 7:10 pm",
+      "title": "Arrival",
+      "phase": "ARRIVAL",
+      "goal": "Colette wants you beside her for grace. Walk to the table when you’re ready."
+    },
+    {
+      "id": "toast",
+      "number": "II",
+      "time": "7:45 pm",
+      "title": "The toast",
+      "phase": "INVESTIGATE",
+      "goal": "Elise filmed Henri’s toast twice. Find out why. Watch both takes on the camcorder, play the tabletop recorder and read the binder on the sideboard. Keep the lines that matter, then answer D1, D2 and D3 at the edit desk. Elise at the projector can help."
+    },
+    {
+      "id": "family",
+      "number": "III",
+      "time": "8:40 pm",
+      "title": "The family",
+      "phase": "INVESTIGATE",
+      "goal": "You know why there were two takes. The family has three questions of its own in this notebook, if you want them. When you’re done, tell Colette you’re ready for the film."
+    },
+    {
+      "id": "promise",
+      "number": "IV",
+      "time": "9:20 pm",
+      "title": "One promise",
+      "phase": "PRIVATE MEETING",
+      "goal": "Before the film you can agree to one promise. Étienne is by the glasses, Nadia is at the chessboard and Owen is at the window. Hear them out and say yes to one, or none. Talking to Colette starts the film."
+    },
+    {
+      "id": "screening",
+      "number": "V",
+      "time": "9:50 pm",
+      "title": "The screening",
+      "phase": "SCREENING",
+      "goal": "Choose which version of the tribute the guests see."
+    },
+    {
+      "id": "breakfast",
+      "number": "VI",
+      "time": "Friday, 8:05 am",
+      "title": "Breakfast",
+      "phase": "VOTE",
+      "goal": "Five votes, and three decide. Yours is one of them. Back a plan, or refuse to give anyone the third hand."
+    }
+  ],
+  "people": [
+    [
+      "Colette",
+      "Henri’s widow. Helped found the business and lives in the house the company owns."
+    ],
+    [
+      "Étienne",
+      "Your cousin, Henri’s grandson. Has been running the business since Monday."
+    ],
+    [
+      "Nadia",
+      "Henri’s daughter from his first marriage. Runs operations."
+    ],
+    [
+      "Owen",
+      "Henri’s grandson through Claire, raised in Boston. Wants to sell."
+    ],
+    [
+      "Elise",
+      "Your stepsister. Filmed the birthday and is helping you finish the tribute. No vote."
+    ],
+    [
+      "Henri",
+      "Your grandfather. Died on Monday. Only the recordings give him a voice."
+    ]
+  ],
+  "endings": {
+    "E1": {
+      "label": "E1 · The House Toast",
+      "toast": "Colette raised her glass to Henri.",
+      "chair": "Étienne sits in Henri’s chair. The families still have no date."
+    },
+    "E2": {
+      "label": "E2 · The House on the Market",
+      "toast": "Colette raised her cup to the thirty-one families.",
+      "chair": "Étienne sits in Henri’s chair. The house is for sale."
+    },
+    "E3": {
+      "label": "E3 · No One at the Head",
+      "toast": "Nadia raised her coffee to ninety days.",
+      "chair": "Nobody sits in Henri’s chair. Someone from outside runs the business for now."
+    },
+    "E4": {
+      "label": "E4 · The Clean Exit",
+      "toast": "Owen raised his glass to his mother.",
+      "chair": "Henri’s chair is pushed in for the buyer’s people."
+    },
+    "E5": {
+      "label": "E5 · On the Record",
+      "toast": "Elise raised her cup to the thirty-one.",
+      "chair": "Nobody sits in Henri’s chair. A reviewer will call the families."
+    },
+    "E6": {
+      "label": "E6 · The Empty Chair",
+      "toast": "Nobody gave the second toast.",
+      "chair": "Henri’s chair is empty, and so is your place at the table."
+    }
+  }
+}
