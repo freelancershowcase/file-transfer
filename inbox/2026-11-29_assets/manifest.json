@@ -1,0 +1,31 @@
+{
+  "name": "2026-11-29_assets",
+  "source": "assets",
+  "created": "2026-11-29T22:36:05",
+  "files": [
+    {
+      "path": "room-service-food-batch-4.zip",
+      "bytes": 84832677,
+      "sha256": "fa7992b8200066147929864f3f54eb640c4e7a49797ff87b451efac31eb5ac4a"
+    },
+    {
+      "path": "room-service-food-batch-3.zip",
+      "bytes": 85139582,
+      "sha256": "dccd131f4f5eb6454a7923bb61ca92e4fb5f6ef24d71ca7ef21f9336785e3d91"
+    },
+    {
+      "path": "room-service-food-batch-2.zip",
+      "bytes": 61775056,
+      "sha256": "06aa508378a8e8e155f23854904c4b6b5ac2df03145f28c89eaf5b0a7410d82c"
+    },
+    {
+      "path": "room-service-food-batch-1.zip",
+      "bytes": 104589618,
+      "sha256": "b273973fc9e3452a24e012f8a0b009b1f9b83b8076ad88fd249384b3d54a26a3",
+      "parts": [
+        "room-service-food-batch-1.zip.part001",
+        "room-service-food-batch-1.zip.part002"
+      ]
+    }
+  ]
+}
