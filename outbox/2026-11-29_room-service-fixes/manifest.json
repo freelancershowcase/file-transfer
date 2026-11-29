@@ -1,0 +1,97 @@
+{
+  "name": "2026-11-29_room-service-fixes",
+  "source": "Claude",
+  "created": "2026-11-29T20:56:48",
+  "files": [
+    {
+      "path": "REPORT.md",
+      "bytes": 5094,
+      "sha256": "e617f56a4f24406109b4237e95f371c42552132c230e781b8b858b636e8c39ee"
+    },
+    {
+      "path": "code/apply_fixes_in_blender.py",
+      "bytes": 905,
+      "sha256": "f6e7b8fde358a60f0abae961f9e9f087e3a8e250f5092e0f026158ae03df2ab6"
+    },
+    {
+      "path": "code/pantry_core.py",
+      "bytes": 10609,
+      "sha256": "1af1715785bf58102deb736efe4c921e668ec404eeaa626874747ee1719392bc"
+    },
+    {
+      "path": "code/room_service_food_controls.py",
+      "bytes": 12446,
+      "sha256": "baf8dc025f315bb59ab036bcb0b703c8a347a6597910bffa7876f8c974d795ef"
+    },
+    {
+      "path": "code/verify_blender_controls.py",
+      "bytes": 3154,
+      "sha256": "1ad6ef5c90475514a41163c51226308562e154285ec3eba11a4ee996b1274ba4"
+    },
+    {
+      "path": "code/verify_pantry.py",
+      "bytes": 3810,
+      "sha256": "6a9f3297f7de07581b383640fa3e730876f2654978493b7d904f43da5a69dea6"
+    },
+    {
+      "path": "ingredients_clean/I01_onion_garlic_states.png",
+      "bytes": 1464884,
+      "sha256": "5d57a7ea753a9e91400927b3a5e97280eeb8043c6133200ee8143a24a286887d"
+    },
+    {
+      "path": "ingredients_clean/I02_potato_carrot_states.png",
+      "bytes": 2113747,
+      "sha256": "edf2e26a367274180966b41be23498ac860079d05cff7b9d0c01cce2e3da6c4f"
+    },
+    {
+      "path": "ingredients_clean/I03_tomato_greens_states.png",
+      "bytes": 2378452,
+      "sha256": "f2e7cbd9f506dd27b88b06250d67d19aedf415a1fc3db0677684fe91298c1499"
+    },
+    {
+      "path": "ingredients_clean/I04_rice_pulses_states.png",
+      "bytes": 2003878,
+      "sha256": "4ff4e13fdb1e185109b5d4a7988c483eb8bac4089d3df7754f8dcbe134a65ff4"
+    },
+    {
+      "path": "ingredients_clean/I05_bread_states.png",
+      "bytes": 2046081,
+      "sha256": "398b3b2b22de423fb7cde3d913a3bfdfb71fc9a23a2dc8c16312d2637c1f6f8c"
+    },
+    {
+      "path": "ingredients_clean/I06_hake_states.png",
+      "bytes": 1679705,
+      "sha256": "8b2fcbfe220ee9471b073330f8a4b14a24b2e73018d299039f6dc375bfb50506"
+    },
+    {
+      "path": "ingredients_clean/I07_chicken_bacon_states.png",
+      "bytes": 1910215,
+      "sha256": "7526339de54bfb99503d3e6f6b57d37f0493083d52971f9f6d1e4131b4aca4cb"
+    },
+    {
+      "path": "ingredients_clean/I08_goat_states.png",
+      "bytes": 1676830,
+      "sha256": "bde773e48be58da5fdcad42b450b2f8bf7be742e6eabc3a984a878657734afc9"
+    },
+    {
+      "path": "ingredients_clean/I09_egg_milk_custard_states.png",
+      "bytes": 1537425,
+      "sha256": "e0ac334dc21342c74265ead2ac76542fbbf3e1103674aac99b04dfbd4caec888"
+    },
+    {
+      "path": "ingredients_clean/I10_fruit_states.png",
+      "bytes": 1489100,
+      "sha256": "b7106147c8e47e9b74ba0d9fb5cc82d721115cccdc667051579824c714e1bd12"
+    },
+    {
+      "path": "ingredients_clean/I11_dry_pantry_states.png",
+      "bytes": 1463279,
+      "sha256": "0681f8d4f1b7fe0023272de17bc9e25acd4bc28f3626344f2595f859d02606f6"
+    },
+    {
+      "path": "ingredients_clean/I12_stocks_sauces_states.png",
+      "bytes": 1417489,
+      "sha256": "aa1f933cfb69fd63e4194427a5799935c216667baf88b676c82649188e71c77d"
+    }
+  ]
+}
