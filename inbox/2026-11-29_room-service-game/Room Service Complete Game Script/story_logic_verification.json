@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "legal_core_journeys_checked": 47232,
+  "composable_outcome_profiles": 864,
+  "per_journey_invariant_assertions": 330624,
+  "unique_openings": 7,
+  "unique_closings": 7,
+  "flans_remaining_after_night5": 0,
+  "ending_meal_always_available": true,
+  "salma_decision_independent": true,
+  "scope": "Authored story-state model, calendar and resource reservations. Not a Godot engine test. Local line and prop variants receive separate editorial review.",
+  "document_pages_reviewed": 45,
+  "dialogue_metrics": [
+    {
+      "chapter": 1,
+      "spoken_turns_including_alternates": 52,
+      "spoken_words_including_alternates": 317,
+      "longest_turn_words": 16
+    },
+    {
+      "chapter": 2,
+      "spoken_turns_including_alternates": 70,
+      "spoken_words_including_alternates": 460,
+      "longest_turn_words": 15
+    },
+    {
+      "chapter": 3,
+      "spoken_turns_including_alternates": 50,
+      "spoken_words_including_alternates": 420,
+      "longest_turn_words": 17
+    },
+    {
+      "chapter": 4,
+      "spoken_turns_including_alternates": 47,
+      "spoken_words_including_alternates": 349,
+      "longest_turn_words": 17
+    },
+    {
+      "chapter": 5,
+      "spoken_turns_including_alternates": 49,
+      "spoken_words_including_alternates": 380,
+      "longest_turn_words": 17
+    },
+    {
+      "chapter": 6,
+      "spoken_turns_including_alternates": 66,
+      "spoken_words_including_alternates": 584,
+      "longest_turn_words": 19
+    },
+    {
+      "chapter": 7,
+      "spoken_turns_including_alternates": 38,
+      "spoken_words_including_alternates": 339,
+      "longest_turn_words": 21
+    }
+  ],
+  "editorial_review": {
+    "status": "Reviewed and repaired",
+    "checks": [
+      "Named and anonymous caller dialogue follows the knowledge available on the chosen path.",
+      "Private-key eligibility, ingredient reservations, returns and finale access cross-checked.",
+      "Dates, voice-message delivery and sound origins reviewed against the chapter timeline.",
+      "Dessert containers leave the hotel; all six metal moulds remain available for the empty rack.",
+      "Carmen and Salma keep or return their spoons in one consistent location.",
+      "Each chapter has a distinct opening and closing interaction."
+    ],
+    "limits": [
+      "No engine build or recorded performance was tested.",
+      "Draft Darija performance wording requires native-language review.",
+      "Playtesting remains necessary to establish pacing and discovery difficulty."
+    ]
+  }
+}

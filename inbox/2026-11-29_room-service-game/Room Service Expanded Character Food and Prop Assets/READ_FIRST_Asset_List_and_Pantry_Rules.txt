@@ -1,0 +1,106 @@
+ROOM SERVICE EXPANDED IMAGE PRODUCTION LIST
+
+Source: seven chapter scripts edition 2, character bible, existing Hope/food images and Blender kitchen.
+New sheets: 41. Existing Hope turnaround/expressions, hake, club, returned club, lentils, omelette, menu, crest and spice label are reused.
+
+Each sheet is a reference asset, not a generated 3D mesh. Ingredient states are reusable images with separate silhouettes and consistent materials. Sheets require cropping for individual sprites. Character backdrops are neutral grey. Ingredients use alpha where available.
+
+CHARACTER VISIBILITY
+Mercy: no on-screen portrait, fate unknown; face-down photo stays face down. Sue and Hanan: voice only. J. Moreno: only half-turned archival insert, never alive. Lucia: photograph-only reference; unspecified appearance is a new production proposal. No extra background crowd needed for the current POV script.
+
+PANTRY RULES
+No deliveries after initial playable stock is established. The older phrase last fresh delivery on night one means fish already present at shift start. No refills between chapters. Exact counts already fixed: 12 eggs allocated initially; 6 flans made with 3 eggs and 0.5 L reserved milk; flans leave 2 on night3, 2 on night4, 2 before night5 batch deadline; 2 apples consumed night3 and night4 or diverted to closure staff. Fresh rolls zero by night2. One reserved frozen hake portion is either spent on Graham night4 or used for anniversary soup night5. Fish zero thereafter. Goat split night6, reserved final portion starts cooking 2315 night7. Spice jar remains sealed until final meal.
+
+Other starting quantities are NOT established canon. Allocate once against a finite booked-service ledger before implementation; do not invent exact full pantry totals from an image. Same ingredient asset may instantiate several units; remove them when consumed. Raw/prepared/cooked images are alternative states of the SAME quantity, not extra stock. Partial containers must use matching container geometry and camera. Safe reserves and retries draw from explicitly budgeted stock. Branch refusals preserve or divert the actual unused quantity through a logged event. Returned food never enters edible inventory. Background service must have a fixed allowance, not infinite random orders.
+
+VISUAL CONTRACT
+Match Hope painted realism and restrained near-real food materials. Modest Spanish port hotel; ivory green-rim crockery, brushed steel, cold celadon environment. Food warmth comes from actual preparation, no added cream mint berries or garnish absent in script. Keep states visually distinct by shape as well as colour. No generic decorative pantry clutter.
+
+GENERATION ORDER
+1 Characters C01-C09
+2 Reusable ingredients I01-I12
+3 Dishes F01-F13
+4 Reusable story and service props P01-P07
+
+C01 | Remedios | 84, small bent shoulders, white low bun two pins, sharp alert eyes, charcoal cardigan faded floral housecoat, oxblood old kitchen apron with small faded Levante crest, felt slippers. Scarred LEFT palm usually closed. Show 3 full body front side back views and 4 head expressions plus isolated left palm detail. Never ghostly.
+
+C02 | Dani | 27 Andalusian Spanish man, medium height, dark curly hair, oversized inherited maroon porter waistcoat, ivory shirt, dark trousers worn shoes, phone half out pocket. Warm fast humour and tired eyes. 3 full body front side back views and 4 facial expressions.
+
+C03 | Ines | 61 Valencian Spanish retired school principal, straight back, neat silver bob, creased sage linen trouser suit, reading glasses on chain, modest practical shoes. Precise guarded face, effortful warmth. 3 front side back body views and 4 facial expressions.
+
+C04 | Graham | 58 British man Leeds, thinning sandy hair, sunburnt neck, washed out blue polo and beige chinos, ordinary shoes, gold wedding ring. Tired eyes, overbright reception smile versus quiet unguarded expression. 3 full body views and 4 facial expressions. No theatrical villain or diagnosis.
+
+C05 | Salma | 24 Moroccan nurse from Tetouan, small quick build, soft grey hijab, faded denim jacket, dark straight trousers sneakers, blue nursing-school lanyard with unreadable card, clear document sleeve. Competent direct face, reserve and dry humour. 3 body views and 4 expressions.
+
+C06 | Manuel | 79 Spanish former port worker, tall thin, neat hair combed with water, taupe cardigan plain shirt dark trousers, cane. Slow formal gentleness, uncertainty and wry smile. 3 full body views and 4 expressions. Ordinary physical ageing.
+
+C07 | Carmen | 76 Spanish woman, small bright face, mustard silk scarf, practical muted blouse and skirt, soft shoes, worn structured handbag she holds. Present-tense humour and warmth, concentration and impatience. 3 full body views and 4 expressions. No vacant zombie expression, no exaggerated dementia shorthand.
+
+C08 | Julian | 55 Spanish hotel owner, Remedios son, subtle family resemblance white-haired mother but middle-aged greying hair, plain grey shirt and trousers modest shoes, tired ashamed relieved bearing. 3 body views and 4 expressions. No luxury businessman stereotype.
+
+C09 | Lucia_photo_reference | 30 Spanish kitesurf instructor, Ines daughter, natural family resemblance silver-bob mother but brown hair loosely tied, sun-touched skin, simple ivory civil-wedding dress and flat shoes, no extravagant styling. One full figure, two portrait angles. Production proposal where bible leaves appearance unspecified. No wedding scene staging.
+
+I01 | onion_garlic_states | Reusable isolated yellow onion whole, peeled onion, half onion, thin slices, diced pile; garlic bulb, separated cloves with skin, peeled cloves, sliced cloves, browned cloves. Ten separated objects in clean grid, no boards or vessels.
+
+I02 | potato_carrot_states | Isolated whole potato, peeled potato, thick potato slices, small potato dice, boiled potato halves, golden fried potato pieces; whole carrot, peeled carrot, small carrot dice. Nine clear cells, consistent ingredient identity, no garnish or containers.
+
+I03 | tomato_greens_states | Whole tomato, tomato slices, diced tomato, opened plain tin of crushed tomato; lettuce leaf, washed lettuce torn pieces; parsley bunch, chopped parsley pile. Eight isolated cells. No brand labels, no boards.
+
+I04 | rice_pulses_states | Dry short grain rice mound, cooked plain rice mound, dry brown lentils, cooked brown lentils, cooked chickpeas, drained chickpeas. Six separated cells, true material difference dry and moist, no plates.
+
+I05 | bread_states | One modest crusty roll, sliced freezer loaf, single thawed sandwich slice, toasted slice, dry cooking bread chunk, dry bread cubes, plain fried toast cubes, cumin orange zest fried toast cubes. Eight isolated cells. Same bread families, no replenishment baskets.
+
+I06 | hake_states | One skin-on hake portion raw, identical portion frozen frost, same portion thawed, same portion pan-seared crisp skin; two small poached fish flakes portions. Six cells isolated, no plate no herbs. Not salmon or cod.
+
+I07 | chicken_bacon_states | Raw chicken portions, same portions frozen, thawed portions, browned garlic-chicken pieces without garnish; cooked sliced chicken sandwich component; raw bacon strips, cooked crisp bacon. Seven separated cells, plausible small portions.
+
+I08 | goat_states | Small raw bone-in goat portion, covered plain refrigerator tub holding split larger and smaller allocations as two separate objects, same meat simmered tender, separated tender goat chunks with connective tissue; no lamb shank, no huge banquet. Four isolated cells.
+
+I09 | egg_milk_custard_states | Single uncracked egg, cracked eggshell pair, raw egg with intact yolk, beaten egg mixture in small plain bowl, boiled egg sliced; one plain half-litre shelf stable milk carton closed and the SAME carton opened; strained pale custard in small jug. Eight isolated cells, carton no readable brand.
+
+I10 | fruit_states | One wrinkled green cooking apple whole, same apple cored, same apple baked split skin; bitter Seville orange whole, orange half, curled pared orange peel; whole lemon, lemon wedge, lemon zest strips. Nine isolated cells. Old apples not glossy perfect fruit.
+
+I11 | dry_pantry_states | Small reusable olive-oil bottle and separate shallow oil pool; salt heap, sugar crystals, ground cumin heap, smoked paprika heap, cinnamon stick, dried bay leaf, black pepper heap. Nine isolated cells, no new ingredients or fancy garnish.
+
+I12 | stocks_sauces_states | Vegetable broth gold in plain reusable small jug, fish stock paler in same jug silhouette as a separate asset, clear onion goat stock in jug; green parsley-garlic sauce spoonful, amber caramel pool, clear cooking water in jug. Six cells, physically credible liquids, no extra vessels beyond specified jugs.
+
+F01 | garlic_chicken_service_return | Three matching plated states of pollo al ajillo: two modest browned chicken pieces, garlic cloves, pan juices, potato slices; partly eaten plate with sauce trail; scraped used plate stacked cutlery beside. Same ivory green rim ceramic each. Not extra cream or parsley garnish.
+
+F02 | tomato_chickpea_rice | Three matching bowls: simple tomato chickpea rice, partly eaten spoon hollow, empty bowl light tomato residue. Short grain rice vegetable stock and chickpeas, no meat. Same ivory green rim ceramics.
+
+F03 | garlic_bread_soup | Three matching bowls of garlic bread soup vegetable broth softened bread smoked paprika, no egg pork or cheese: untouched, partly eaten with spoon trail, near empty. Cloudy gold, modest honest food.
+
+F04 | tomato_rice | Three matching bowl states moist tomato rice no chickpeas, generous enough yet modest: untouched, partly eaten hollow, empty rice grains oil trace. Vegetable stock no meat.
+
+F05 | fried_potatoes | Three matching small bowls: golden irregular fried potato pieces, same with three pieces removed, used empty bowl faint oil. No rosemary garnish or new sauce.
+
+F06 | baked_apple | Three matching small bowl states: wrinkled baked apple soft split green skin with sugar cinnamon lemon juices no cream, cut open tender centre, consumed skin and syrup remainder. Same apple size, no mint.
+
+F07 | oven_rice_family_version | One shallow worn oven dish of meatless Valencian family rice with chickpeas tomato garlic head and crisp potato slices, same dish partly served with browned rim visible, one modest portion on matching plate. No pork sausage or unrelated garnish.
+
+F08 | flan_states | Six isolated states SAME modest egg milk sugar flan: in metal mould with caramel under, unmoulded intact flan on green rim ivory plate, same half eaten with spoon arc, same finished plate caramel residue, intact flan in plain covered takeaway container with caramel cup separate, tipped flan in same container caramel stained lid. No cream berries mint. Six distinct cells.
+
+F09 | caldillo_anniversary | Three matching small soup bowls: hake onion garlic clear pale broth bitter orange with cumin-zest fried bread in separate tiny side dish; same soup with PLAIN fried toast beside for recipe-unknown branch; eaten bowl with fish flake and broth residue. No creamy chowder, no restaurant garnish.
+
+F10 | onion_broth_substitute | Three matching small bowls: fishless onion garlic vegetable broth bitter orange and plain bread side; same with cumin-orange fried bread side; used bowl with onion and oil sheen. Absolutely no fish in any cell.
+
+F11 | staff_goat_pot | Two cooking vessels and a small serving: raw goat onion tomato first simmer in worn steel pot, same pot tender reduced onion tomato goat after hours, small staff portion. No pepper-soup jar spice used here. Rich but ordinary.
+
+F12 | final_pepper_soup | Three states: tender goat clear onion stock in steel pot before spice; personal bowl of clear Nigerian pepper soup with tender goat after measured spice infusion; same partly eaten bowl and spoon. Light broth not thick red stew. No bread or fresh garnish.
+
+F13 | plain_rice_and_last_tomato_broth | Reusable plain soft white rice full and used bowl pair; modest red-gold tomato broth full and used bowl pair. Four isolated bowls, same hotel ceramics. End-week scarcity, no garnish no cream no bread.
+
+P01 | hotel_crockery_tray_cutlery | Isolated empty ivory plate with worn green rim top and side, matching bowl top and side, steel service tray, lid cover, spoon, fork, knife, wrapped cutlery packet. Ten clean separated items, physically plausible older hotel serviceware.
+
+P02 | food_storage_depletion | Same clear lidded refrigerator tub full half low empty across four cells; same plain dry-stock tin full half low empty across four cells. Generic neutral contents only raw rice in dry tin and sliced bread in tub. All count changes from same container, no new packages.
+
+P03 | personal_story_objects | Hope cheap black digital watch without readable numerals, shopping receipt BACK only, face-down private photo, indigo folded cloth; Ines plain wrapped wedding gift, sealed letter blank envelope; Salma clear folder coloured tabs and blue lanyard; Carmen worn handbag and teaspoon. Ten separated objects. No private document text.
+
+P04 | keys_radio_register | Old brass rear-stair key, labelled master key blank tag, saucer with old key, small worn portable radio, guest register open blank page with small 1994 photo insert of man forties dark suit face HALF TURNED AWAY. No full face portrait of Moreno, no readable invented evidence.
+
+P05 | dessert_tools_pack | Six-cavity arrangement of individual metal flan moulds ONE mould per cell? Instead six objects: ONE empty fluted metal mould, SAME mould holding raw custard, water bath pan, cooling rack, mesh strainer, small caramel cup with lid. Six isolated assets. Do not bake six into every mould asset.
+
+P06 | pepper_jar_seal_states | Same Mama Bola pepper soup spice jar as reference: sealed, seal broken lid off, opened spice visible, lid replaced broken seal. Four views same jar same level except slight small spoon quantity removed, no infinite spice, no changed label.
+
+P07 | closure_and_service_props | Shallow crockery packing crate, empty tray stand, cheap suit garment bag with navy suit inside, folded oxblood apron small worn hotel crest, ordinary work stool, blank removable room-service sign, folded clean towel. Seven isolated reusable props.
+

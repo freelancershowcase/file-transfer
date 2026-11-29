@@ -1,0 +1,530 @@
+{
+  "ingredients": [
+    "onion",
+    "garlic",
+    "potato",
+    "carrot",
+    "tomato",
+    "tinned_tomato",
+    "lettuce",
+    "parsley",
+    "rice",
+    "lentils",
+    "chickpeas",
+    "roll",
+    "bread",
+    "dry_bread",
+    "hake_fresh",
+    "hake_reserved",
+    "chicken",
+    "bacon",
+    "goat",
+    "egg",
+    "milk",
+    "apple",
+    "orange",
+    "lemon",
+    "oil",
+    "salt",
+    "sugar",
+    "cumin",
+    "paprika",
+    "cinnamon",
+    "bay",
+    "pepper",
+    "veg_stock",
+    "fish_stock",
+    "pepper_blend",
+    "flan"
+  ],
+  "stock": {
+    "onion": {
+      "initial": 12,
+      "unit": "item",
+      "allocation": "proposed production budget"
+    },
+    "garlic": {
+      "initial": 4,
+      "unit": "bulb",
+      "allocation": "proposed production budget"
+    },
+    "potato": {
+      "initial": 24,
+      "unit": "item",
+      "allocation": "proposed production budget"
+    },
+    "carrot": {
+      "initial": 6,
+      "unit": "item",
+      "allocation": "proposed production budget"
+    },
+    "tomato": {
+      "initial": 6,
+      "unit": "item",
+      "allocation": "proposed production budget"
+    },
+    "tinned_tomato": {
+      "initial": 2400,
+      "unit": "g",
+      "allocation": "proposed production budget"
+    },
+    "lettuce": {
+      "initial": 1,
+      "unit": "head",
+      "allocation": "proposed production budget"
+    },
+    "parsley": {
+      "initial": 1,
+      "unit": "bunch",
+      "allocation": "proposed production budget"
+    },
+    "rice": {
+      "initial": 2000,
+      "unit": "g",
+      "allocation": "proposed production budget"
+    },
+    "lentils": {
+      "initial": 900,
+      "unit": "g cooked",
+      "allocation": "proposed production budget"
+    },
+    "chickpeas": {
+      "initial": 800,
+      "unit": "g cooked",
+      "allocation": "proposed production budget"
+    },
+    "roll": {
+      "initial": 4,
+      "unit": "item",
+      "allocation": "proposed production budget"
+    },
+    "bread": {
+      "initial": 24,
+      "unit": "slice",
+      "allocation": "proposed production budget"
+    },
+    "dry_bread": {
+      "initial": 400,
+      "unit": "g",
+      "allocation": "proposed production budget"
+    },
+    "hake_fresh": {
+      "initial": 2,
+      "unit": "portion",
+      "allocation": "script-defined"
+    },
+    "hake_reserved": {
+      "initial": 1,
+      "unit": "portion",
+      "allocation": "script-defined"
+    },
+    "chicken": {
+      "initial": 2000,
+      "unit": "g",
+      "allocation": "proposed production budget"
+    },
+    "bacon": {
+      "initial": 12,
+      "unit": "strip",
+      "allocation": "proposed production budget"
+    },
+    "egg": {
+      "initial": 12,
+      "unit": "item",
+      "allocation": "script-defined"
+    },
+    "milk": {
+      "initial": 500,
+      "unit": "ml",
+      "allocation": "script-defined"
+    },
+    "apple": {
+      "initial": 2,
+      "unit": "item",
+      "allocation": "script-defined"
+    },
+    "orange": {
+      "initial": 4,
+      "unit": "item",
+      "allocation": "proposed production budget"
+    },
+    "lemon": {
+      "initial": 3,
+      "unit": "item",
+      "allocation": "proposed production budget"
+    },
+    "oil": {
+      "initial": 1000,
+      "unit": "ml",
+      "allocation": "proposed production budget"
+    },
+    "salt": {
+      "initial": 300,
+      "unit": "g",
+      "allocation": "proposed production budget"
+    },
+    "sugar": {
+      "initial": 500,
+      "unit": "g",
+      "allocation": "proposed production budget"
+    },
+    "cumin": {
+      "initial": 50,
+      "unit": "g",
+      "allocation": "proposed production budget"
+    },
+    "paprika": {
+      "initial": 50,
+      "unit": "g",
+      "allocation": "proposed production budget"
+    },
+    "cinnamon": {
+      "initial": 2,
+      "unit": "stick",
+      "allocation": "proposed production budget"
+    },
+    "bay": {
+      "initial": 10,
+      "unit": "leaf",
+      "allocation": "proposed production budget"
+    },
+    "pepper": {
+      "initial": 50,
+      "unit": "g",
+      "allocation": "proposed production budget"
+    },
+    "veg_stock": {
+      "initial": 3000,
+      "unit": "ml",
+      "allocation": "proposed production budget"
+    },
+    "fish_stock": {
+      "initial": 500,
+      "unit": "ml",
+      "allocation": "proposed production budget"
+    },
+    "goat": {
+      "initial": 600,
+      "unit": "g",
+      "allocation": "proposed production budget; split preserves last-night reservation"
+    },
+    "pepper_blend": {
+      "initial": 100,
+      "unit": "g",
+      "allocation": "proposed production budget"
+    },
+    "flan": {
+      "initial": 0,
+      "unit": "item",
+      "allocation": "script-defined"
+    }
+  },
+  "recipes": {
+    "hake_pair": {
+      "nights": [
+        1
+      ],
+      "minutes": 8,
+      "cost": {
+        "hake_fresh": 2,
+        "potato": 4,
+        "parsley": 0.2,
+        "garlic": 0.1,
+        "lemon": 0.5,
+        "oil": 30
+      },
+      "method": "sear"
+    },
+    "club": {
+      "nights": [
+        1,
+        2
+      ],
+      "minutes": 6,
+      "cost": {
+        "bread": 3,
+        "chicken": 80,
+        "bacon": 2,
+        "lettuce": 0.15,
+        "tomato": 0.5,
+        "egg": 1
+      },
+      "method": "toast"
+    },
+    "lentils": {
+      "nights": [
+        1,
+        2
+      ],
+      "minutes": 25,
+      "cost": {
+        "lentils": 250,
+        "onion": 0.5,
+        "carrot": 1,
+        "potato": 1,
+        "veg_stock": 250,
+        "oil": 10,
+        "cumin": 1,
+        "roll": 1
+      },
+      "method": "simmer"
+    },
+    "omelette": {
+      "nights": [
+        1
+      ],
+      "minutes": 4,
+      "cost": {
+        "egg": 2,
+        "oil": 5
+      },
+      "method": "fold"
+    },
+    "garlic_chicken_pair": {
+      "nights": [
+        2
+      ],
+      "minutes": 30,
+      "cost": {
+        "chicken": 400,
+        "garlic": 0.6,
+        "potato": 3,
+        "oil": 25,
+        "veg_stock": 100
+      },
+      "method": "braise"
+    },
+    "chickpea_rice_pair": {
+      "nights": [
+        2
+      ],
+      "minutes": 22,
+      "cost": {
+        "rice": 150,
+        "chickpeas": 150,
+        "tinned_tomato": 120,
+        "onion": 0.5,
+        "veg_stock": 300,
+        "bay": 1
+      },
+      "method": "simmer"
+    },
+    "bread_soup": {
+      "nights": [
+        3
+      ],
+      "minutes": 20,
+      "cost": {
+        "dry_bread": 60,
+        "garlic": 0.25,
+        "paprika": 2,
+        "veg_stock": 300,
+        "oil": 15
+      },
+      "method": "simmer"
+    },
+    "tomato_rice": {
+      "nights": [
+        3,
+        4,
+        7
+      ],
+      "minutes": 22,
+      "cost": {
+        "rice": 80,
+        "onion": 0.5,
+        "tinned_tomato": 100,
+        "veg_stock": 160,
+        "oil": 10
+      },
+      "method": "simmer"
+    },
+    "fried_potatoes": {
+      "nights": [
+        3
+      ],
+      "minutes": 20,
+      "cost": {
+        "potato": 2,
+        "oil": 30
+      },
+      "method": "parboil_then_fry"
+    },
+    "baked_apple": {
+      "nights": [
+        3,
+        4
+      ],
+      "minutes": 35,
+      "cost": {
+        "apple": 1,
+        "sugar": 12,
+        "cinnamon": 1,
+        "lemon": 0.2
+      },
+      "method": "core_then_bake"
+    },
+    "oven_rice_pair": {
+      "nights": [
+        3,
+        4
+      ],
+      "minutes": 40,
+      "cost": {
+        "rice": 150,
+        "chickpeas": 150,
+        "tomato": 1,
+        "garlic": 0.3,
+        "potato": 2,
+        "veg_stock": 300,
+        "oil": 20
+      },
+      "method": "bake"
+    },
+    "graham_reserved_fish": {
+      "nights": [
+        4
+      ],
+      "minutes": 8,
+      "cost": {
+        "hake_reserved": 1,
+        "potato": 2,
+        "oil": 10
+      },
+      "method": "sear"
+    },
+    "caldillo_pair": {
+      "nights": [
+        5
+      ],
+      "minutes": 15,
+      "cost": {
+        "hake_reserved": 1,
+        "onion": 1,
+        "garlic": 0.25,
+        "fish_stock": 300,
+        "orange": 1,
+        "dry_bread": 40,
+        "oil": 20
+      },
+      "method": "poach"
+    },
+    "onion_broth_pair": {
+      "nights": [
+        5
+      ],
+      "minutes": 25,
+      "cost": {
+        "onion": 1,
+        "garlic": 0.25,
+        "veg_stock": 300,
+        "orange": 1,
+        "dry_bread": 40,
+        "oil": 20
+      },
+      "method": "simmer"
+    },
+    "cumin_orange_topping": {
+      "nights": [
+        5
+      ],
+      "minutes": 5,
+      "cost": {
+        "dry_bread": 30,
+        "cumin": 1,
+        "orange": 0.25,
+        "oil": 10
+      },
+      "method": "fry",
+      "knowledge": true
+    },
+    "staff_goat": {
+      "nights": [
+        6
+      ],
+      "minutes": 240,
+      "cost": {
+        "goat": 350,
+        "onion": 1,
+        "tinned_tomato": 150
+      },
+      "method": "long_simmer"
+    },
+    "final_goat_stock": {
+      "nights": [
+        7
+      ],
+      "minutes": 240,
+      "cost": {
+        "goat": 250,
+        "onion": 1
+      },
+      "method": "long_simmer"
+    },
+    "pepper_infusion": {
+      "nights": [
+        7
+      ],
+      "minutes": 10,
+      "cost": {
+        "pepper_blend": 4
+      },
+      "method": "infuse",
+      "requires": "final_goat_stock"
+    },
+    "plain_rice": {
+      "nights": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "minutes": 25,
+      "cost": {
+        "rice": 60
+      },
+      "method": "simmer"
+    },
+    "last_tomato_broth": {
+      "nights": [
+        7
+      ],
+      "minutes": 20,
+      "cost": {
+        "tinned_tomato": 100,
+        "onion": 0.5,
+        "veg_stock": 200
+      },
+      "method": "simmer"
+    },
+    "flan_batch": {
+      "nights": [
+        2
+      ],
+      "minutes": 45,
+      "cost": {
+        "egg": 3,
+        "milk": 500,
+        "sugar": 100
+      },
+      "method": "strain_water_bath_chill",
+      "batch_output": {
+        "flan": 6
+      }
+    },
+    "flan_pair": {
+      "nights": [
+        3,
+        4,
+        5
+      ],
+      "minutes": 0,
+      "cost": {
+        "flan": 2
+      },
+      "method": "unmould",
+      "already_cooked": true
+    }
+  },
+  "scope": "Editable geometric food and Blender authoring controls. Not an installed game engine build."
+}

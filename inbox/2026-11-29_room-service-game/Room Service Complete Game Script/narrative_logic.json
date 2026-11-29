@@ -1,0 +1,72 @@
+{
+  "edition": "2.0",
+  "description": "Executable story-state specification accompanying the seven Room Service scripts; not a Godot implementation.",
+  "core_choices": {
+    "service309_1": [false, true],
+    "service309_2": [false, true],
+    "confidence309": ["kept", "shared"],
+    "mother_route": ["ceremony", "promenade", "leave"],
+    "fish_reserved": [false, true],
+    "crust_known": [false, true],
+    "graham_decision": ["knock_stay", "knock_payment", "knock_private", "leave"],
+    "entry_route": ["none", "master", "private"],
+    "rem_route_when_found": ["self", "reported", "secret"],
+    "salma_bond": ["shared", "practical", "private"],
+    "continued": [false, true],
+    "world_letter": ["arrived", "pending"],
+    "hope_final": ["eat", "leave"]
+  },
+  "rules": {
+    "private_key": "(service309_1 or service309_2) and confidence309 == kept",
+    "entry_none": "rem_route = unfound; no face, scar, room scene or confession is known",
+    "anniversary": "not fish_reserved -> substitute; fish_reserved and crust_known -> remembered; otherwise meal_only",
+    "graham": "knock_stay -> truth; knock_payment -> withdraw; knock_private or leave -> silence",
+    "phone": "continued -> contact; otherwise local_archive",
+    "hope": "eat -> ate; leave -> left",
+    "salma": "world_letter is externally seeded and independent of all player decisions"
+  },
+  "invariants": {
+    "hotel_closes": true,
+    "no_confirmed_supernatural_event": true,
+    "moreno_fire_cause_unproven": true,
+    "mercy_fate_unknown": true,
+    "graham_alive": true,
+    "remedios_in_309_until_final_ticket": true,
+    "phone_and_lift_connected_until_after_0600": true,
+    "goat_started_at_2315": true,
+    "final_ticket_at_0530": true,
+    "both_final_meal_choices_always_available": true,
+    "printer_only_prints_caller_id_and_time": true,
+    "archive_not_delivered_to_hanan": true,
+    "no_passenger_in_food_lift": true
+  },
+  "food_reservations": {
+    "flans": {"made_night2": 6, "dani_and_lucia_night3": 2, "salma_and_graham_night4": 2, "ortegas_night5": 2, "later_nights": 0},
+    "apples": {"initial": 2, "graham_night3": 1, "ines_or_closure_staff": 1},
+    "last_frozen_hake": {"pieces": 1, "anniversary_soup_servings": 2, "mutually_exclusive_use": ["graham_night4", "ortegas_night5"]},
+    "pepper_soup_spice": {"sealed_through_night6": true, "opened_only_when": "hope_final == eat"}
+  },
+  "local_variants": {
+    "bread_extra": [false, true],
+    "inspected_311": [false, true],
+    "crossed_line_seen": [false, true],
+    "rice_memory": [false, true],
+    "graham_food": ["soup", "rice", "potatoes"],
+    "rice_presentation": ["shared", "two"],
+    "flan_transport": ["separate", "on"],
+    "salma_door": ["sit", "brief"],
+    "radio_schedule": [false, true],
+    "firedoor_tried": [false, true],
+    "julian_asked": [false, true],
+    "hanan_reply_when_contact": ["reply", "wait"]
+  },
+  "chapter_anchors": [
+    {"night": 1, "start": "2026-09-23T23:00:00+02:00", "end": "2026-09-24T06:00:00+02:00", "opening": "locker and watch", "closing": "material rail difference and doorway"},
+    {"night": 2, "start": "2026-09-24T23:00:00+02:00", "end": "2026-09-25T06:00:00+02:00", "opening": "empty stock categories", "closing": "menu and empty place"},
+    {"night": 3, "start": "2026-09-25T23:00:00+02:00", "end": "2026-09-26T06:00:00+02:00", "opening": "wind at port door", "closing": "Dani hands over service key"},
+    {"night": 4, "start": "2026-09-26T23:00:00+02:00", "end": "2026-09-27T06:00:00+02:00", "opening": "already carrying a tray", "closing": "third-floor west corridor"},
+    {"night": 5, "start": "2026-09-27T23:00:00+02:00", "end": "2026-09-28T06:00:00+02:00", "opening": "bitter orange peel", "closing": "chosen Graham conversation"},
+    {"night": 6, "start": "2026-09-28T23:00:00+02:00", "end": "2026-09-29T06:00:00+02:00", "opening": "Salma at kitchen door", "closing": "packing plate stack"},
+    {"night": 7, "start": "2026-09-29T23:00:00+02:00", "end": "2026-09-30T06:00:00+02:00", "opening": "remove service sign", "closing": "port and departing ferry"}
+  ]
+}

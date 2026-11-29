@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "assertions": 11125,
+  "random_rehearsals": 100,
+  "coverage": [
+    "no negative inventory",
+    "transaction rollback",
+    "prepared portion transfer",
+    "future story reserves",
+    "single six-flan batch",
+    "fish mutually exclusive branch",
+    "knowledge gate",
+    "no returns restocked",
+    "chapter advance never refills",
+    "long goat cook before infusion"
+  ],
+  "scope": "Pure Python finite pantry and authored recipe-state tests. Blender model and operators receive separate checks."
+}

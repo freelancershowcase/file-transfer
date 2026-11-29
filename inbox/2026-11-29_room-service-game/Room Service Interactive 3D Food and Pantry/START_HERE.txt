@@ -1,0 +1,57 @@
+ROOM SERVICE / INTERACTIVE FOOD AND FINITE PANTRY / VERSION 1
+
+OPEN FIRST
+Hotel_Levante_Kitchen_Interactive_Food.blend contains the original kitchen with food placed in storage and the food/recipe templates embedded. The original kitchen file has not been overwritten.
+Room_Service_Reusable_Food_Library.blend contains the identical food geometry organised into asset-marked collections for reuse. This is generated from the same source, not a second modelling pass.
+
+WHAT IS USABLE NOW
+36 geometric ingredient families, including flan as a made output, and 22 recipe assemblies. Each has named whole/prepared/cooking/cooked/spent or reserved/prepared/cooked/plated/returned states. Child pieces remain editable and share mesh/material data where useful. Cut faces, muscle/fat/bone pieces, rice grains, fruit segments, egg components, bread crumb and crust, custard and caramel are geometry and procedural materials. These are not generated-image billboards.
+
+BLENDER CONTROLS
+1. Open the integrated kitchen in Blender 4.3.2 or a compatible newer release. Save your own working copy.
+2. Open the Text Editor, choose RS Food Controls, then Run Script once. Alternatively install the supplied room_service_food_controls.py as an add-on. Only run the supplied script after reviewing it. It does not download anything or contact a network.
+3. Open the 3D View sidebar (N), then the Room Service tab.
+4. To work with one ingredient, choose it, enter its quantity in the displayed unit, then Take ingredient. This debits the finite pantry and places a linked geometric portion on the preparation board.
+5. Select its controller to change visual state or use Prepare / Cut. The cut_progress slider drives the authored knife strokes and whole-to-prepared transition. Individual pre-cut pieces can also be moved or animated directly. The slider does not perform arbitrary live fracture.
+6. For a story meal, choose a recipe and a unique ticket ID. Reserve recipe uses matching already-taken portions first and takes only the remaining amount from storage. It does not charge twice.
+7. Prepare, then Advance cook by simulated minutes, or Finish cook to advance the remaining authored cooking interval. Finish cook is an authoring shortcut, not a claim that goat becomes tender instantly. A recipe cannot be plated before its required stage.
+8. Plate moves the meal to the pass. Send in lift moves the plated meal to the food car. Return used plate shows its used geometry and never adds edible food back to stock. Operate the existing lift-car/shutter controls separately to animate delivery.
+9. Advance night moves forward without refilling. Reset authoring rehearsal to new game is the only explicit reset and asks for confirmation. Blender Undo is also available for editing.
+
+A QUICK REHEARSAL
+Night 1: reserve hake_pair as N1-204; Prepare, Finish cook, Plate, Send in lift, Return used plate. Use a different ticket for each service. To test prepared-portion transfer, take half an onion, then reserve lentils for 118; the half onion will be used rather than charged again.
+Night 2: reserve flan_batch once. Prepare, Finish cook and Chill batch. Night 3: reserve flan_pair for Dani. The metal moulds remain in the kitchen; remaining chilled custards decrease. Repeat the booked pair on nights 4 and 5. There are no flans on nights 6 or 7.
+Night 4: using graham_reserved_fish spends the only reserved hake. On night 5 caldillo_pair is then unavailable and onion_broth_pair remains possible. Record 309 recipe knowledge to enable the cumin-orange topping.
+Night 6: staff_goat leaves the final 250 g allocation protected. Night 7: finish final_goat_stock before reserving pepper_infusion. The Mama Bola seal opens only on that final-meal path.
+
+STORAGE
+Dry storage is above the utility cupboard; produce is below the central preparation table. Chilled foods are in the main refrigerator. An insulated internal freezer compartment separates frozen chicken, reserved hake and freezer bread from the main 3 C refrigerator. The freezer flap has its own open custom property. The existing refrigerator/locker/oven/cupboard/food-lift controls remain available.
+Twelve eggs, two apples and six made flans are tracked explicitly. Bulk dry fills shrink and exhausted sample displays disappear. Other samples are representative of their container's ledger allocation; one displayed sample does not mean the ledger holds only one unit. Do not infer weights from a render.
+
+STORY STOCK AND PRODUCTION ASSUMPTIONS
+The scripted counts are preserved: initial 12-egg allocation; three eggs plus 500 ml reserved milk for one six-flan batch; two apples; two fresh hake service portions and one frozen reservation; goat split 350/250 g as this version's production allocation. The exact 600 g goat split and most other starting totals are proposed authoring budgets where scripts do not specify weights. See food_asset_catalog.json and pantry_core.py. These can be tuned once, before a run, against the eventual full booked-order schedule. There are no deliveries after initial stock is established.
+Preparing, slicing and cooking a quantity do not create more inventory. Reservations protect the flan ingredients, future fish, second apple and final goat portion. The code rejects unavailable recipes, repeated ticket IDs, negative withdrawals and transactions that lack ingredients. Disposals/closure allocations are logged. Recipes include the costs of selected authored services; an eventual background-order generator must also have a finite declared budget.
+
+LIBRARY REUSE
+Set the containing folder as a Blender Asset Library or use File > Append > Collection. Ingredient | ... and Recipe | ... collections are marked as assets. Collection instance offsets let them be dragged to a chosen origin. Append for separately editable pieces, select the ING/RECIPE root, and reposition it. The sidebar pantry panel is designed for the integrated kitchen, not the standalone inspection library.
+The same meshes and procedural materials are used in both files. Make a single-user copy of shared data when you want one version to diverge.
+
+REAL PREPARATION REFERENCES
+Onion cut order and root-supported dicing:
+https://hw.qld.gov.au/cooking-skills/how-to-dice-an-onion/
+Skin-side-first searing and opaque flesh progression (technique reference, not a copied recipe):
+https://www.gordonramsay.com/gr/recipes/sea-bream-with-tomato-and-herb-salsa/
+Custard gelation, straining and a moderate water bath:
+https://annex.exploratorium.edu/cooking/eggs/flan-pop.html
+Caramel colour change and avoiding needless agitation once dissolved:
+https://www.kingarthurbaking.com/blog/2022/12/12/how-to-make-caramel
+Goat tenderness and the long stovetop alternative:
+https://www.thecookscook.com/recipes/goat-meat-pepper-soup/
+The story's ingredient lists remain authoritative. Reference recipes do not add cream, butter, tripe, herbs or garnish absent from the scripts. No third-party mesh or photo texture was copied.
+
+VERIFICATION AND LIMITS
+pantry_test_report.json records the pure Python stock/state tests. blender_operator_verification.json records actual Blender operator checks, separate from the pure state model. The supplied renders come from the 3D kitchen file.
+This is a high-poly Blender authoring kit with working pantry and preparation controls. It is not a deployed first-person game. Cut locations and cooking changes are authored, not a heat/fluid solver, hand rig, or arbitrary knife fracture. Material nodes and mesh detail need baking/LOD work for an efficient real-time engine. Core logic is portable Python; engine input, collision, animation blending, sound and chapter-event integration remain production work. The supplied cooking time values support the fictional state machine, not food-safety instructions.
+
+2D GENERATION STATUS
+The earlier image batch paused when 3D became the priority. Nine character sheets and twelve ingredient sheets were generated and uploaded; the remaining dish/prop sheets are still listed as paused. Their existing Drive folder and manifest remain available. No further image generations were needed to make this geometric food kit.

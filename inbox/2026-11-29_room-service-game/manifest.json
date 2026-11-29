@@ -1,0 +1,372 @@
+{
+  "name": "2026-11-29_room-service-game",
+  "source": "Room Service (game)",
+  "created": "2026-11-29T17:12:26",
+  "files": [
+    {
+      "path": "Room Service Interactive 3D Food and Pantry/Quick_Start_and_Production_Notes.pdf",
+      "bytes": 49198,
+      "sha256": "90bc7f4d65746a4b41d1637e968f11ef280dc54034f64a2881c9ddfc554e2388"
+    },
+    {
+      "path": "Room Service Interactive 3D Food and Pantry/START_HERE.txt",
+      "bytes": 8143,
+      "sha256": "2aa2a054c1032d1803ba2ea8a7bfdd16353a0b320b96a848e7fd370b56af6ada"
+    },
+    {
+      "path": "Room Service Interactive 3D Food and Pantry/verify_blender_controls.py",
+      "bytes": 3154,
+      "sha256": "1ad6ef5c90475514a41163c51226308562e154285ec3eba11a4ee996b1274ba4"
+    },
+    {
+      "path": "Room Service Interactive 3D Food and Pantry/verify_pantry.py",
+      "bytes": 3810,
+      "sha256": "6a9f3297f7de07581b383640fa3e730876f2654978493b7d904f43da5a69dea6"
+    },
+    {
+      "path": "Room Service Interactive 3D Food and Pantry/blender_operator_verification.json",
+      "bytes": 470,
+      "sha256": "cf89bbf65df571161ecafcae37d9464dd9c4eaece0227227573ae62796871ef2"
+    },
+    {
+      "path": "Room Service Interactive 3D Food and Pantry/pantry_test_report.json",
+      "bytes": 530,
+      "sha256": "ef69c5dd0fa17e6f35fd5640e4788ec90a562773acc0cfe0b8aa40f3c1d3aa52"
+    },
+    {
+      "path": "Room Service Interactive 3D Food and Pantry/food_geometry_manifest.json",
+      "bytes": 562,
+      "sha256": "35490744633ca13dde3d0f95707f8bc871ab6e4bfa4fa68fb243c9b43a0f24ad"
+    },
+    {
+      "path": "Room Service Interactive 3D Food and Pantry/food_asset_catalog.json",
+      "bytes": 10112,
+      "sha256": "3af92d4d0aecfb89c6a3b41e191d33ac892f668c45cf8febc34bae2295d19ceb"
+    },
+    {
+      "path": "Room Service Interactive 3D Food and Pantry/pantry_core.py",
+      "bytes": 9394,
+      "sha256": "7d3354f674463842d68246af64a338b5219153de6e4048bb18f66500440d3b93"
+    },
+    {
+      "path": "Room Service Interactive 3D Food and Pantry/room_service_food_controls.py",
+      "bytes": 11297,
+      "sha256": "b3cbbc6cb192b70b0e012b9ca69d21073d2c861ee81f0666d1f0d50d2cee92d9"
+    },
+    {
+      "path": "Room Service Interactive 3D Food and Pantry/Room_Service_Reusable_Food_Library.blend",
+      "bytes": 10204447,
+      "sha256": "c0dd28379b2f9f6b0cc2dd532b2d134c0072a732f7c4707d50e85d5fe3ad77f6"
+    },
+    {
+      "path": "Room Service Interactive 3D Food and Pantry/Hotel_Levante_Kitchen_Interactive_Food.blend",
+      "bytes": 11128781,
+      "sha256": "21114b9b58ec85f126102c7290f3a384334368b61d168c925753f2c2ed45b60c"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/asset_inventory.csv",
+      "bytes": 12793,
+      "sha256": "f1c1b764f1630252ed761e6406c65ab0768cc949ec0918f2b1613b9f91be55b7"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/asset_manifest.json",
+      "bytes": 54511,
+      "sha256": "a525327ca9f1b65d92378020d2705130dfa37b587600ad2a9bd1e12997e77fde"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/READ_FIRST_Asset_List_and_Pantry_Rules.txt",
+      "bytes": 14295,
+      "sha256": "126986fd266d6fd1cae85c086e0948b9f482c5b2605a335d016845f415c7a453"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/ingredients/I09_egg_milk_custard_states.png",
+      "bytes": 1664697,
+      "sha256": "96e6602fd5c4be2a632589fd2f9d48d2fa31a5909c62eac9276734f216ebca5e"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/ingredients/I08_goat_states.png",
+      "bytes": 1843741,
+      "sha256": "9f85a66fd5ce553126d656776d1c48b1e425c40a3eaf5c66201c195ce3e94f09"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/ingredients/I12_stocks_sauces_states.png",
+      "bytes": 1525589,
+      "sha256": "ed2d4581acf6dc6bc22dd6ab5c81e888248832482c2a28303bdfa34051bb16ff"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/ingredients/I11_dry_pantry_states.png",
+      "bytes": 1646524,
+      "sha256": "394b6361b9a84891423a52b1cfc568b7b99d335a1ea6378df2c9756a8269f6a4"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/ingredients/I10_fruit_states.png",
+      "bytes": 1597920,
+      "sha256": "14bbe5835f45bfcce65e6b7578018e147c49dd3840aeb7d3f259e39d19b1d7f1"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/ingredients/I07_chicken_bacon_states.png",
+      "bytes": 2169404,
+      "sha256": "3f521ae2745e1d5d00597bcf9753b47c37f3d713edd66800bcd3db9117a18e0c"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/ingredients/I06_hake_states.png",
+      "bytes": 1861243,
+      "sha256": "443fe19f51af828d4bfb0192262ae636f534ff9a9b8153db86c8255432ceea84"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/ingredients/I05_bread_states.png",
+      "bytes": 2374082,
+      "sha256": "804502540598b5a4a50610a27e3d5528f2df9ce772921817f2002abf0807520a"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/ingredients/I04_rice_pulses_states.png",
+      "bytes": 2179394,
+      "sha256": "566ddced2f407958dc81038469986ee13e6527f1b06571a6f29ea65696382a59"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/ingredients/I03_tomato_greens_states.png",
+      "bytes": 2763516,
+      "sha256": "0df1916690a61251119c62754e27b0bdad49e05fabbfc053fd668baddf50f42b"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/ingredients/I02_potato_carrot_states.png",
+      "bytes": 2371078,
+      "sha256": "531447fc5f4f5db32a4a353f3f24246df22a4d4c09124d09cb226a5bbda0f11c"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/ingredients/I01_onion_garlic_states.png",
+      "bytes": 1583543,
+      "sha256": "4ef24e440bbc0366bd8ccae73f3f37a2e5ea0157bd7a955b836f87670a360ee5"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/characters/C09_Lucia_photo_reference.png",
+      "bytes": 1992038,
+      "sha256": "c5e94f5e8c3672050898710198056553745b7f58510e2044fa184371c96547ef"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/characters/C08_Julian.png",
+      "bytes": 2240999,
+      "sha256": "d418ca11c2b0885e161ce3eb74f2b7d222d888d1b49193b45d0f12e7b10b07bb"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/characters/C07_Carmen.png",
+      "bytes": 2308690,
+      "sha256": "527f3cc8550f8f38e3aaa93c16677513b207c30f3e1b98b7e46429f5ed3c293a"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/characters/C06_Manuel.png",
+      "bytes": 2215737,
+      "sha256": "5efc76e123e287a6f59164d3469b238982b5725762b70b58fbc3f40ef45f192d"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/characters/C05_Salma.png",
+      "bytes": 2246810,
+      "sha256": "0944bbc0a92546394059eade6436d8be96fb9acc33653158ee7efac3d62a69aa"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/characters/C04_Graham.png",
+      "bytes": 2155070,
+      "sha256": "1cda9988473b52559c84b28664bb0568275a5350193f2c8dede5f42d873681b8"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/characters/C03_Ines.png",
+      "bytes": 2129119,
+      "sha256": "7337eceaec0003943bc687d8691c03aa7a38f2736e5749188ead118380d6d0c7"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/characters/C02_Dani.png",
+      "bytes": 2102881,
+      "sha256": "386b04277c58c9695914c8522e7148a45f6638822d476c98433cd7b5a98c341f"
+    },
+    {
+      "path": "Room Service Expanded Character Food and Prop Assets/characters/C01_Remedios.png",
+      "bytes": 2438028,
+      "sha256": "d24011a109d159d0b438e4526303c5bccd49a81da2ad51baddf8d2cbe3728e19"
+    },
+    {
+      "path": "Room Service Kitchen Blender/Kitchen_Editable_Pack.zip",
+      "bytes": 24039439,
+      "sha256": "da6bcf7c91e1d838075d7d5158a89421484ac29c04b9d92a2e8c0c59e6e45bec"
+    },
+    {
+      "path": "Room Service Kitchen Blender/kitchen_asset_manifest.json",
+      "bytes": 2768,
+      "sha256": "4b73bf13bd04c1fe6a879feb782f9240054dafd66aa4c729ccb3ece945911f8e"
+    },
+    {
+      "path": "Room Service Kitchen Blender/Kitchen_Editing_and_Art_Direction_Guide.pdf",
+      "bytes": 10279546,
+      "sha256": "1b0b99a8507aa6563ac50da7afcd262a861edfb883e6e3bd3f1491948457e0fe"
+    },
+    {
+      "path": "Room Service Kitchen Blender/05_hope_locker_story_objects.png",
+      "bytes": 1565288,
+      "sha256": "0f1f2365798a0c35feac1a5286fd72d4f238d06970a855acb56ad15c9c23749f"
+    },
+    {
+      "path": "Room Service Kitchen Blender/Hotel_Levante_Kitchen_High_Poly.blend",
+      "bytes": 6310790,
+      "sha256": "8975666cf31b9989b3b432ae78b01aecb60e0833bef8ec8d3d35eb5634068627"
+    },
+    {
+      "path": "Room Service Kitchen Blender/03_food_lift_detail.png",
+      "bytes": 1787686,
+      "sha256": "f3eb4666765bd55a9fd19e08b49bc7fa881864491cf7a053b04a91c2ef48ae0b"
+    },
+    {
+      "path": "Room Service Kitchen Blender/04_dessert_equipment.png",
+      "bytes": 1662743,
+      "sha256": "83db3d0584e7848db3a1b62a7f51fc306ed1ca7ca2ed9e999405d3b47efc811a"
+    },
+    {
+      "path": "Room Service Kitchen Blender/02_kitchen_reverse.png",
+      "bytes": 1764061,
+      "sha256": "d908c0b14c00c1eff4fa7a2ce3940fd3b7cd11ab1bc104cf29accf8542825901"
+    },
+    {
+      "path": "Room Service Kitchen Blender/01_kitchen_doorway.png",
+      "bytes": 2610807,
+      "sha256": "74ad813eece0db59b05390cb424c8d852ce1a15509ee18a857efaa99baa173dc"
+    },
+    {
+      "path": "Room Service Complete Game Script/verify_story_logic.py",
+      "bytes": 5198,
+      "sha256": "09c023d3fd80f1cc55d8f3e070e0c23fc58ee7c47bbb90949f251f2c7b11f8f2"
+    },
+    {
+      "path": "Room Service Complete Game Script/story_logic_verification.json",
+      "bytes": 2530,
+      "sha256": "c90e091a1a567ff2fa11863199231f6ecddca87fa19b04caf2bfd80ee3e08801"
+    },
+    {
+      "path": "Room Service Complete Game Script/narrative_logic.json",
+      "bytes": 4088,
+      "sha256": "e14f12b23ae3072506d6e668751daa3dc1802107808c9dcee192891880083ae3"
+    },
+    {
+      "path": "Room Service Complete Game Script/Room_Service_Script_Editable_Pack.zip",
+      "bytes": 952830,
+      "sha256": "e58601ddd25bcc5383dd1b78d34a431eb787f1d1a6cbdaa1baf92978e3e4e896"
+    },
+    {
+      "path": "Room Service Complete Game Script/Room_Service_Complete_Seven_Night_Script.pdf",
+      "bytes": 601496,
+      "sha256": "d37c15d38dd2f685398961e66afa93985926105eef48075533749ecee24bf987"
+    },
+    {
+      "path": "Room Service Complete Game Script/07 Room Service Night Seven.docx",
+      "bytes": 16985,
+      "sha256": "d9568c6659d85d21135803301c4ae198360423cff64709fe7bfa78eec84098f9"
+    },
+    {
+      "path": "Room Service Complete Game Script/06 Room Service Night Six.docx",
+      "bytes": 17180,
+      "sha256": "2d467b5d7b9d9ba95fec4818aa3de606e3ef46d2827ddaf071fee7742b637110"
+    },
+    {
+      "path": "Room Service Complete Game Script/05 Room Service Night Five.docx",
+      "bytes": 15394,
+      "sha256": "f2c30eb5f94d8c910be914139576e1b272a7442ee78ed7532ec05cf14ddfcdbd"
+    },
+    {
+      "path": "Room Service Complete Game Script/04 Room Service Night Four.docx",
+      "bytes": 15143,
+      "sha256": "6ee9ca29f58f3c94bce85a1211c62be1a32fa8fbe1b12a90266d5e393e8ad704"
+    },
+    {
+      "path": "Room Service Complete Game Script/03 Room Service Night Three.docx",
+      "bytes": 15251,
+      "sha256": "13228aba3c4c7721179519cb5ecf8ea763c8ef2af7aec782e93be5350262c9d6"
+    },
+    {
+      "path": "Room Service Complete Game Script/02 Room Service Night Two.docx",
+      "bytes": 16146,
+      "sha256": "2aa0bb7575f1dbd01b5fb8edabd6ee0c2b2bd23c9ae5db0f6551aabd10dc7797"
+    },
+    {
+      "path": "Room Service Complete Game Script/01 Room Service Night One.docx",
+      "bytes": 15890,
+      "sha256": "1ac8b565b253e951f9dabf3add9abcae5987223bfbff458d9b3e696296bf57ce"
+    },
+    {
+      "path": "Room Service Complete Game Script/00 Room Service Story Logic and Continuity.docx",
+      "bytes": 19560,
+      "sha256": "10527dda28e85f620b4f2889e994623cf5065c90557ea2802fb7578ffe32bb63"
+    },
+    {
+      "path": "kitchen_mood.png",
+      "bytes": 2070218,
+      "sha256": "641673e278f75daec2c7b73779af14c6fbaff030c027957a63c00184a92df46e"
+    },
+    {
+      "path": "label_pepper_soup.png",
+      "bytes": 2362738,
+      "sha256": "1a71be982c2b633cfd39f23e89aaa1e4270d980b889b4a4a46971965ed24f681"
+    },
+    {
+      "path": "menu_1987.png",
+      "bytes": 2957477,
+      "sha256": "a8b153fc674e18e5c25638d394647db0c87e837f25409bbd3bc2bb8e81839996"
+    },
+    {
+      "path": "crest_levante.png",
+      "bytes": 311181,
+      "sha256": "166006be5cf55302ad9114a44c195101c53760cd9671ee9bd2eb48bf887d40f7"
+    },
+    {
+      "path": "dish_omelette.png",
+      "bytes": 1166947,
+      "sha256": "b806e9a07e4fa6cd11a7661ddabba07c5b0edb3877e3b3eab8c5c1edd7d52902"
+    },
+    {
+      "path": "dish_lentils.png",
+      "bytes": 1434879,
+      "sha256": "0f7766a390766d0bf85ce7d7fb27c537252fdfcd232c3e12205ff3a2225f0425"
+    },
+    {
+      "path": "dish_club_returned.png",
+      "bytes": 1406726,
+      "sha256": "262010ff4a3d760ac36e30e1a9686d691a5bcd00f2f6a4527bb881f5ac752e05"
+    },
+    {
+      "path": "dish_club.png",
+      "bytes": 1394803,
+      "sha256": "47e3e4cedbe369ed5d9044a09856a643595aa290d2a8fc83156e193a95de03f2"
+    },
+    {
+      "path": "dish_hake.png",
+      "bytes": 1340882,
+      "sha256": "5e51c8cc19ef06c7ff30926a6710fb1127ec17d07bd9cd99fde9245030bd8dbf"
+    },
+    {
+      "path": "hope_expressions.png",
+      "bytes": 2165980,
+      "sha256": "7461d301ed88db12f8ca211361f89cf05bc26e8709893ae37fca6179c30432f0"
+    },
+    {
+      "path": "hope_turnaround.png",
+      "bytes": 1754581,
+      "sha256": "b79854a9fd1eaf54bd07b286fef3f609951f9db3f25de061bcbbb4d2a28232e8"
+    },
+    {
+      "path": "05 ChatGPT asset batch 1 \u00b7 Room Service.docx",
+      "bytes": 221416,
+      "sha256": "48d1c88dfcdcb874c56d78fb810b51771e26c309ba100acbd5f57fa9e1e4cfc3"
+    },
+    {
+      "path": "03 Night by night \u00b7 Room Service.docx",
+      "bytes": 10867,
+      "sha256": "86fc22deb41dca2c720d9e74a62db0648f02bbd857e18d37fb060f38454fd012"
+    },
+    {
+      "path": "02 Characters \u00b7 Room Service.docx",
+      "bytes": 12322,
+      "sha256": "c75e3678bc7368694a080e05f0af432d0e6a4d4010e28248080c051dbc8f8d29"
+    },
+    {
+      "path": "01 Story bible \u00b7 Room Service.docx",
+      "bytes": 12632,
+      "sha256": "2941d70359bb33abd3b873d5932424d8082c23fa0afb59e36dde204b11946ca0"
+    }
+  ]
+}

@@ -1,0 +1,729 @@
+[
+  {
+    "id": "C01",
+    "batch": "characters",
+    "name": "Remedios",
+    "brief": "84, small bent shoulders, white low bun two pins, sharp alert eyes, charcoal cardigan faded floral housecoat, oxblood old kitchen apron with small faded Levante crest, felt slippers. Scarred LEFT palm usually closed. Show 3 full body front side back views and 4 head expressions plus isolated left palm detail. Never ghostly.",
+    "status": "uploaded",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/C01_Remedios.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1Xden1dJvChJS6RlnV3v-gu1CyTnSvAHV",
+      "title": "C01_Remedios.png",
+      "file_name": "C01_Remedios.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1Xden1dJvChJS6RlnV3v-gu1CyTnSvAHV/view?usp=drivesdk",
+      "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1Xden1dJvChJS6RlnV3v-gu1CyTnSvAHV",
+        "title": "C01_Remedios.png",
+        "file_name": "C01_Remedios.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1Xden1dJvChJS6RlnV3v-gu1CyTnSvAHV/view?usp=drivesdk",
+        "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3"
+      }
+    }
+  },
+  {
+    "id": "C02",
+    "batch": "characters",
+    "name": "Dani",
+    "brief": "27 Andalusian Spanish man, medium height, dark curly hair, oversized inherited maroon porter waistcoat, ivory shirt, dark trousers worn shoes, phone half out pocket. Warm fast humour and tired eyes. 3 full body front side back views and 4 facial expressions.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service production character sheet. Match first reference painted realism, believable proportions, real skin and fabric, restrained colours, no glamour or rim light. Reference is style only, NOT same identity. Neutral warm grey backdrop. Full body views aligned feet and consistent identity between body and portraits. SUBJECT AND STATES: 27 Andalusian Spanish man, medium height, dark curly hair, oversized inherited maroon porter waistcoat, ivory shirt, dark trousers worn shoes, phone half out pocket. Warm fast humour and tired eyes. 3 full body front side back views and 4 facial expressions. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/C02_Dani.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1pyGtViNgbRJZ4kVk-pF5hY3kLUA6gNlk",
+      "title": "C02_Dani.png",
+      "file_name": "C02_Dani.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1pyGtViNgbRJZ4kVk-pF5hY3kLUA6gNlk/view?usp=drivesdk",
+      "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1pyGtViNgbRJZ4kVk-pF5hY3kLUA6gNlk",
+        "title": "C02_Dani.png",
+        "file_name": "C02_Dani.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1pyGtViNgbRJZ4kVk-pF5hY3kLUA6gNlk/view?usp=drivesdk",
+        "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3"
+      }
+    }
+  },
+  {
+    "id": "C03",
+    "batch": "characters",
+    "name": "Ines",
+    "brief": "61 Valencian Spanish retired school principal, straight back, neat silver bob, creased sage linen trouser suit, reading glasses on chain, modest practical shoes. Precise guarded face, effortful warmth. 3 front side back body views and 4 facial expressions.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service production character sheet. Match first reference painted realism, believable proportions, real skin and fabric, restrained colours, no glamour or rim light. Reference is style only, NOT same identity. Neutral warm grey backdrop. Full body views aligned feet and consistent identity between body and portraits. SUBJECT AND STATES: 61 Valencian Spanish retired school principal, straight back, neat silver bob, creased sage linen trouser suit, reading glasses on chain, modest practical shoes. Precise guarded face, effortful warmth. 3 front side back body views and 4 facial expressions. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/C03_Ines.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "15cyDkhkbJ0Ct6c_YLpj40QMLNShck8JM",
+      "title": "C03_Ines.png",
+      "file_name": "C03_Ines.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/15cyDkhkbJ0Ct6c_YLpj40QMLNShck8JM/view?usp=drivesdk",
+      "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "15cyDkhkbJ0Ct6c_YLpj40QMLNShck8JM",
+        "title": "C03_Ines.png",
+        "file_name": "C03_Ines.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/15cyDkhkbJ0Ct6c_YLpj40QMLNShck8JM/view?usp=drivesdk",
+        "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3"
+      }
+    }
+  },
+  {
+    "id": "C04",
+    "batch": "characters",
+    "name": "Graham",
+    "brief": "58 British man Leeds, thinning sandy hair, sunburnt neck, washed out blue polo and beige chinos, ordinary shoes, gold wedding ring. Tired eyes, overbright reception smile versus quiet unguarded expression. 3 full body views and 4 facial expressions. No theatrical villain or diagnosis.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service production character sheet. Match first reference painted realism, believable proportions, real skin and fabric, restrained colours, no glamour or rim light. Reference is style only, NOT same identity. Neutral warm grey backdrop. Full body views aligned feet and consistent identity between body and portraits. SUBJECT AND STATES: 58 British man Leeds, thinning sandy hair, sunburnt neck, washed out blue polo and beige chinos, ordinary shoes, gold wedding ring. Tired eyes, overbright reception smile versus quiet unguarded expression. 3 full body views and 4 facial expressions. No theatrical villain or diagnosis. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/C04_Graham.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1uks_PqLZXxsWhDf3lhxzK1SS5cv6e5f7",
+      "title": "C04_Graham.png",
+      "file_name": "C04_Graham.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1uks_PqLZXxsWhDf3lhxzK1SS5cv6e5f7/view?usp=drivesdk",
+      "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1uks_PqLZXxsWhDf3lhxzK1SS5cv6e5f7",
+        "title": "C04_Graham.png",
+        "file_name": "C04_Graham.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1uks_PqLZXxsWhDf3lhxzK1SS5cv6e5f7/view?usp=drivesdk",
+        "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3"
+      }
+    }
+  },
+  {
+    "id": "C05",
+    "batch": "characters",
+    "name": "Salma",
+    "brief": "24 Moroccan nurse from Tetouan, small quick build, soft grey hijab, faded denim jacket, dark straight trousers sneakers, blue nursing-school lanyard with unreadable card, clear document sleeve. Competent direct face, reserve and dry humour. 3 body views and 4 expressions.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service production character sheet. Match first reference painted realism, believable proportions, real skin and fabric, restrained colours, no glamour or rim light. Reference is style only, NOT same identity. Neutral warm grey backdrop. Full body views aligned feet and consistent identity between body and portraits. SUBJECT AND STATES: 24 Moroccan nurse from Tetouan, small quick build, soft grey hijab, faded denim jacket, dark straight trousers sneakers, blue nursing-school lanyard with unreadable card, clear document sleeve. Competent direct face, reserve and dry humour. 3 body views and 4 expressions. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/C05_Salma.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1528J-OSHoKYeuGGLGYsEb0dfBDOgCrGX",
+      "title": "C05_Salma.png",
+      "file_name": "C05_Salma.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1528J-OSHoKYeuGGLGYsEb0dfBDOgCrGX/view?usp=drivesdk",
+      "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1528J-OSHoKYeuGGLGYsEb0dfBDOgCrGX",
+        "title": "C05_Salma.png",
+        "file_name": "C05_Salma.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1528J-OSHoKYeuGGLGYsEb0dfBDOgCrGX/view?usp=drivesdk",
+        "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3"
+      }
+    }
+  },
+  {
+    "id": "C06",
+    "batch": "characters",
+    "name": "Manuel",
+    "brief": "79 Spanish former port worker, tall thin, neat hair combed with water, taupe cardigan plain shirt dark trousers, cane. Slow formal gentleness, uncertainty and wry smile. 3 full body views and 4 expressions. Ordinary physical ageing.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service production character sheet. Match first reference painted realism, believable proportions, real skin and fabric, restrained colours, no glamour or rim light. Reference is style only, NOT same identity. Neutral warm grey backdrop. Full body views aligned feet and consistent identity between body and portraits. SUBJECT AND STATES: 79 Spanish former port worker, tall thin, neat hair combed with water, taupe cardigan plain shirt dark trousers, cane. Slow formal gentleness, uncertainty and wry smile. 3 full body views and 4 expressions. Ordinary physical ageing. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/C06_Manuel.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1pyBWEaa41123VCX3SbFyozjjSIzfxyBZ",
+      "title": "C06_Manuel.png",
+      "file_name": "C06_Manuel.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1pyBWEaa41123VCX3SbFyozjjSIzfxyBZ/view?usp=drivesdk",
+      "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1pyBWEaa41123VCX3SbFyozjjSIzfxyBZ",
+        "title": "C06_Manuel.png",
+        "file_name": "C06_Manuel.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1pyBWEaa41123VCX3SbFyozjjSIzfxyBZ/view?usp=drivesdk",
+        "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3"
+      }
+    }
+  },
+  {
+    "id": "C07",
+    "batch": "characters",
+    "name": "Carmen",
+    "brief": "76 Spanish woman, small bright face, mustard silk scarf, practical muted blouse and skirt, soft shoes, worn structured handbag she holds. Present-tense humour and warmth, concentration and impatience. 3 full body views and 4 expressions. No vacant zombie expression, no exaggerated dementia shorthand.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service production character sheet. Match first reference painted realism, believable proportions, real skin and fabric, restrained colours, no glamour or rim light. Reference is style only, NOT same identity. Neutral warm grey backdrop. Full body views aligned feet and consistent identity between body and portraits. SUBJECT AND STATES: 76 Spanish woman, small bright face, mustard silk scarf, practical muted blouse and skirt, soft shoes, worn structured handbag she holds. Present-tense humour and warmth, concentration and impatience. 3 full body views and 4 expressions. No vacant zombie expression, no exaggerated dementia shorthand. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/C07_Carmen.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1vSu5ytCNnk_9Geo9yD4MarhhARc4WJ8X",
+      "title": "C07_Carmen.png",
+      "file_name": "C07_Carmen.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1vSu5ytCNnk_9Geo9yD4MarhhARc4WJ8X/view?usp=drivesdk",
+      "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1vSu5ytCNnk_9Geo9yD4MarhhARc4WJ8X",
+        "title": "C07_Carmen.png",
+        "file_name": "C07_Carmen.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1vSu5ytCNnk_9Geo9yD4MarhhARc4WJ8X/view?usp=drivesdk",
+        "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3"
+      }
+    }
+  },
+  {
+    "id": "C08",
+    "batch": "characters",
+    "name": "Julian",
+    "brief": "55 Spanish hotel owner, Remedios son, subtle family resemblance white-haired mother but middle-aged greying hair, plain grey shirt and trousers modest shoes, tired ashamed relieved bearing. 3 body views and 4 expressions. No luxury businessman stereotype.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service production character sheet. Match first reference painted realism, believable proportions, real skin and fabric, restrained colours, no glamour or rim light. Reference is style only, NOT same identity. Neutral warm grey backdrop. Full body views aligned feet and consistent identity between body and portraits. SUBJECT AND STATES: 55 Spanish hotel owner, Remedios son, subtle family resemblance white-haired mother but middle-aged greying hair, plain grey shirt and trousers modest shoes, tired ashamed relieved bearing. 3 body views and 4 expressions. No luxury businessman stereotype. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/C08_Julian.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1TCuZKLVY3t1a7uuDbOpEUN4GWjC58vR6",
+      "title": "C08_Julian.png",
+      "file_name": "C08_Julian.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1TCuZKLVY3t1a7uuDbOpEUN4GWjC58vR6/view?usp=drivesdk",
+      "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1TCuZKLVY3t1a7uuDbOpEUN4GWjC58vR6",
+        "title": "C08_Julian.png",
+        "file_name": "C08_Julian.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1TCuZKLVY3t1a7uuDbOpEUN4GWjC58vR6/view?usp=drivesdk",
+        "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3"
+      }
+    }
+  },
+  {
+    "id": "C09",
+    "batch": "characters",
+    "name": "Lucia_photo_reference",
+    "brief": "30 Spanish kitesurf instructor, Ines daughter, natural family resemblance silver-bob mother but brown hair loosely tied, sun-touched skin, simple ivory civil-wedding dress and flat shoes, no extravagant styling. One full figure, two portrait angles. Production proposal where bible leaves appearance unspecified. No wedding scene staging.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service production character sheet. Match first reference painted realism, believable proportions, real skin and fabric, restrained colours, no glamour or rim light. Reference is style only, NOT same identity. Neutral warm grey backdrop. Full body views aligned feet and consistent identity between body and portraits. SUBJECT AND STATES: 30 Spanish kitesurf instructor, Ines daughter, natural family resemblance silver-bob mother but brown hair loosely tied, sun-touched skin, simple ivory civil-wedding dress and flat shoes, no extravagant styling. One full figure, two portrait angles. Production proposal where bible leaves appearance unspecified. No wedding scene staging. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/C09_Lucia_photo_reference.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "12yEwXXd31hqiCvn8m8OusnFqJTsijHJO",
+      "title": "C09_Lucia_photo_reference.png",
+      "file_name": "C09_Lucia_photo_reference.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/12yEwXXd31hqiCvn8m8OusnFqJTsijHJO/view?usp=drivesdk",
+      "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "12yEwXXd31hqiCvn8m8OusnFqJTsijHJO",
+        "title": "C09_Lucia_photo_reference.png",
+        "file_name": "C09_Lucia_photo_reference.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/12yEwXXd31hqiCvn8m8OusnFqJTsijHJO/view?usp=drivesdk",
+        "parent_id": "134C9IX_xcZQI9bpxaLm034vhJOHMzam3"
+      }
+    }
+  },
+  {
+    "id": "I01",
+    "batch": "ingredients",
+    "name": "onion_garlic_states",
+    "brief": "Reusable isolated yellow onion whole, peeled onion, half onion, thin slices, diced pile; garlic bulb, separated cloves with skin, peeled cloves, sliced cloves, browned cloves. Ten separated objects in clean grid, no boards or vessels.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service reusable asset reference sheet. Match reference high detail restrained near-real painted 3D food materials, worn ivory green-rim hotel ceramics when needed. Reference is material/style only. Isolated separate cells with generous empty gutters, consistent 3/4 camera, no cast shadows crossing cells. Real transparency behind the individual objects. No boards tables kitchens or decorative scene. SUBJECT AND STATES: Reusable isolated yellow onion whole, peeled onion, half onion, thin slices, diced pile; garlic bulb, separated cloves with skin, peeled cloves, sliced cloves, browned cloves. Ten separated objects in clean grid, no boards or vessels. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/I01_onion_garlic_states.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1NJPVIXmTLO3YdIJcTfxSnjCmU4M50n6d",
+      "title": "I01_onion_garlic_states.png",
+      "file_name": "I01_onion_garlic_states.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1NJPVIXmTLO3YdIJcTfxSnjCmU4M50n6d/view?usp=drivesdk",
+      "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1NJPVIXmTLO3YdIJcTfxSnjCmU4M50n6d",
+        "title": "I01_onion_garlic_states.png",
+        "file_name": "I01_onion_garlic_states.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1NJPVIXmTLO3YdIJcTfxSnjCmU4M50n6d/view?usp=drivesdk",
+        "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n"
+      }
+    }
+  },
+  {
+    "id": "I02",
+    "batch": "ingredients",
+    "name": "potato_carrot_states",
+    "brief": "Isolated whole potato, peeled potato, thick potato slices, small potato dice, boiled potato halves, golden fried potato pieces; whole carrot, peeled carrot, small carrot dice. Nine clear cells, consistent ingredient identity, no garnish or containers.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service reusable asset reference sheet. Match reference high detail restrained near-real painted 3D food materials, worn ivory green-rim hotel ceramics when needed. Reference is material/style only. Isolated separate cells with generous empty gutters, consistent 3/4 camera, no cast shadows crossing cells. Real transparency behind the individual objects. No boards tables kitchens or decorative scene. SUBJECT AND STATES: Isolated whole potato, peeled potato, thick potato slices, small potato dice, boiled potato halves, golden fried potato pieces; whole carrot, peeled carrot, small carrot dice. Nine clear cells, consistent ingredient identity, no garnish or containers. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/I02_potato_carrot_states.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1YYcQxEcEOGcU8AQf4O9K6XkcFRSl5Scm",
+      "title": "I02_potato_carrot_states.png",
+      "file_name": "I02_potato_carrot_states.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1YYcQxEcEOGcU8AQf4O9K6XkcFRSl5Scm/view?usp=drivesdk",
+      "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1YYcQxEcEOGcU8AQf4O9K6XkcFRSl5Scm",
+        "title": "I02_potato_carrot_states.png",
+        "file_name": "I02_potato_carrot_states.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1YYcQxEcEOGcU8AQf4O9K6XkcFRSl5Scm/view?usp=drivesdk",
+        "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n"
+      }
+    }
+  },
+  {
+    "id": "I03",
+    "batch": "ingredients",
+    "name": "tomato_greens_states",
+    "brief": "Whole tomato, tomato slices, diced tomato, opened plain tin of crushed tomato; lettuce leaf, washed lettuce torn pieces; parsley bunch, chopped parsley pile. Eight isolated cells. No brand labels, no boards.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service reusable asset reference sheet. Match reference high detail restrained near-real painted 3D food materials, worn ivory green-rim hotel ceramics when needed. Reference is material/style only. Isolated separate cells with generous empty gutters, consistent 3/4 camera, no cast shadows crossing cells. Real transparency behind the individual objects. No boards tables kitchens or decorative scene. SUBJECT AND STATES: Whole tomato, tomato slices, diced tomato, opened plain tin of crushed tomato; lettuce leaf, washed lettuce torn pieces; parsley bunch, chopped parsley pile. Eight isolated cells. No brand labels, no boards. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/I03_tomato_greens_states.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1G2UW_PCwC7ZdTOcTyGpHZwMOu9L5Y0tE",
+      "title": "I03_tomato_greens_states.png",
+      "file_name": "I03_tomato_greens_states.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1G2UW_PCwC7ZdTOcTyGpHZwMOu9L5Y0tE/view?usp=drivesdk",
+      "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1G2UW_PCwC7ZdTOcTyGpHZwMOu9L5Y0tE",
+        "title": "I03_tomato_greens_states.png",
+        "file_name": "I03_tomato_greens_states.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1G2UW_PCwC7ZdTOcTyGpHZwMOu9L5Y0tE/view?usp=drivesdk",
+        "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n"
+      }
+    }
+  },
+  {
+    "id": "I04",
+    "batch": "ingredients",
+    "name": "rice_pulses_states",
+    "brief": "Dry short grain rice mound, cooked plain rice mound, dry brown lentils, cooked brown lentils, cooked chickpeas, drained chickpeas. Six separated cells, true material difference dry and moist, no plates.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service reusable asset reference sheet. Match reference high detail restrained near-real painted 3D food materials, worn ivory green-rim hotel ceramics when needed. Reference is material/style only. Isolated separate cells with generous empty gutters, consistent 3/4 camera, no cast shadows crossing cells. Real transparency behind the individual objects. No boards tables kitchens or decorative scene. SUBJECT AND STATES: Dry short grain rice mound, cooked plain rice mound, dry brown lentils, cooked brown lentils, cooked chickpeas, drained chickpeas. Six separated cells, true material difference dry and moist, no plates. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/I04_rice_pulses_states.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1QFk6poo5wK3xIGCQKF6Nam9-aznOsfRB",
+      "title": "I04_rice_pulses_states.png",
+      "file_name": "I04_rice_pulses_states.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1QFk6poo5wK3xIGCQKF6Nam9-aznOsfRB/view?usp=drivesdk",
+      "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1QFk6poo5wK3xIGCQKF6Nam9-aznOsfRB",
+        "title": "I04_rice_pulses_states.png",
+        "file_name": "I04_rice_pulses_states.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1QFk6poo5wK3xIGCQKF6Nam9-aznOsfRB/view?usp=drivesdk",
+        "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n"
+      }
+    }
+  },
+  {
+    "id": "I05",
+    "batch": "ingredients",
+    "name": "bread_states",
+    "brief": "One modest crusty roll, sliced freezer loaf, single thawed sandwich slice, toasted slice, dry cooking bread chunk, dry bread cubes, plain fried toast cubes, cumin orange zest fried toast cubes. Eight isolated cells. Same bread families, no replenishment baskets.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service reusable asset reference sheet. Match reference high detail restrained near-real painted 3D food materials, worn ivory green-rim hotel ceramics when needed. Reference is material/style only. Isolated separate cells with generous empty gutters, consistent 3/4 camera, no cast shadows crossing cells. Real transparency behind the individual objects. No boards tables kitchens or decorative scene. INGREDIENTS MUST BE LOOSE AND UNPLATED. No plates or boards; bowls/jugs/tubs only if explicitly requested. SUBJECT AND STATES: One modest crusty roll, sliced freezer loaf, single thawed sandwich slice, toasted slice, dry cooking bread chunk, dry bread cubes, plain fried toast cubes, cumin orange zest fried toast cubes. Eight isolated cells. Same bread families, no replenishment baskets. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/I05_bread_states.png",
+    "drive": {
+      "success": true,
+      "accepted_input": "file_uri",
+      "id": "1HjPB5irDZPvsGvjrsWbfG0ANHAeyw_EP",
+      "title": "I05_bread_states.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1HjPB5irDZPvsGvjrsWbfG0ANHAeyw_EP/view?usp=drivesdk",
+      "parent_ids": [
+        "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n"
+      ],
+      "modified_time": "2026-11-29T16:04:08.282Z",
+      "size": "2374082"
+    }
+  },
+  {
+    "id": "I06",
+    "batch": "ingredients",
+    "name": "hake_states",
+    "brief": "One skin-on hake portion raw, identical portion frozen frost, same portion thawed, same portion pan-seared crisp skin; two small poached fish flakes portions. Six cells isolated, no plate no herbs. Not salmon or cod.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service reusable asset reference sheet. Match reference high detail restrained near-real painted 3D food materials, worn ivory green-rim hotel ceramics when needed. Reference is material/style only. Isolated separate cells with generous empty gutters, consistent 3/4 camera, no cast shadows crossing cells. Real transparency behind the individual objects. No boards tables kitchens or decorative scene. INGREDIENTS MUST BE LOOSE AND UNPLATED. No plates or boards; bowls/jugs/tubs only if explicitly requested. SUBJECT AND STATES: One skin-on hake portion raw, identical portion frozen frost, same portion thawed, same portion pan-seared crisp skin; two small poached fish flakes portions. Six cells isolated, no plate no herbs. Not salmon or cod. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/I06_hake_states.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1j1dFc1kYeYSPcd-MzLX8ClzfwsGxRcxg",
+      "title": "I06_hake_states.png",
+      "file_name": "I06_hake_states.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1j1dFc1kYeYSPcd-MzLX8ClzfwsGxRcxg/view?usp=drivesdk",
+      "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1j1dFc1kYeYSPcd-MzLX8ClzfwsGxRcxg",
+        "title": "I06_hake_states.png",
+        "file_name": "I06_hake_states.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1j1dFc1kYeYSPcd-MzLX8ClzfwsGxRcxg/view?usp=drivesdk",
+        "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n"
+      }
+    }
+  },
+  {
+    "id": "I07",
+    "batch": "ingredients",
+    "name": "chicken_bacon_states",
+    "brief": "Raw chicken portions, same portions frozen, thawed portions, browned garlic-chicken pieces without garnish; cooked sliced chicken sandwich component; raw bacon strips, cooked crisp bacon. Seven separated cells, plausible small portions.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service reusable asset reference sheet. Match reference high detail restrained near-real painted 3D food materials, worn ivory green-rim hotel ceramics when needed. Reference is material/style only. Isolated separate cells with generous empty gutters, consistent 3/4 camera, no cast shadows crossing cells. Real transparency behind the individual objects. No boards tables kitchens or decorative scene. INGREDIENTS MUST BE LOOSE AND UNPLATED. No plates or boards; bowls/jugs/tubs only if explicitly requested. SUBJECT AND STATES: Raw chicken portions, same portions frozen, thawed portions, browned garlic-chicken pieces without garnish; cooked sliced chicken sandwich component; raw bacon strips, cooked crisp bacon. Seven separated cells, plausible small portions. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/I07_chicken_bacon_states.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1CxrEi1No5qOnZ0PmewsbQmsoNFMZZjwW",
+      "title": "I07_chicken_bacon_states.png",
+      "file_name": "I07_chicken_bacon_states.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1CxrEi1No5qOnZ0PmewsbQmsoNFMZZjwW/view?usp=drivesdk",
+      "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1CxrEi1No5qOnZ0PmewsbQmsoNFMZZjwW",
+        "title": "I07_chicken_bacon_states.png",
+        "file_name": "I07_chicken_bacon_states.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1CxrEi1No5qOnZ0PmewsbQmsoNFMZZjwW/view?usp=drivesdk",
+        "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n"
+      }
+    }
+  },
+  {
+    "id": "I08",
+    "batch": "ingredients",
+    "name": "goat_states",
+    "brief": "Four clearly separated reusable cells: small raw bone-in goat portion; TWO transparent polypropylene fridge tubs SIDE BY SIDE, lids set beside them so raw larger and smaller split portions are visible; same portion simmered tender; separated tender goat chunks. Not ceramic casserole dishes. No opaque lids hiding meat. No lamb shank. Raw red meat versus cooked brown meat distinctly different.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service reusable asset reference sheet. Match reference high detail restrained near-real painted 3D food materials, worn ivory green-rim hotel ceramics when needed. Reference is material/style only. Isolated separate cells with generous empty gutters, consistent 3/4 camera, no cast shadows crossing cells. Real transparency behind the individual objects. No boards tables kitchens or decorative scene. INGREDIENTS MUST BE LOOSE AND UNPLATED. No plates or boards; bowls/jugs/tubs only if explicitly requested. SUBJECT AND STATES: Four clearly separated reusable cells: small raw bone-in goat portion; TWO transparent polypropylene fridge tubs SIDE BY SIDE, lids set beside them so raw larger and smaller split portions are visible; same portion simmered tender; separated tender goat chunks. Not ceramic casserole dishes. No opaque lids hiding meat. No lamb shank. Raw red meat versus cooked brown meat distinctly different. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/I08_goat_states.png",
+    "drive": {
+      "success": true,
+      "accepted_input": "file_uri",
+      "id": "1MoId7kPu426M7KWz8LUSKhWAhtOVWKOn",
+      "title": "I08_goat_states.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1MoId7kPu426M7KWz8LUSKhWAhtOVWKOn/view?usp=drivesdk",
+      "parent_ids": [
+        "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n"
+      ],
+      "modified_time": "2026-11-29T16:10:17.451Z",
+      "size": "1843741"
+    }
+  },
+  {
+    "id": "I09",
+    "batch": "ingredients",
+    "name": "egg_milk_custard_states",
+    "brief": "Eight separated cells: uncracked egg, cracked eggshell pair, RAW egg golden yolk surrounded by CLEAR TRANSLUCENT uncooked albumen with background showing through (absolutely NOT white opaque fried egg), beaten egg liquid in plain bowl, boiled egg slices, plain half-litre milk carton closed, SAME carton open, strained pale raw custard in small jug. No brand text. No cooked fried egg.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service reusable asset reference sheet. Match reference high detail restrained near-real painted 3D food materials, worn ivory green-rim hotel ceramics when needed. Reference is material/style only. Isolated separate cells with generous empty gutters, consistent 3/4 camera, no cast shadows crossing cells. Real transparency behind the individual objects. No boards tables kitchens or decorative scene. INGREDIENTS MUST BE LOOSE AND UNPLATED. No plates or boards; bowls/jugs/tubs only if explicitly requested. SUBJECT AND STATES: Eight separated cells: uncracked egg, cracked eggshell pair, RAW egg golden yolk surrounded by CLEAR TRANSLUCENT uncooked albumen with background showing through (absolutely NOT white opaque fried egg), beaten egg liquid in plain bowl, boiled egg slices, plain half-litre milk carton closed, SAME carton open, strained pale raw custard in small jug. No brand text. No cooked fried egg. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/I09_egg_milk_custard_states.png",
+    "drive": {
+      "success": true,
+      "accepted_input": "file_uri",
+      "id": "1BxqOuO_jmc79BGrNYdW8P5BsmtkfpuQe",
+      "title": "I09_egg_milk_custard_states.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1BxqOuO_jmc79BGrNYdW8P5BsmtkfpuQe/view?usp=drivesdk",
+      "parent_ids": [
+        "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n"
+      ],
+      "modified_time": "2026-11-29T16:10:21.941Z",
+      "size": "1664697"
+    }
+  },
+  {
+    "id": "I10",
+    "batch": "ingredients",
+    "name": "fruit_states",
+    "brief": "One wrinkled green cooking apple whole, same apple cored, same apple baked split skin; bitter Seville orange whole, orange half, curled pared orange peel; whole lemon, lemon wedge, lemon zest strips. Nine isolated cells. Old apples not glossy perfect fruit.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service reusable asset reference sheet. Match reference high detail restrained near-real painted 3D food materials, worn ivory green-rim hotel ceramics when needed. Reference is material/style only. Isolated separate cells with generous empty gutters, consistent 3/4 camera, no cast shadows crossing cells. Real transparency behind the individual objects. No boards tables kitchens or decorative scene. INGREDIENTS MUST BE LOOSE AND UNPLATED. No plates or boards; bowls/jugs/tubs only if explicitly requested. SUBJECT AND STATES: One wrinkled green cooking apple whole, same apple cored, same apple baked split skin; bitter Seville orange whole, orange half, curled pared orange peel; whole lemon, lemon wedge, lemon zest strips. Nine isolated cells. Old apples not glossy perfect fruit. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/I10_fruit_states.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1ftgoyuAmQaowN47wRkBRTOr5JiC_jK6Y",
+      "title": "I10_fruit_states.png",
+      "file_name": "I10_fruit_states.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1ftgoyuAmQaowN47wRkBRTOr5JiC_jK6Y/view?usp=drivesdk",
+      "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1ftgoyuAmQaowN47wRkBRTOr5JiC_jK6Y",
+        "title": "I10_fruit_states.png",
+        "file_name": "I10_fruit_states.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1ftgoyuAmQaowN47wRkBRTOr5JiC_jK6Y/view?usp=drivesdk",
+        "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n"
+      }
+    }
+  },
+  {
+    "id": "I11",
+    "batch": "ingredients",
+    "name": "dry_pantry_states",
+    "brief": "Small reusable olive-oil bottle and separate shallow oil pool; salt heap, sugar crystals, ground cumin heap, smoked paprika heap, cinnamon stick, dried bay leaf, black pepper heap. Nine isolated cells, no new ingredients or fancy garnish. Every object fully inside canvas with generous 8 percent outside margins, especially entire oil bottle stopper. No clipped objects.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service reusable asset reference sheet. Match reference high detail restrained near-real painted 3D food materials, worn ivory green-rim hotel ceramics when needed. Reference is material/style only. Isolated separate cells with generous empty gutters, consistent 3/4 camera, no cast shadows crossing cells. Real transparency behind the individual objects. No boards tables kitchens or decorative scene. INGREDIENTS MUST BE LOOSE AND UNPLATED. No plates or boards; bowls/jugs/tubs only if explicitly requested. SUBJECT AND STATES: Small reusable olive-oil bottle and separate shallow oil pool; salt heap, sugar crystals, ground cumin heap, smoked paprika heap, cinnamon stick, dried bay leaf, black pepper heap. Nine isolated cells, no new ingredients or fancy garnish. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/I11_dry_pantry_states.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1y32udlxlE9OHn5hBT2XC8vLEu5ToUzeu",
+      "title": "I11_dry_pantry_states.png",
+      "file_name": "I11_dry_pantry_states.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1y32udlxlE9OHn5hBT2XC8vLEu5ToUzeu/view?usp=drivesdk",
+      "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1y32udlxlE9OHn5hBT2XC8vLEu5ToUzeu",
+        "title": "I11_dry_pantry_states.png",
+        "file_name": "I11_dry_pantry_states.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1y32udlxlE9OHn5hBT2XC8vLEu5ToUzeu/view?usp=drivesdk",
+        "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n"
+      }
+    }
+  },
+  {
+    "id": "I12",
+    "batch": "ingredients",
+    "name": "stocks_sauces_states",
+    "brief": "Vegetable broth gold in plain reusable small jug, fish stock paler in same jug silhouette as a separate asset, clear onion goat stock in jug; green parsley-garlic sauce spoonful, amber caramel pool, clear cooking water in jug. Six cells, physically credible liquids, no extra vessels beyond specified jugs.",
+    "status": "uploaded",
+    "final_prompt": "One landscape Room Service reusable asset reference sheet. Match reference high detail restrained near-real painted 3D food materials, worn ivory green-rim hotel ceramics when needed. Reference is material/style only. Isolated separate cells with generous empty gutters, consistent 3/4 camera, no cast shadows crossing cells. Real transparency behind the individual objects. No boards tables kitchens or decorative scene. INGREDIENTS MUST BE LOOSE AND UNPLATED. No plates or boards; bowls/jugs/tubs only if explicitly requested. SUBJECT AND STATES: Vegetable broth gold in plain reusable small jug, fish stock paler in same jug silhouette as a separate asset, clear onion goat stock in jug; green parsley-garlic sauce spoonful, amber caramel pool, clear cooking water in jug. Six cells, physically credible liquids, no extra vessels beyond specified jugs. No text labels, no captions, no watermark. No extraneous ingredients or props. Visually separate all specified states; never merge them into one still life. This sheet will be cropped into reusable components for a finite hotel pantry. High detail.",
+    "local_path": "/workspace/scratch/a00abe76e8d4/output/room_service_expanded/I12_stocks_sauces_states.png",
+    "drive": {
+      "accepted_input": "file_uri",
+      "success": true,
+      "id": "1HxfJI_7KGDs7n_xbi78llZyWxi61f4t6",
+      "title": "I12_stocks_sauces_states.png",
+      "file_name": "I12_stocks_sauces_states.png",
+      "mime_type": "image/png",
+      "url": "https://drive.google.com/file/d/1HxfJI_7KGDs7n_xbi78llZyWxi61f4t6/view?usp=drivesdk",
+      "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n",
+      "structuredContent": {
+        "accepted_input": "file_uri",
+        "success": true,
+        "id": "1HxfJI_7KGDs7n_xbi78llZyWxi61f4t6",
+        "title": "I12_stocks_sauces_states.png",
+        "file_name": "I12_stocks_sauces_states.png",
+        "mime_type": "image/png",
+        "url": "https://drive.google.com/file/d/1HxfJI_7KGDs7n_xbi78llZyWxi61f4t6/view?usp=drivesdk",
+        "parent_id": "1K2j8-1PlFndopakBKO9Q4pmtFNXEfm1n"
+      }
+    }
+  },
+  {
+    "id": "F01",
+    "batch": "food",
+    "name": "garlic_chicken_service_return",
+    "brief": "Three matching plated states of pollo al ajillo: two modest browned chicken pieces, garlic cloves, pan juices, potato slices; partly eaten plate with sauce trail; scraped used plate stacked cutlery beside. Same ivory green rim ceramic each. Not extra cream or parsley garnish.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "F02",
+    "batch": "food",
+    "name": "tomato_chickpea_rice",
+    "brief": "Three matching bowls: simple tomato chickpea rice, partly eaten spoon hollow, empty bowl light tomato residue. Short grain rice vegetable stock and chickpeas, no meat. Same ivory green rim ceramics.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "F03",
+    "batch": "food",
+    "name": "garlic_bread_soup",
+    "brief": "Three matching bowls of garlic bread soup vegetable broth softened bread smoked paprika, no egg pork or cheese: untouched, partly eaten with spoon trail, near empty. Cloudy gold, modest honest food.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "F04",
+    "batch": "food",
+    "name": "tomato_rice",
+    "brief": "Three matching bowl states moist tomato rice no chickpeas, generous enough yet modest: untouched, partly eaten hollow, empty rice grains oil trace. Vegetable stock no meat.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "F05",
+    "batch": "food",
+    "name": "fried_potatoes",
+    "brief": "Three matching small bowls: golden irregular fried potato pieces, same with three pieces removed, used empty bowl faint oil. No rosemary garnish or new sauce.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "F06",
+    "batch": "food",
+    "name": "baked_apple",
+    "brief": "Three matching small bowl states: wrinkled baked apple soft split green skin with sugar cinnamon lemon juices no cream, cut open tender centre, consumed skin and syrup remainder. Same apple size, no mint.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "F07",
+    "batch": "food",
+    "name": "oven_rice_family_version",
+    "brief": "One shallow worn oven dish of meatless Valencian family rice with chickpeas tomato garlic head and crisp potato slices, same dish partly served with browned rim visible, one modest portion on matching plate. No pork sausage or unrelated garnish.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "F08",
+    "batch": "food",
+    "name": "flan_states",
+    "brief": "Six isolated states SAME modest egg milk sugar flan: in metal mould with caramel under, unmoulded intact flan on green rim ivory plate, same half eaten with spoon arc, same finished plate caramel residue, intact flan in plain covered takeaway container with caramel cup separate, tipped flan in same container caramel stained lid. No cream berries mint. Six distinct cells.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "F09",
+    "batch": "food",
+    "name": "caldillo_anniversary",
+    "brief": "Three matching small soup bowls: hake onion garlic clear pale broth bitter orange with cumin-zest fried bread in separate tiny side dish; same soup with PLAIN fried toast beside for recipe-unknown branch; eaten bowl with fish flake and broth residue. No creamy chowder, no restaurant garnish.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "F10",
+    "batch": "food",
+    "name": "onion_broth_substitute",
+    "brief": "Three matching small bowls: fishless onion garlic vegetable broth bitter orange and plain bread side; same with cumin-orange fried bread side; used bowl with onion and oil sheen. Absolutely no fish in any cell.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "F11",
+    "batch": "food",
+    "name": "staff_goat_pot",
+    "brief": "Two cooking vessels and a small serving: raw goat onion tomato first simmer in worn steel pot, same pot tender reduced onion tomato goat after hours, small staff portion. No pepper-soup jar spice used here. Rich but ordinary.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "F12",
+    "batch": "food",
+    "name": "final_pepper_soup",
+    "brief": "Three states: tender goat clear onion stock in steel pot before spice; personal bowl of clear Nigerian pepper soup with tender goat after measured spice infusion; same partly eaten bowl and spoon. Light broth not thick red stew. No bread or fresh garnish.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "F13",
+    "batch": "food",
+    "name": "plain_rice_and_last_tomato_broth",
+    "brief": "Reusable plain soft white rice full and used bowl pair; modest red-gold tomato broth full and used bowl pair. Four isolated bowls, same hotel ceramics. End-week scarcity, no garnish no cream no bread.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "P01",
+    "batch": "props",
+    "name": "hotel_crockery_tray_cutlery",
+    "brief": "Isolated empty ivory plate with worn green rim top and side, matching bowl top and side, steel service tray, lid cover, spoon, fork, knife, wrapped cutlery packet. Ten clean separated items, physically plausible older hotel serviceware.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "P02",
+    "batch": "props",
+    "name": "food_storage_depletion",
+    "brief": "Same clear lidded refrigerator tub full half low empty across four cells; same plain dry-stock tin full half low empty across four cells. Generic neutral contents only raw rice in dry tin and sliced bread in tub. All count changes from same container, no new packages.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "P03",
+    "batch": "props",
+    "name": "personal_story_objects",
+    "brief": "Hope cheap black digital watch without readable numerals, shopping receipt BACK only, face-down private photo, indigo folded cloth; Ines plain wrapped wedding gift, sealed letter blank envelope; Salma clear folder coloured tabs and blue lanyard; Carmen worn handbag and teaspoon. Ten separated objects. No private document text.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "P04",
+    "batch": "props",
+    "name": "keys_radio_register",
+    "brief": "Old brass rear-stair key, labelled master key blank tag, saucer with old key, small worn portable radio, guest register open blank page with small 1994 photo insert of man forties dark suit face HALF TURNED AWAY. No full face portrait of Moreno, no readable invented evidence.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "P05",
+    "batch": "props",
+    "name": "dessert_tools_pack",
+    "brief": "Six-cavity arrangement of individual metal flan moulds ONE mould per cell? Instead six objects: ONE empty fluted metal mould, SAME mould holding raw custard, water bath pan, cooling rack, mesh strainer, small caramel cup with lid. Six isolated assets. Do not bake six into every mould asset.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "P06",
+    "batch": "props",
+    "name": "pepper_jar_seal_states",
+    "brief": "Same Mama Bola pepper soup spice jar as reference: sealed, seal broken lid off, opened spice visible, lid replaced broken seal. Four views same jar same level except slight small spoon quantity removed, no infinite spice, no changed label.",
+    "status": "paused_for_3D_priority"
+  },
+  {
+    "id": "P07",
+    "batch": "props",
+    "name": "closure_and_service_props",
+    "brief": "Shallow crockery packing crate, empty tray stand, cheap suit garment bag with navy suit inside, folded oxblood apron small worn hotel crest, ordinary work stool, blank removable room-service sign, folded clean towel. Seven isolated reusable props.",
+    "status": "paused_for_3D_priority"
+  }
+]

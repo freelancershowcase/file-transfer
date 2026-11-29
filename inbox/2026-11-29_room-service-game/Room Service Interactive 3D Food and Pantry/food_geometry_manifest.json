@@ -1,0 +1,13 @@
+{
+  "ingredient_families": 36,
+  "recipe_assemblies": 22,
+  "food_objects": 7873,
+  "mesh_objects": 7275,
+  "linked_mesh_datablocks": 6099,
+  "materials": 67,
+  "physical_scale": "metres",
+  "geometry": "volumetric meshes, curves, real cut faces; no generated image billboards",
+  "stages": "ingredients: whole/prepared/cooking/cooked/spent; recipes: reserved/prepared/cooked/plated/returned",
+  "simulation": "authored states and shader/knife drivers, not real heat, arbitrary fracture or fluid simulation",
+  "library_and_kitchen_share_source_geometry": true
+}

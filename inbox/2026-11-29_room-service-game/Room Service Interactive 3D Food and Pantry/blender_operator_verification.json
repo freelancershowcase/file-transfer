@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Blender add-on registers",
+    "ingredient take debits ledger",
+    "knife visible at partial cut progress",
+    "prepared portion transfer charges once",
+    "incremental cook stays uncooked until duration",
+    "plate and lift anchors",
+    "return does not restock",
+    "six-flan bake and chill",
+    "two-flan service reduces remaining count"
+  ],
+  "objects": 12617,
+  "ingredient_templates": 36,
+  "recipe_templates": 22
+}

@@ -1,0 +1,103 @@
+{
+  "objects": 3160,
+  "mesh_objects": 3001,
+  "materials": 32,
+  "cameras": [
+    "01 Doorway mood reference",
+    "02 Reverse angle complete room",
+    "03 Range and cooking materials",
+    "04 Story lift and port door",
+    "05 Dessert and paper detail",
+    "06 Work pass and menu"
+  ],
+  "dimensions_m": [
+    5.8,
+    7.4,
+    3.05
+  ],
+  "packed_images": [
+    "kitchen_mood.png",
+    "label_pepper_soup.png",
+    "menu_1987.png"
+  ],
+  "editable_hinges": [
+    "Cupboard hinge -2.42",
+    "Cupboard hinge -3.08",
+    "Cutlery drawer slide control",
+    "Lift rise and fall shutter",
+    "Locker door hinge",
+    "Oven door hinge -0.35",
+    "Oven door hinge 0.75",
+    "Port door hinge",
+    "Refrigerator hinge"
+  ],
+  "references": [
+    "https://www.stannahlifts.co.uk/product/service-goods-lifts/microlift-dumbwaiter",
+    "https://www.applanat.com/fourneau-professionnel-4-feux-vifs--plaque-a-mijoter-et-four-integre-tout-gaz--metro-occasion,7095,52.html",
+    "https://www.ibiza-spotlight.es/magazine/2014/04/review-el-sapo-restaurant-san-antonio"
+  ],
+  "evaluated_vertices": 410260,
+  "evaluated_polygons": 402782,
+  "packed_image_check": [
+    {
+      "name": "label_pepper_soup.png",
+      "packed": true
+    },
+    {
+      "name": "menu_1987.png",
+      "packed": true
+    }
+  ],
+  "door_rotation_test": "PASS",
+  "floor_under_walk_markers": {
+    "Walk marker Cooking stop": {
+      "hit": true,
+      "object": "Terrazzo tile 06 13",
+      "height": 0.01799982413649559
+    },
+    "Walk marker Dessert stop": {
+      "hit": true,
+      "object": "Terrazzo tile 05 05",
+      "height": 0.018000181764364243
+    },
+    "Walk marker Lift stop": {
+      "hit": true,
+      "object": "Terrazzo tile 13 20",
+      "height": 0.01799982413649559
+    },
+    "Walk marker Locker stop": {
+      "hit": true,
+      "object": "Terrazzo tile 04 20",
+      "height": 0.01799994334578514
+    },
+    "Walk marker Pass stop": {
+      "hit": true,
+      "object": "Terrazzo tile 14 07",
+      "height": 0.01799982413649559
+    },
+    "Walk marker Washing stop": {
+      "hit": true,
+      "object": "Terrazzo tile 05 07",
+      "height": 0.01799982413649559
+    },
+    "WALK START eye height 1.65 m": {
+      "hit": true,
+      "object": "Floor structural slab",
+      "height": -0.004999853670597076
+    }
+  },
+  "render_engine": "Cycles",
+  "blender_version": "4.3.2",
+  "high_poly_authoring_scene": true,
+  "game_optimisation_complete": false,
+  "lift_travel_controls": [
+    "Lift car controller"
+  ],
+  "all_images_packed": true,
+  "story_state_options": [
+    "Optional plated flan for later nights",
+    "Optional flan caramel cap"
+  ],
+  "walk_navigation_controller_implemented": false,
+  "readme_text_block": "START HERE - Kitchen editing and story notes"
+}
