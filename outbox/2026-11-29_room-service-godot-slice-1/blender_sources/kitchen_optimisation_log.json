@@ -1,0 +1,33 @@
+{
+  "movable_objects": 89,
+  "floor": {
+    "x": [
+      -3.0,
+      3.0
+    ],
+    "y": [
+      -3.75,
+      3.75
+    ],
+    "z": 0.04,
+    "tiles_removed": 512
+  },
+  "spice_shelf": {
+    "at": [
+      2.77,
+      1.58,
+      1.75
+    ],
+    "under": "1987 menu card"
+  },
+  "tris_after_modifiers": 697778,
+  "baked_materials": [
+    "Worn concrete",
+    "Brushed stainless steel with restrained directional wear",
+    "End grain and worn beech board"
+  ],
+  "joined_groups": 20,
+  "mesh_objects_after": 62,
+  "tris_final": 697778,
+  "glb_mb": 53.8
+}

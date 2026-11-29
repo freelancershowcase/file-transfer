@@ -1,0 +1,127 @@
+{
+  "name": "2026-11-29_room-service-godot-slice-1",
+  "source": "Claude",
+  "created": "2026-11-29T21:33:39",
+  "files": [
+    {
+      "path": "kitchen_preview_doorway.png",
+      "bytes": 697715,
+      "sha256": "44828a1ce18c12ea901c9c4ec4f23c1b7e3ef4bc68d09046655aaf847cd5d8f8"
+    },
+    {
+      "path": "room-service-01-story-bible.md",
+      "bytes": 11398,
+      "sha256": "62f6ee320ee3ebd077357f9ef45f5a5a61949b0a435f0559a2e441787423098a"
+    },
+    {
+      "path": "room-service-06-cooking-system.md",
+      "bytes": 12671,
+      "sha256": "6da841640771ccd2d7fce3e532aae512ea45cbb947d0a9f00fe2173bda5645fd"
+    },
+    {
+      "path": "characters/build_hope_dani.py",
+      "bytes": 3173,
+      "sha256": "903098cb215a7a13a20030773d47e946403392b57642f3fd55a8298833a1ed7e"
+    },
+    {
+      "path": "characters/hope_dani_bodies.blend",
+      "bytes": 3932538,
+      "sha256": "49d99514b7f974234a73e2c267362271c03da11f0e738436bd5f8767238923f2"
+    },
+    {
+      "path": "characters/hope_dani_bodies_preview.png",
+      "bytes": 766599,
+      "sha256": "7e400ee38d8829b77036f2495167d52a41972f61a3a18fcc92d5931d10eb4afd"
+    },
+    {
+      "path": "room_service/README.md",
+      "bytes": 666,
+      "sha256": "c2ce31df1606f1507fdc7d8939e878120414cc1d9446dc531de347b5845385bc"
+    },
+    {
+      "path": "room_service/project.godot",
+      "bytes": 1878,
+      "sha256": "c151175adc3682225058b0785e707ba9130fd0f12e62fb95bf5f1444b61725fa"
+    },
+    {
+      "path": "room_service/assets/kitchen/kitchen_game.glb",
+      "bytes": 53767084,
+      "sha256": "6c619b4124b6088e9e7c5221b2335136df9c04aa3e91919e61be9dd59376baaa"
+    },
+    {
+      "path": "room_service/scenes/kitchen.tscn",
+      "bytes": 3474,
+      "sha256": "c81c36e7500ca44826715db44b7f2c539d0b1f5c15e8a6b64d7509f49905397f"
+    },
+    {
+      "path": "room_service/scripts/kitchen.gd",
+      "bytes": 1469,
+      "sha256": "8da42bed18d96bee41bf3bdc55ec23848fbb04d6268236b9b1a2915ec989a204"
+    },
+    {
+      "path": "room_service/scripts/player.gd",
+      "bytes": 1182,
+      "sha256": "575d1fea120a192e9075ebd13f3aae29afec916b309fbce56e1e6f261088ffe0"
+    },
+    {
+      "path": "blender_sources/kitchen_game.blend",
+      "bytes": 12637414,
+      "sha256": "8e332eb4f9bf121927f6adfab0d05151036b3566baae35dacd0877f4f528389f"
+    },
+    {
+      "path": "blender_sources/kitchen_optimisation_log.json",
+      "bytes": 552,
+      "sha256": "9606a29632b06609eff95222dab07ba0297bbcf8722a2cb66cc706c0766f489b"
+    },
+    {
+      "path": "blender_sources/rs_kitchen_opt.py",
+      "bytes": 11568,
+      "sha256": "de92c84acea9971e90babc87b22ef6db40b24b6ecef6681304cade32e3bb27fd"
+    },
+    {
+      "path": "blender_sources/textures/brushed_stainless_albedo.png",
+      "bytes": 59943,
+      "sha256": "6f0d04c62dd713345c2d0b82f353e454388895b8cd603948272329d5107bbeea"
+    },
+    {
+      "path": "blender_sources/textures/brushed_stainless_normal.png",
+      "bytes": 5737741,
+      "sha256": "338d093f9b5ee30ef500547a3f867e8ed51cecba6b519a2b0ec7663ecd5ef216"
+    },
+    {
+      "path": "blender_sources/textures/brushed_stainless_roughness.png",
+      "bytes": 2709353,
+      "sha256": "5af5dc54b9c2e22ad236cca2bcd1a284f613e1b4515213f0858c11c5c62f2c99"
+    },
+    {
+      "path": "blender_sources/textures/end_grain_albedo.png",
+      "bytes": 2507269,
+      "sha256": "c5611a6fdf5b07e0b9c94db919aca26868bff2a41bcdff018b93b26f12f8b77f"
+    },
+    {
+      "path": "blender_sources/textures/end_grain_normal.png",
+      "bytes": 59579,
+      "sha256": "123eadc1c58faf317e13bbb0a6e11d0526740a2f4c733c6b41d7f952a9f1c704"
+    },
+    {
+      "path": "blender_sources/textures/end_grain_roughness.png",
+      "bytes": 59579,
+      "sha256": "01691754d8cebab4383b5c617133e94b2cedf290f019d4e4c50382a5a4d1cb81"
+    },
+    {
+      "path": "blender_sources/textures/worn_concrete_albedo.png",
+      "bytes": 2832808,
+      "sha256": "52185b7af9136de051b06bd7c8160770aa3439ca7b257e4018b9f0f8802bc4ad"
+    },
+    {
+      "path": "blender_sources/textures/worn_concrete_normal.png",
+      "bytes": 65771,
+      "sha256": "ad9d93a02387709eaff97c380aeaaf7a357944fcd746b2782dd72e80cfaa4c0f"
+    },
+    {
+      "path": "blender_sources/textures/worn_concrete_roughness.png",
+      "bytes": 279353,
+      "sha256": "dd5542ff8f7152d62e0108ae223f7ad0b828185ca69b0b611048acd363e36a0d"
+    }
+  ]
+}
