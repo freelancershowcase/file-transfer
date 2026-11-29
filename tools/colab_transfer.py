@@ -289,18 +289,36 @@ def mpfb_packs(packs):
     return out
 
 def polyhaven_models(ids, res="2k"):
-    """Poly Haven (CC0) models as glTF with their textures, e.g. ["lemon", "yellow_onion"]."""
-    import urllib.request
+    """Poly Haven (CC0) models as glTF with their textures, e.g. ["lemon", "yellow_onion"].
+    Uses the API when it answers; otherwise reads the .gltf straight from dl.polyhaven.org. A failed model is skipped."""
+    import urllib.request, posixpath
+    ua = {"User-Agent": "Mozilla/5.0 (file-transfer colab)"}
+    def get(u):
+        return urllib.request.urlopen(urllib.request.Request(u, headers=ua), timeout=60).read()
     out = []
     for mid in ids:
-        info = json.loads(urllib.request.urlopen(urllib.request.Request(
-            f"https://api.polyhaven.com/files/{mid}", headers={"User-Agent": "file-transfer"})).read().decode())
-        g = info.get("gltf", {})
-        r = res if res in g else (sorted(g)[0] if g else None)
-        if not r:
-            print("no glTF for", mid); continue
-        main = g[r]["gltf"]
-        out.append({"url": main["url"], "path": f"polyhaven/{mid}/{os.path.basename(main['url'])}"})
-        for rel, inc in main.get("include", {}).items():
-            out.append({"url": inc if isinstance(inc, str) else inc["url"], "path": f"polyhaven/{mid}/{rel}"})
+        try:
+            g = json.loads(get(f"https://api.polyhaven.com/files/{mid}").decode()).get("gltf", {})
+            r = res if res in g else sorted(g)[0]
+            main = g[r]["gltf"]
+            out.append({"url": main["url"], "path": f"polyhaven/{mid}/{os.path.basename(main['url'])}"})
+            for rel, inc in main.get("include", {}).items():
+                out.append({"url": inc if isinstance(inc, str) else inc["url"], "path": f"polyhaven/{mid}/{rel}"})
+            print("api ok  ", mid)
+            continue
+        except Exception as e:
+            print("api fail", mid, "->", e, "| trying direct files")
+        try:
+            base = f"https://dl.polyhaven.org/file/ph-assets/Models/gltf/{res}/{mid}/"
+            name = f"{mid}_{res}.gltf"
+            doc = json.loads(get(base + name).decode())
+            out.append({"url": base + name, "path": f"polyhaven/{mid}/{name}"})
+            for item in doc.get("buffers", []) + doc.get("images", []):
+                u = item.get("uri")
+                if u and not u.startswith("data:"):
+                    out.append({"url": base + u, "path": f"polyhaven/{mid}/" + posixpath.normpath(u)})
+            print("direct ok", mid)
+        except Exception as e:
+            print("SKIPPED ", mid, "->", e)
+    print(len(out), "files to fetch")
     return out
