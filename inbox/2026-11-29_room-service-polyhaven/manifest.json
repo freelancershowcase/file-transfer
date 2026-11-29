@@ -1,0 +1,182 @@
+{
+  "name": "2026-11-29_room-service-polyhaven",
+  "source": "urls",
+  "created": "2026-11-29T19:30:22",
+  "files": [
+    {
+      "path": "polyhaven/wooden_cutting_board/wooden_cutting_board.bin",
+      "bytes": 94688,
+      "sha256": "d7fa7549afcae99eb4739dfb13039f1e56f03327c2936cb021bfd05c3afad839"
+    },
+    {
+      "path": "polyhaven/wooden_cutting_board/wooden_cutting_board_2k.gltf",
+      "bytes": 2852,
+      "sha256": "641b873cd36f563b7ad3de0fe707e903fa1eddd93a6d99d3726b9aa300cafbec"
+    },
+    {
+      "path": "polyhaven/wooden_cutting_board/textures/wooden_cutting_board_arm_2k.jpg",
+      "bytes": 1609761,
+      "sha256": "02c3ba029aec02a3a261a8764a505f05ca5cec285bd14edc4cbf311a2d4556ea"
+    },
+    {
+      "path": "polyhaven/wooden_cutting_board/textures/wooden_cutting_board_diff_2k.jpg",
+      "bytes": 3265089,
+      "sha256": "a5518524909990c8c11bfd223d8e78d4b52e4163a377c474ed69bf21c1631c2a"
+    },
+    {
+      "path": "polyhaven/wooden_cutting_board/textures/wooden_cutting_board_nor_gl_2k.jpg",
+      "bytes": 3109527,
+      "sha256": "4316f0c5099f964ef877dd12d25885821ca27b4ff01e65dc6f8ecaffc86e53b3"
+    },
+    {
+      "path": "polyhaven/long_life_food/long_life_food.bin",
+      "bytes": 158640,
+      "sha256": "efd51e3ea3aa7cb047c33792a484466e105f9ffd88cc1c508bf73dcafabed42e"
+    },
+    {
+      "path": "polyhaven/long_life_food/long_life_food_2k.gltf",
+      "bytes": 7394,
+      "sha256": "17f0332cf9a02f064fb6c5f1e84ff8b3c0eadfcb8f00c6d5e696a6e94739f598"
+    },
+    {
+      "path": "polyhaven/long_life_food/textures/long_life_food_arm_2k.jpg",
+      "bytes": 3204253,
+      "sha256": "b4e485f4e3d53a48c7295e60a46cebf8d1df5bf37ee089a641c1b579b7985003"
+    },
+    {
+      "path": "polyhaven/long_life_food/textures/long_life_food_diff_2k.jpg",
+      "bytes": 2419726,
+      "sha256": "90e8fb0a6a148e5245bcf64a9b7842c811261f06adf193ee0094f23fc12d9626"
+    },
+    {
+      "path": "polyhaven/long_life_food/textures/long_life_food_nor_gl_2k.jpg",
+      "bytes": 1036454,
+      "sha256": "1c5a10dbb1cd04303f8383ae3c0d90df3129a71a61df64903840633ce403830f"
+    },
+    {
+      "path": "polyhaven/yellow_onion/yellow_onion.bin",
+      "bytes": 139832,
+      "sha256": "586c1e459e31e0647d090df4497e88c4e905e598607e9632590fb74cce7ef5f5"
+    },
+    {
+      "path": "polyhaven/yellow_onion/yellow_onion_2k.gltf",
+      "bytes": 2785,
+      "sha256": "e4b38c5beaf35b2bd5405678a040d561356f1e7124604cdbced7a7fc896f0cd6"
+    },
+    {
+      "path": "polyhaven/yellow_onion/textures/yellow_onion_arm_2k.jpg",
+      "bytes": 1554468,
+      "sha256": "84d033d655954184b2b1e421fa5af468d52ee65a7176a2913688ad2174625114"
+    },
+    {
+      "path": "polyhaven/yellow_onion/textures/yellow_onion_diff_2k.jpg",
+      "bytes": 1454716,
+      "sha256": "f6791b19a24f2a0b5853f5c3f2fd63a4bad8abe5d745bda0ce769732a331a438"
+    },
+    {
+      "path": "polyhaven/yellow_onion/textures/yellow_onion_nor_gl_2k.jpg",
+      "bytes": 2848498,
+      "sha256": "e1045c20a3b8d0dfb3baf4fe5ba48f158cb18c5ec9f862d9cca3b6c0b9229bf9"
+    },
+    {
+      "path": "polyhaven/russian_food_cans_01/russian_food_cans_01.bin",
+      "bytes": 32144,
+      "sha256": "8d2470449464756e656401478e16987cfd1a4aaa3635194cff56191adf9015cf"
+    },
+    {
+      "path": "polyhaven/russian_food_cans_01/russian_food_cans_01_2k.gltf",
+      "bytes": 5587,
+      "sha256": "a67f75fe4829b18a4f632829ee7ad75414b5f6d9300f00d49affff54f55d72e4"
+    },
+    {
+      "path": "polyhaven/russian_food_cans_01/textures/russian_food_cans_01_arm_2k.jpg",
+      "bytes": 1806876,
+      "sha256": "943128f93486f9bc3736dc6f1bc49ed00d2bffdaae5de942a5699ef572e352c2"
+    },
+    {
+      "path": "polyhaven/russian_food_cans_01/textures/russian_food_cans_01_diff_2k.jpg",
+      "bytes": 1665135,
+      "sha256": "01522bbfcdb6b09c8e74d49fd17abc4e7890765fd01ffd440f8a0eb8cc563794"
+    },
+    {
+      "path": "polyhaven/russian_food_cans_01/textures/russian_food_cans_01_nor_gl_2k.jpg",
+      "bytes": 1281993,
+      "sha256": "e434601ead8cc64c0e25e8e10eb89d9395a7706589d2d710611b7df5814b5a1c"
+    },
+    {
+      "path": "polyhaven/food_apple_01/food_apple_01.bin",
+      "bytes": 170680,
+      "sha256": "f14ff9647fdd9f5a59ef325f94154e91f1f14cc2563cd3fb572c4fe9ce5756ca"
+    },
+    {
+      "path": "polyhaven/food_apple_01/food_apple_01_2k.gltf",
+      "bytes": 2705,
+      "sha256": "751d0c3cd4bcae4cd7c74553763107cc8211d000f3017f5a58b34fd0e08d2e61"
+    },
+    {
+      "path": "polyhaven/food_apple_01/textures/food_apple_01_diff_2k.jpg",
+      "bytes": 643716,
+      "sha256": "c66c46d57f5b5c8129dc36a766401e48223651a83a75e694179ec182586d2e41"
+    },
+    {
+      "path": "polyhaven/food_apple_01/textures/food_apple_01_nor_gl_2k.jpg",
+      "bytes": 240476,
+      "sha256": "d023ebdcd22d495d80d1137b47072e023724a34bf4b6459e5b2bf37ecaa46df1"
+    },
+    {
+      "path": "polyhaven/food_apple_01/textures/food_apple_01_rough_2k.jpg",
+      "bytes": 142078,
+      "sha256": "b7b0cd4dda6660c9d47446ca98809bb3535f176a3bc03e9f0a700335253dfc31"
+    },
+    {
+      "path": "polyhaven/hamburger_buns/hamburger_buns.bin",
+      "bytes": 262744,
+      "sha256": "68b7bf0aad373d4a8588120919bbc3d0e20391f330513b884a4df4298cc044db"
+    },
+    {
+      "path": "polyhaven/hamburger_buns/hamburger_buns_2k.gltf",
+      "bytes": 5815,
+      "sha256": "74a5ce910824cea103fcd5a812262d4dfd701135289d1d2a25a50249733ba456"
+    },
+    {
+      "path": "polyhaven/hamburger_buns/textures/hamburger_buns_arm_2k.jpg",
+      "bytes": 2615193,
+      "sha256": "aaeed1dbb6553bde27f85402317c1b7d104a6f8bf27378c00ac2d7965ea8ab7e"
+    },
+    {
+      "path": "polyhaven/hamburger_buns/textures/hamburger_buns_diff_2k.jpg",
+      "bytes": 2331072,
+      "sha256": "7312d1718f2ba828e6ea13a88028a8d7b03442c1d9f9c66cef1d0b62da38ca0a"
+    },
+    {
+      "path": "polyhaven/hamburger_buns/textures/hamburger_buns_nor_gl_2k.jpg",
+      "bytes": 2671561,
+      "sha256": "bf13157330876bf91ef7c8854a9196715c77c006e093c05f4aa08a958c18d380"
+    },
+    {
+      "path": "polyhaven/lemon/lemon.bin",
+      "bytes": 95464,
+      "sha256": "af5a040a7c14cf7d3537ed387ba2d2257feed2dbafb2f922ee566bf01abb859e"
+    },
+    {
+      "path": "polyhaven/lemon/lemon_2k.gltf",
+      "bytes": 3036,
+      "sha256": "d18b7a1fd5b6022d542063b9e5d860c5769fda7e1524e03b45e6eddbb628f579"
+    },
+    {
+      "path": "polyhaven/lemon/textures/lemon_arm_2k.jpg",
+      "bytes": 1453549,
+      "sha256": "6b85c70070bd6dc4394e87fe8e701b19eb2af105beed913f1a99a7184ac1ffc7"
+    },
+    {
+      "path": "polyhaven/lemon/textures/lemon_diff_2k.jpg",
+      "bytes": 1319923,
+      "sha256": "76ab38e0e13853d57996af2d8c9bfb9f0de40c3d74c3de0b665345da6fe6aece"
+    },
+    {
+      "path": "polyhaven/lemon/textures/lemon_nor_gl_2k.jpg",
+      "bytes": 2857830,
+      "sha256": "c0b606474fd87f66525da5907538276ba45ba8a9ccd787d3328de1fdb21417ac"
+    }
+  ]
+}
