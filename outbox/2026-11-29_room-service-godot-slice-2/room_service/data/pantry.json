@@ -1,0 +1,599 @@
+{
+ "version": 2,
+ "note": "Generated from pantry_core.py (fixed 29 Nov) plus Yas's new stock. New-stock quantities are proposed budgets.",
+ "stock": {
+  "onion": [
+   12,
+   "item"
+  ],
+  "garlic": [
+   4,
+   "bulb"
+  ],
+  "potato": [
+   24,
+   "item"
+  ],
+  "carrot": [
+   6,
+   "item"
+  ],
+  "tomato": [
+   6,
+   "item"
+  ],
+  "tinned_tomato": [
+   2400,
+   "g"
+  ],
+  "lettuce": [
+   1,
+   "head"
+  ],
+  "parsley": [
+   1,
+   "bunch"
+  ],
+  "rice": [
+   3000,
+   "g"
+  ],
+  "lentils": [
+   900,
+   "g cooked"
+  ],
+  "chickpeas": [
+   800,
+   "g cooked"
+  ],
+  "roll": [
+   4,
+   "item"
+  ],
+  "bread": [
+   24,
+   "slice"
+  ],
+  "dry_bread": [
+   400,
+   "g"
+  ],
+  "hake_fresh": [
+   2,
+   "portion"
+  ],
+  "hake_reserved": [
+   1,
+   "portion"
+  ],
+  "chicken": [
+   2000,
+   "g"
+  ],
+  "bacon": [
+   24,
+   "strip"
+  ],
+  "egg": [
+   12,
+   "item"
+  ],
+  "milk": [
+   500,
+   "ml"
+  ],
+  "apple": [
+   2,
+   "item"
+  ],
+  "orange": [
+   4,
+   "item"
+  ],
+  "lemon": [
+   3,
+   "item"
+  ],
+  "oil": [
+   1000,
+   "ml"
+  ],
+  "salt": [
+   300,
+   "g"
+  ],
+  "sugar": [
+   500,
+   "g"
+  ],
+  "cumin": [
+   50,
+   "g"
+  ],
+  "paprika": [
+   50,
+   "g"
+  ],
+  "cinnamon": [
+   2,
+   "stick"
+  ],
+  "bay": [
+   10,
+   "leaf"
+  ],
+  "pepper": [
+   50,
+   "g"
+  ],
+  "veg_stock": [
+   3000,
+   "ml"
+  ],
+  "fish_stock": [
+   500,
+   "ml"
+  ],
+  "goat": [
+   600,
+   "g"
+  ],
+  "pepper_blend": [
+   100,
+   "g"
+  ],
+  "flan": [
+   0,
+   "item"
+  ],
+  "lentil_base": [
+   0,
+   "portion"
+  ],
+  "butter": [
+   250,
+   "g"
+  ],
+  "mint": [
+   1,
+   "bunch"
+  ],
+  "green_tea": [
+   100,
+   "g"
+  ],
+  "tuna_tin": [
+   4,
+   "tin"
+  ],
+  "sardine_tin": [
+   3,
+   "tin"
+  ],
+  "sausage": [
+   8,
+   "item"
+  ],
+  "jam": [
+   370,
+   "g"
+  ],
+  "peanut_butter": [
+   340,
+   "g"
+  ],
+  "cucumber": [
+   2,
+   "item"
+  ],
+  "olives": [
+   200,
+   "g"
+  ],
+  "spring_onion": [
+   1,
+   "bunch"
+  ],
+  "chickpeas_dried": [
+   500,
+   "g"
+  ],
+  "chickpeas_soaking": [
+   0,
+   "g"
+  ],
+  "chickpeas_soaked": [
+   0,
+   "g"
+  ],
+  "fideos": [
+   500,
+   "g"
+  ],
+  "saffron": [
+   1,
+   "g"
+  ],
+  "manchego": [
+   400,
+   "g"
+  ],
+  "honey": [
+   450,
+   "g"
+  ],
+  "green_pepper": [
+   3,
+   "item"
+  ],
+  "piquillo": [
+   8,
+   "item"
+  ]
+ },
+ "recipes": {
+  "hake_pair": {
+   "nights": [
+    1
+   ],
+   "minutes": 8,
+   "cost": {
+    "hake_fresh": 2,
+    "potato": 4,
+    "parsley": 0.2,
+    "garlic": 0.1,
+    "lemon": 0.5,
+    "oil": 30
+   },
+   "method": "sear"
+  },
+  "club": {
+   "nights": [
+    1,
+    2
+   ],
+   "minutes": 6,
+   "cost": {
+    "bread": 3,
+    "chicken": 80,
+    "bacon": 2,
+    "lettuce": 0.15,
+    "tomato": 0.5,
+    "egg": 1
+   },
+   "method": "toast"
+  },
+  "lentils": {
+   "nights": [
+    1
+   ],
+   "minutes": 25,
+   "cost": {
+    "lentils": 250,
+    "onion": 0.5,
+    "carrot": 1,
+    "potato": 1,
+    "veg_stock": 250,
+    "oil": 10,
+    "cumin": 1,
+    "roll": 1
+   },
+   "method": "simmer",
+   "batch_output": {
+    "lentil_base": 1
+   }
+  },
+  "lentils_reheat": {
+   "nights": [
+    2
+   ],
+   "minutes": 8,
+   "cost": {
+    "lentil_base": 1,
+    "veg_stock": 100,
+    "oil": 5,
+    "cumin": 0.5,
+    "roll": 1
+   },
+   "method": "reheat"
+  },
+  "omelette": {
+   "nights": [
+    1
+   ],
+   "minutes": 4,
+   "cost": {
+    "egg": 2,
+    "oil": 5
+   },
+   "method": "fold"
+  },
+  "garlic_chicken_pair": {
+   "nights": [
+    2
+   ],
+   "minutes": 30,
+   "cost": {
+    "chicken": 400,
+    "garlic": 0.6,
+    "potato": 3,
+    "oil": 25,
+    "veg_stock": 100
+   },
+   "method": "braise"
+  },
+  "chickpea_rice_pair": {
+   "nights": [
+    2
+   ],
+   "minutes": 22,
+   "cost": {
+    "rice": 150,
+    "chickpeas": 150,
+    "tinned_tomato": 120,
+    "onion": 0.5,
+    "veg_stock": 300,
+    "bay": 1
+   },
+   "method": "simmer"
+  },
+  "bread_soup": {
+   "nights": [
+    3
+   ],
+   "minutes": 20,
+   "cost": {
+    "dry_bread": 60,
+    "garlic": 0.25,
+    "paprika": 2,
+    "veg_stock": 300,
+    "oil": 15
+   },
+   "method": "simmer"
+  },
+  "tomato_rice": {
+   "nights": [
+    3,
+    4,
+    7
+   ],
+   "minutes": 22,
+   "cost": {
+    "rice": 80,
+    "onion": 0.5,
+    "tinned_tomato": 100,
+    "veg_stock": 160,
+    "oil": 10
+   },
+   "method": "simmer"
+  },
+  "fried_potatoes": {
+   "nights": [
+    3
+   ],
+   "minutes": 20,
+   "cost": {
+    "potato": 2,
+    "oil": 30
+   },
+   "method": "parboil_then_fry"
+  },
+  "baked_apple": {
+   "nights": [
+    3,
+    4
+   ],
+   "minutes": 35,
+   "cost": {
+    "apple": 1,
+    "sugar": 12,
+    "cinnamon": 1,
+    "lemon": 0.2
+   },
+   "method": "core_then_bake"
+  },
+  "oven_rice_pair": {
+   "nights": [
+    3,
+    4
+   ],
+   "minutes": 40,
+   "cost": {
+    "rice": 150,
+    "chickpeas": 150,
+    "tomato": 1,
+    "garlic": 0.3,
+    "potato": 2,
+    "veg_stock": 300,
+    "oil": 20
+   },
+   "method": "bake"
+  },
+  "graham_reserved_fish": {
+   "nights": [
+    4
+   ],
+   "minutes": 8,
+   "cost": {
+    "hake_reserved": 1,
+    "potato": 2,
+    "oil": 10
+   },
+   "method": "sear"
+  },
+  "caldillo_pair": {
+   "nights": [
+    5
+   ],
+   "minutes": 15,
+   "cost": {
+    "hake_reserved": 1,
+    "onion": 1,
+    "garlic": 0.25,
+    "fish_stock": 300,
+    "orange": 1,
+    "dry_bread": 40,
+    "oil": 20
+   },
+   "method": "poach"
+  },
+  "onion_broth_pair": {
+   "nights": [
+    5
+   ],
+   "minutes": 25,
+   "cost": {
+    "onion": 1,
+    "garlic": 0.25,
+    "veg_stock": 300,
+    "orange": 1,
+    "dry_bread": 40,
+    "oil": 20
+   },
+   "method": "simmer"
+  },
+  "cumin_orange_topping": {
+   "nights": [
+    5
+   ],
+   "minutes": 5,
+   "cost": {
+    "dry_bread": 30,
+    "cumin": 1,
+    "orange": 0.25,
+    "oil": 10
+   },
+   "method": "fry",
+   "knowledge": true
+  },
+  "staff_goat": {
+   "nights": [
+    6
+   ],
+   "minutes": 240,
+   "cost": {
+    "goat": 350,
+    "onion": 1,
+    "tinned_tomato": 150
+   },
+   "method": "long_simmer"
+  },
+  "final_goat_stock": {
+   "nights": [
+    7
+   ],
+   "minutes": 240,
+   "cost": {
+    "goat": 250,
+    "onion": 1
+   },
+   "method": "long_simmer"
+  },
+  "pepper_infusion": {
+   "nights": [
+    7
+   ],
+   "minutes": 10,
+   "cost": {
+    "pepper_blend": 4
+   },
+   "method": "infuse",
+   "requires": "final_goat_stock"
+  },
+  "plain_rice": {
+   "nights": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "minutes": 25,
+   "cost": {
+    "rice": 60
+   },
+   "method": "simmer"
+  },
+  "last_tomato_broth": {
+   "nights": [
+    7
+   ],
+   "minutes": 20,
+   "cost": {
+    "tinned_tomato": 100,
+    "onion": 0.5,
+    "veg_stock": 200
+   },
+   "method": "simmer"
+  },
+  "flan_batch": {
+   "nights": [
+    2
+   ],
+   "minutes": 45,
+   "cost": {
+    "egg": 3,
+    "milk": 500,
+    "sugar": 100
+   },
+   "method": "strain_water_bath_chill",
+   "batch_output": {
+    "flan": 6
+   }
+  },
+  "flan_pair": {
+   "nights": [
+    3,
+    4,
+    5
+   ],
+   "minutes": 0,
+   "cost": {
+    "flan": 2
+   },
+   "method": "unmould",
+   "already_cooked": true
+  }
+ },
+ "substitutes": {
+  "roll": "bread"
+ },
+ "template_alias": {
+  "lentils_reheat": "lentils",
+  "lentil_base": "lentils"
+ },
+ "canon": [
+  "apple",
+  "egg",
+  "flan",
+  "goat",
+  "hake_fresh",
+  "hake_reserved",
+  "milk"
+ ],
+ "pork": [
+  "bacon",
+  "sausage"
+ ],
+ "expiry": {
+  "2": [
+   "roll",
+   "hake_fresh"
+  ],
+  "3": [
+   "lentil_base"
+  ],
+  "4": [
+   "egg",
+   "bacon",
+   "lettuce",
+   "bread"
+  ],
+  "5": [
+   "apple"
+  ],
+  "6": [
+   "flan",
+   "hake_reserved"
+  ]
+ }
+}

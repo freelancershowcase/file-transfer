@@ -1,0 +1,133 @@
+{
+  "name": "2026-11-29_room-service-godot-slice-2",
+  "source": "Claude",
+  "created": "2026-11-29T22:12:17",
+  "note": "Copy room_service/ over the slice-1 room_service folder. assets/ is unchanged.",
+  "files": [
+    {
+      "path": "chatgpt_food_library_lineup.png",
+      "bytes": 831364,
+      "sha256": "c5378d627a857088a648c66ed38ba7fef81667146b994d345aa51351a3d19ad2"
+    },
+    {
+      "path": "cooking_shader_browning.png",
+      "bytes": 21975,
+      "sha256": "559c3ca4ea104c8ccc6305f5c09a178223d45d74932f179ef13c48e78aa3d830"
+    },
+    {
+      "path": "godot_kitchen_forward_plus.png",
+      "bytes": 771690,
+      "sha256": "2affeef3b0db72eee8fd01040d95f529887363f68fbdc5e7cabaff58bd171cbf"
+    },
+    {
+      "path": "room_service/README.md",
+      "bytes": 1487,
+      "sha256": "c4aad1ea205ae024ab8f64ea2e535809821598f103e7ea6d166d09b285f38843"
+    },
+    {
+      "path": "room_service/project.godot",
+      "bytes": 1878,
+      "sha256": "c151175adc3682225058b0785e707ba9130fd0f12e62fb95bf5f1444b61725fa"
+    },
+    {
+      "path": "room_service/scenes/kitchen.tscn",
+      "bytes": 3691,
+      "sha256": "395aa92b9cc0d96b889a0f099218330939d0cee1096ecb9e7c311159f48eab82"
+    },
+    {
+      "path": "room_service/scripts/kitchen.gd",
+      "bytes": 2698,
+      "sha256": "07d45f9d437725bcbdcef67e577e2c9a21e1ace189d74f0a8e17cdd2b6a11383"
+    },
+    {
+      "path": "room_service/scripts/kitchen.gd.uid",
+      "bytes": 20,
+      "sha256": "bcda943e6632207f6b8edd609375c3ab68ea6993128cc02cf5277c259667d2b5"
+    },
+    {
+      "path": "room_service/scripts/player.gd",
+      "bytes": 1182,
+      "sha256": "575d1fea120a192e9075ebd13f3aae29afec916b309fbce56e1e6f261088ffe0"
+    },
+    {
+      "path": "room_service/scripts/player.gd.uid",
+      "bytes": 20,
+      "sha256": "efbefb6355f8a3cb8536765272a68bacfc419929ae3135ff51c48e689e6ce04f"
+    },
+    {
+      "path": "room_service/scripts/cooking/cook_sim.gd",
+      "bytes": 11228,
+      "sha256": "b92b9b4a86dfb010dc6bad8fa900045a423e7434a31cb9739699df530b6708f3"
+    },
+    {
+      "path": "room_service/scripts/cooking/cook_sim.gd.uid",
+      "bytes": 20,
+      "sha256": "66ae4211122954190fd8c70465cd59a08c42e399901a761e85661d70557e6921"
+    },
+    {
+      "path": "room_service/scripts/cooking/pantry.gd",
+      "bytes": 8055,
+      "sha256": "0130f3e5b2f646998719ad693dff5d1775d74f6b57f4be06e690007841c8caaa"
+    },
+    {
+      "path": "room_service/scripts/cooking/pantry.gd.uid",
+      "bytes": 20,
+      "sha256": "3d8d3da419d5e332cb4350294b23a5f54d660de3edc0ceb8a8b73790f6a8797f"
+    },
+    {
+      "path": "room_service/data/pantry.json",
+      "bytes": 7297,
+      "sha256": "09223fdb87d066e74554375ea071493590efffbf1677a6553e376bb15a69512b"
+    },
+    {
+      "path": "room_service/tools/cook_tests.gd",
+      "bytes": 7718,
+      "sha256": "32324f2103a91724fd7bd808a16f3e6ef67a846f9ee333524e6a8ab7b0263791"
+    },
+    {
+      "path": "room_service/tools/cook_tests.gd.uid",
+      "bytes": 20,
+      "sha256": "9de21772b85d59e819252d499fe1d2c4f5b11b7502894f161af5dc2848d6262e"
+    },
+    {
+      "path": "room_service/tools/matinfo.gd",
+      "bytes": 707,
+      "sha256": "b3009b3781ecab74b92cef16d04f7536073c0c85cce11f823683279a5d8bbcc9"
+    },
+    {
+      "path": "room_service/tools/matinfo.gd.uid",
+      "bytes": 20,
+      "sha256": "126f19b437df6a3bf251509ba7fa51da7b62170b04887647f8585f9cff352a58"
+    },
+    {
+      "path": "room_service/tools/shader_shot.gd",
+      "bytes": 1508,
+      "sha256": "c69fb5350e0e37eb833bf5f925d214d886c32d13927217ff85a2b73981d389b9"
+    },
+    {
+      "path": "room_service/tools/shot.gd",
+      "bytes": 1409,
+      "sha256": "768b78a1d562843e45d61b6013f8f1a03bedec9a36a65c629de591ab8729d8ad"
+    },
+    {
+      "path": "room_service/tools/shot.gd.uid",
+      "bytes": 20,
+      "sha256": "7d1e7606bd68bde46ca390e48ae8107fc415e47c89990f4e453460ceda76c4c3"
+    },
+    {
+      "path": "room_service/tools/walk_test.gd",
+      "bytes": 902,
+      "sha256": "8b5175bf4aaaf2a262a3c2125e5f770d06a51bcaeecffb5238457c08acc79f0f"
+    },
+    {
+      "path": "room_service/tools/walk_test.gd.uid",
+      "bytes": 20,
+      "sha256": "de8fe520083afec0349388ac7537ea90c9edf93653a2d63c3da5ebd5f296a5b7"
+    },
+    {
+      "path": "room_service/shaders/cooking_food.gdshader",
+      "bytes": 1982,
+      "sha256": "ba28a17cbd1ae9314c979078d3331ff6bac8ccfe65461321f53b9b1d827469e2"
+    }
+  ]
+}
