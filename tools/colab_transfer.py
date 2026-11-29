@@ -195,3 +195,112 @@ def send_godot(VERSION="4.7.2"):
     run("git add -A && git commit -q -m " + json.dumps(f"inbox: {dest_name}") + " && git push -q origin HEAD", cwd=CLONE)
     print("Done. Tell Claude this folder name:  inbox/" + dest_name)
     return dest_name
+
+
+# ---------------------------------------------------------------------------
+# Download straight from the internet in Colab (added 29 Nov 2026 for Room Service).
+# Colab's connection does the heavy lifting; Yas's own connection only runs the cell.
+
+def _split_and_manifest(stage, dest_name, source):
+    limit = PART_MB << 20
+    manifest = {"name": dest_name, "source": source, "created": datetime.datetime.now().isoformat(timespec="seconds"), "files": []}
+    for dirpath, _, files in os.walk(stage):
+        for fname in sorted(files):
+            full = os.path.join(dirpath, fname); path = os.path.relpath(full, stage)
+            size = os.path.getsize(full); item = {"path": path, "bytes": size, "sha256": sha256(full)}
+            if size > limit:
+                item["parts"] = []
+                with open(full, "rb") as r:
+                    n = 1
+                    while chunk := r.read(limit):
+                        part = f"{path}.part{n:03d}"
+                        with open(os.path.join(stage, part), "wb") as w: w.write(chunk)
+                        item["parts"].append(part); n += 1
+                os.remove(full)
+            manifest["files"].append(item)
+    json.dump(manifest, open(os.path.join(stage, "manifest.json"), "w"), indent=2)
+    return manifest
+
+def _push_stage(stage, dest_name):
+    target_dir = os.path.join(CLONE, "inbox", dest_name)
+    batch_bytes, batch_no = 0, 1
+    def push_batch(msg):
+        run("git add -A && git commit -q -m " + json.dumps(msg) + " && git push -q origin HEAD", cwd=CLONE)
+    for dirpath, _, files in os.walk(stage):
+        for fname in sorted(files):
+            src = os.path.join(dirpath, fname)
+            dst = os.path.join(target_dir, os.path.relpath(src, stage))
+            os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copy2(src, dst)
+            batch_bytes += os.path.getsize(src)
+            if batch_bytes > 400 << 20:
+                push_batch(f"inbox: {dest_name} (part {batch_no})"); batch_no += 1; batch_bytes = 0
+    push_batch(f"inbox: {dest_name}" + (f" (part {batch_no})" if batch_no > 1 else ""))
+
+def _fetch(url, target, mirrors=(), tries=4):
+    """Download one file with retries; tries each mirror in turn."""
+    import urllib.request, time
+    os.makedirs(os.path.dirname(target), exist_ok=True)
+    for u in [url, *mirrors]:
+        for attempt in range(tries):
+            try:
+                req = urllib.request.Request(u, headers={"User-Agent": "Mozilla/5.0 (file-transfer)"})
+                with urllib.request.urlopen(req, timeout=120) as r, open(target, "wb") as w:
+                    shutil.copyfileobj(r, w, 8 << 20)
+                return True
+            except Exception as e:
+                print(f"   retry {attempt + 1} for {os.path.basename(target)}: {e}")
+                time.sleep(3 * (attempt + 1))
+    return False
+
+def send_urls(items, name="downloads"):
+    """items: a list of URLs, or (url, "sub/folder/file.ext") pairs, or dicts
+    {"url":..., "path":..., "mirrors": [...]}. Downloads each in Colab and drops them in the inbox."""
+    clone()
+    slug = re.sub(r"[^A-Za-z0-9-]+", "-", name).strip("-").lower()
+    dest_name = f"{datetime.date.today().isoformat()}_{slug}"
+    stage = f"{WORK}/stage/{dest_name}"
+    shutil.rmtree(stage, ignore_errors=True); os.makedirs(stage)
+    failed = []
+    for it in items:
+        if isinstance(it, str): it = {"url": it}
+        elif isinstance(it, (tuple, list)): it = {"url": it[0], "path": it[1]}
+        path = it.get("path") or os.path.basename(it["url"].split("?")[0])
+        print("Downloading", path)
+        if not _fetch(it["url"], os.path.join(stage, path), it.get("mirrors", [])):
+            failed.append(it["url"]); print("   FAILED", it["url"])
+    manifest = _split_and_manifest(stage, dest_name, "urls")
+    _push_stage(stage, dest_name)
+    total = sum(i["bytes"] for i in manifest["files"])
+    print(f"\nDone: {len(manifest['files'])} files, {total/1e6:.1f} MB")
+    if failed: print("These failed, send them again later:", *failed, sep="\n  ")
+    print("Tell Claude this folder name:  inbox/" + dest_name)
+    return dest_name
+
+def mpfb_packs(packs):
+    """MakeHuman/MPFB asset packs by name, e.g. ["makehuman_system_assets", "skins01"]. Tries both mirrors."""
+    out = []
+    for p in packs:
+        lic = "ccby" if p.endswith("_ccby") else "cc0"
+        p = p.replace("_ccby", "")
+        f = f"{p}_{lic}.zip"
+        out.append({"url": f"https://files.makehumancommunity.org/asset_packs/{p}/{f}",
+                    "mirrors": [f"https://files2.makehumancommunity.org/asset_packs/{p}/{f}"],
+                    "path": f"mpfb/{f}"})
+    return out
+
+def polyhaven_models(ids, res="2k"):
+    """Poly Haven (CC0) models as glTF with their textures, e.g. ["lemon", "yellow_onion"]."""
+    import urllib.request
+    out = []
+    for mid in ids:
+        info = json.loads(urllib.request.urlopen(urllib.request.Request(
+            f"https://api.polyhaven.com/files/{mid}", headers={"User-Agent": "file-transfer"})).read().decode())
+        g = info.get("gltf", {})
+        r = res if res in g else (sorted(g)[0] if g else None)
+        if not r:
+            print("no glTF for", mid); continue
+        main = g[r]["gltf"]
+        out.append({"url": main["url"], "path": f"polyhaven/{mid}/{os.path.basename(main['url'])}"})
+        for rel, inc in main.get("include", {}).items():
+            out.append({"url": inc if isinstance(inc, str) else inc["url"], "path": f"polyhaven/{mid}/{rel}"})
+    return out
