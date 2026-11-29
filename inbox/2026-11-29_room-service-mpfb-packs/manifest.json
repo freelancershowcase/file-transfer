@@ -1,0 +1,65 @@
+{
+  "name": "2026-11-29_room-service-mpfb-packs",
+  "source": "urls",
+  "created": "2026-11-29T19:04:19",
+  "files": [
+    {
+      "path": "mpfb/clothes_materials01_cc0.zip",
+      "bytes": 98124273,
+      "sha256": "7d3287390af01e444236606db374c5200a70ad0502e49280117d645e049991ae",
+      "parts": [
+        "mpfb/clothes_materials01_cc0.zip.part001",
+        "mpfb/clothes_materials01_cc0.zip.part002"
+      ]
+    },
+    {
+      "path": "mpfb/eyebrows01_cc0.zip",
+      "bytes": 11477790,
+      "sha256": "5425891dce613bef85c7117f7843cd49d57d1fb28127e76d77d2a2eaccb4fe78"
+    },
+    {
+      "path": "mpfb/eyelashes01_cc0.zip",
+      "bytes": 3493692,
+      "sha256": "b7b5eb97cfb930d93e8c067885801443bcab2dcbbe6c2c2cfff7ad87992077e8"
+    },
+    {
+      "path": "mpfb/hair01_cc0.zip",
+      "bytes": 227775853,
+      "sha256": "49445d69848a313ec41a9970f6a0fe4bcf925c9f1c6ef40a76f119c2e07940c9",
+      "parts": [
+        "mpfb/hair01_cc0.zip.part001",
+        "mpfb/hair01_cc0.zip.part002",
+        "mpfb/hair01_cc0.zip.part003"
+      ]
+    },
+    {
+      "path": "mpfb/makehuman_system_assets_cc0.zip",
+      "bytes": 280737770,
+      "sha256": "b542127a8e25547c7c29c19f2d1d2adb9a664c80396ecd694095dbc8028a0107",
+      "parts": [
+        "mpfb/makehuman_system_assets_cc0.zip.part001",
+        "mpfb/makehuman_system_assets_cc0.zip.part002",
+        "mpfb/makehuman_system_assets_cc0.zip.part003"
+      ]
+    },
+    {
+      "path": "mpfb/skins01_cc0.zip",
+      "bytes": 104227958,
+      "sha256": "7495ab99287053bd19ff1636114e64b608994d9f7437fea6cc75ea387f96dba9",
+      "parts": [
+        "mpfb/skins01_cc0.zip.part001",
+        "mpfb/skins01_cc0.zip.part002"
+      ]
+    },
+    {
+      "path": "mpfb/skins02_cc0.zip",
+      "bytes": 76112708,
+      "sha256": "1613f1ef3afca53094511d26620ed7cf1d2dedc29ed3d384d60bdebe250698ae"
+    },
+    {
+      "path": "mpfb/system_hair_materials01_cc0.zip",
+      "bytes": 86848462,
+      "sha256": "bfdbbf3407a7877e2ad5bee211310709b51cc6203e73c90bbb2adf71375848fe"
+    }
+  ]
+}
