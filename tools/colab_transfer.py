@@ -322,3 +322,160 @@ def polyhaven_models(ids, res="2k"):
             print("SKIPPED ", mid, "->", e)
     print(len(out), "files to fetch")
     return out
+
+
+# ---------------------------------------------------------------------------
+# Open-licence asset sources (added 2026-12-01). Secrets live in Colab's key panel, never in cells:
+#   SKETCHFAB_TOKEN   your API token from sketchfab.com/settings/password
+#   BLENDSWAP_EMAIL / BLENDSWAP_PASSWORD   or   BLENDSWAP_COOKIE (if you sign in with Google)
+# Only CC0 and CC-BY models are taken; every download writes CREDITS.md so CC-BY attribution travels with it.
+
+
+def _secret(name):
+    try:
+        return userdata.get(name)
+    except Exception:
+        return None
+
+def _new_stage(name):
+    clone()
+    slug = re.sub(r"[^A-Za-z0-9-]+", "-", name).strip("-").lower()
+    dest_name = f"{datetime.date.today().isoformat()}_{slug}"
+    stage = f"{WORK}/stage/{dest_name}"
+    shutil.rmtree(stage, ignore_errors=True); os.makedirs(stage)
+    return dest_name, stage
+
+def _finish(stage, dest_name, source):
+    manifest = _split_and_manifest(stage, dest_name, source)
+    _push_stage(stage, dest_name)
+    total = sum(i["bytes"] for i in manifest["files"])
+    print(f"\nDone: {len(manifest['files'])} files, {total/1e6:.1f} MB")
+    print("Tell Claude this folder name:  inbox/" + dest_name)
+    return dest_name
+
+def _get_json(url, headers=None):
+    import urllib.request
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (file-transfer)", **(headers or {})})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.loads(r.read().decode())
+
+def sketchfab_candidates(queries, per_query=12, max_faces=300000, name="sketchfab-candidates"):
+    """Search Sketchfab (no login needed) for each query, keep downloadable CC0 / CC-BY models, and send Claude
+    a contact sheet per query plus candidates.json, so Claude can pick before anything big is downloaded."""
+    import urllib.parse
+    from PIL import Image, ImageDraw
+    dest_name, stage = _new_stage(name)
+    found = {}
+    for q in queries:
+        url = "https://api.sketchfab.com/v3/search?" + urllib.parse.urlencode(
+            {"type": "models", "q": q, "downloadable": "true", "count": 24, "sort_by": "-likeCount"})
+        try:
+            res = _get_json(url).get("results", [])
+        except Exception as e:
+            print("search failed", q, e); continue
+        keep = []
+        for m in res:
+            lic = ((m.get("license") or {}).get("slug") or "").lower()
+            if lic not in ("cc0", "by"): continue          # no NonCommercial, NoDerivs or ShareAlike
+            if m.get("faceCount", 0) > max_faces: continue
+            thumbs = sorted((m.get("thumbnails") or {}).get("images", []), key=lambda t: abs(t.get("width", 0) - 256))
+            keep.append({"uid": m["uid"], "name": m["name"], "author": (m.get("user") or {}).get("displayName", ""),
+                         "license": lic, "faces": m.get("faceCount"), "likes": m.get("likeCount"),
+                         "url": m.get("viewerUrl"), "thumb": thumbs[0]["url"] if thumbs else None})
+            if len(keep) >= per_query: break
+        found[q] = keep
+        # contact sheet
+        cols, w, h = 4, 256, 200
+        rows = max(1, (len(keep) + cols - 1) // cols)
+        sheet = Image.new("RGB", (cols * w, rows * (h + 36)), "white"); d = ImageDraw.Draw(sheet)
+        for i, m in enumerate(keep):
+            x, y = (i % cols) * w, (i // cols) * (h + 36)
+            if m["thumb"]:
+                tp = os.path.join(WORK, "thumb.jpg")
+                if _fetch(m["thumb"], tp, tries=2):
+                    try:
+                        im = Image.open(tp).convert("RGB"); im.thumbnail((w, h)); sheet.paste(im, (x, y))
+                    except Exception: pass
+            d.text((x + 3, y + h + 2), f"{i+1}. {m['name'][:30]}", fill="black")
+            d.text((x + 3, y + h + 18), f"{m['license']}  {m['faces']} faces  {m['uid'][:8]}", fill="gray")
+        slug = re.sub(r"[^a-z0-9]+", "_", q.lower()).strip("_")
+        sheet.save(os.path.join(stage, f"{slug}.jpg"), quality=85)
+        print(f"{q}: {len(keep)} open-licence candidates")
+    json.dump(found, open(os.path.join(stage, "candidates.json"), "w"), indent=1)
+    return _finish(stage, dest_name, "sketchfab search")
+
+def send_sketchfab(uids, name="sketchfab-models"):
+    """Download chosen Sketchfab models (GLB when offered, else glTF zip) with your SKETCHFAB_TOKEN secret."""
+    token = _secret("SKETCHFAB_TOKEN")
+    if not token:
+        print("Add your Sketchfab API token as a Colab secret called SKETCHFAB_TOKEN first."); return
+    dest_name, stage = _new_stage(name)
+    credits = ["# Credits\n"]
+    for uid in uids:
+        try:
+            meta = _get_json(f"https://api.sketchfab.com/v3/models/{uid}")
+            lic = (meta.get("license") or {})
+            dl = _get_json(f"https://api.sketchfab.com/v3/models/{uid}/download", {"Authorization": "Token " + token})
+        except Exception as e:
+            print("FAILED", uid, e); continue
+        slug = re.sub(r"[^a-z0-9]+", "_", meta.get("name", uid).lower()).strip("_")[:40] + "_" + uid[:6]
+        pick = dl.get("glb") or dl.get("gltf")
+        ext = ".glb" if dl.get("glb") else ".zip"
+        print("Downloading", meta.get("name"), f"({lic.get('label', '')})")
+        if _fetch(pick["url"], os.path.join(stage, "sketchfab", slug + ext)):
+            credits.append(f"- {meta.get('name')} by {(meta.get('user') or {}).get('displayName')} — {lic.get('label', '')} — {meta.get('viewerUrl')}")
+    open(os.path.join(stage, "sketchfab", "CREDITS.md"), "w").write("\n".join(credits) + "\n")
+    return _finish(stage, dest_name, "sketchfab")
+
+def send_blendswap(ids, name="blendswap"):
+    """Download Blend Swap blends by id (the number in blendswap.com/blend/<id>) using your account.
+    Uses BLENDSWAP_COOKIE if set (copy the Cookie header from your logged-in browser), else signs in with
+    BLENDSWAP_EMAIL and BLENDSWAP_PASSWORD. Only CC0 and CC-BY blends are kept."""
+    import http.cookiejar, urllib.request, urllib.parse, html
+    jar = http.cookiejar.CookieJar()
+    op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
+    ua = {"User-Agent": "Mozilla/5.0 (file-transfer)"}
+    cookie = _secret("BLENDSWAP_COOKIE")
+    def get(url, data=None, extra=None):
+        h = dict(ua); h.update(extra or {})
+        if cookie: h["Cookie"] = cookie
+        return op.open(urllib.request.Request(url, data=data, headers=h), timeout=120)
+    if not cookie:
+        email, pw = _secret("BLENDSWAP_EMAIL"), _secret("BLENDSWAP_PASSWORD")
+        if not (email and pw):
+            print("Add BLENDSWAP_EMAIL and BLENDSWAP_PASSWORD (or BLENDSWAP_COOKIE) as Colab secrets first."); return
+        page = get("https://blendswap.com/login").read().decode("utf-8", "ignore")
+        form = next((f for f in re.findall(r"<form[^>]*>.*?</form>", page, re.S | re.I) if 'type="password"' in f), None)
+        if not form:
+            print("Couldn't find the login form; use BLENDSWAP_COOKIE instead."); return
+        action = html.unescape(re.search(r'action="([^"]*)"', form).group(1) or "/login")
+        fields = {}
+        for inp in re.findall(r"<input[^>]*>", form, re.I):
+            n = re.search(r'name="([^"]+)"', inp); t = re.search(r'type="([^"]+)"', inp); v = re.search(r'value="([^"]*)"', inp)
+            if not n: continue
+            t = (t.group(1) if t else "text").lower()
+            if t == "password": fields[n.group(1)] = pw
+            elif t in ("email",) or "email" in n.group(1).lower(): fields[n.group(1)] = email
+            elif t in ("hidden", "checkbox") and v: fields[n.group(1)] = html.unescape(v.group(1))
+        get(urllib.parse.urljoin("https://blendswap.com/login", action), urllib.parse.urlencode(fields).encode(),
+            {"Content-Type": "application/x-www-form-urlencoded", "Referer": "https://blendswap.com/login"})
+    dest_name, stage = _new_stage(name)
+    credits = ["# Credits\n"]
+    for bid in ids:
+        page = get(f"https://blendswap.com/blend/{bid}").read().decode("utf-8", "ignore")
+        title = html.unescape(re.search(r"<title>(.*?)</title>", page, re.S).group(1)).split(" - Free")[0].strip()
+        lic = "CC-0" if re.search(r"CC-?0", page) else ("CC-BY" if re.search(r"CC-BY(?!-NC)", page) else "other")
+        author = (re.search(r'/profile/\d+"[^>]*>\s*([^<]+)<', page) or [None, ""])[1].strip()
+        if lic == "other":
+            print("Skipping", bid, title, "(not CC0 or CC-BY)"); continue
+        r = get(f"https://blendswap.com/blend/{bid}/download")
+        if "text/html" in (r.headers.get("Content-Type") or ""):
+            print("Login didn't work for", bid, "— try BLENDSWAP_COOKIE"); continue
+        fname = re.search(r'filename="?([^";]+)', r.headers.get("Content-Disposition") or "")
+        fname = fname.group(1) if fname else f"blend_{bid}.zip"
+        os.makedirs(os.path.join(stage, "blendswap"), exist_ok=True)
+        with open(os.path.join(stage, "blendswap", f"{bid}_{fname}"), "wb") as w: shutil.copyfileobj(r, w, 8 << 20)
+        credits.append(f"- {title} by {author} — {lic} — https://blendswap.com/blend/{bid}")
+        print("Got", bid, title, lic)
+    open(os.path.join(stage, "blendswap", "CREDITS.md"), "w").write("\n".join(credits) + "\n")
+    return _finish(stage, dest_name, "blendswap")
