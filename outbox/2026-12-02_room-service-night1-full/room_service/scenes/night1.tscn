@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/kitchen.tscn" id="1_k"]
+[ext_resource type="Script" path="res://scripts/night/night1.gd" id="2_n"]
+
+[node name="Kitchen" instance=ExtResource("1_k")]
+
+[node name="Night1" type="Node3D" parent="."]
+script = ExtResource("2_n")
