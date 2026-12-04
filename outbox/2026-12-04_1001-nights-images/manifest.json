@@ -1,0 +1,43 @@
+{
+  "name": "2026-12-04_1001-nights-images",
+  "source": "Claude",
+  "created": "2026-12-04T18:28:42",
+  "note": "Public-domain 1001 Nights illustration zips (Dulac, Parrish, Harvey) that were over the Drive connector's size limit. Move into Drive folder '1001 Nights - Game Research/G - Visual References'.",
+  "files": [
+    {
+      "path": "Dulac - Stories from the Arabian Nights plates (part 1 of 3).zip",
+      "bytes": 9022133,
+      "sha256": "4ec5e07f54b4597d355c278ac44a5f96806bc4990fe1362ff7d17fb47f2af439"
+    },
+    {
+      "path": "Dulac - Stories from the Arabian Nights plates (part 2 of 3).zip",
+      "bytes": 8983154,
+      "sha256": "e042110d66bc8b4f32fec5bfa40f1a4d6d876baa23b6fddadc9d1077385f94f3"
+    },
+    {
+      "path": "Maxfield Parrish - Arabian Nights 1909 (part 1 of 3).zip",
+      "bytes": 9069957,
+      "sha256": "ae0a4027198198b322f6c6afc429da97e9336c2087ef75bd40d689cbd2524cc0"
+    },
+    {
+      "path": "Maxfield Parrish - Arabian Nights 1909 (part 2 of 3).zip",
+      "bytes": 7874432,
+      "sha256": "7705075ee080c10d2da2e108eb3281da4beb340ed4893c315a34e8051df2edc9"
+    },
+    {
+      "path": "Maxfield Parrish - Arabian Nights 1909 (part 3 of 3).zip",
+      "bytes": 7785800,
+      "sha256": "4511aab1cad3db77d24a69eddbe5d3240f72bded2b8367091e72cdfb98c2c0be"
+    },
+    {
+      "path": "README.md",
+      "bytes": 370,
+      "sha256": "24e446324c80cc411a55041cc3ec38761bd56cf2e1c9660eab8aee2592b3eb8d"
+    },
+    {
+      "path": "William Harvey - Lane edition engravings (part 1 of 2).zip",
+      "bytes": 8972639,
+      "sha256": "010159176b2cc9f1cb712c0ba865c1645a6ca872312d571463e503e251a588da"
+    }
+  ]
+}
