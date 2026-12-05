@@ -1,0 +1,62 @@
+{
+  "name": "2026-12-05_05-production-checkpoints-and-review",
+  "source": "05 \u2022 Production checkpoints and review",
+  "created": "2026-12-05T16:17:37",
+  "files": [
+    {
+      "path": "03 Storytelling chamber/Chamber-rebuild-scripts.zip",
+      "bytes": 7243,
+      "sha256": "6219af83166173915e18f0fdfdd26865fd03986c64813d3aef1373fb669feb6d"
+    },
+    {
+      "path": "03 Storytelling chamber/Chamber-v03-previews.zip",
+      "bytes": 5910749,
+      "sha256": "6286fb91f544b8ca360506506f4926383b0ce726617c48d465f06954f0a64790"
+    },
+    {
+      "path": "03 Storytelling chamber/Storytelling-Chamber-v04-review.blend",
+      "bytes": 24655435,
+      "sha256": "f8f0cf9097ab30af0ee57014c8f15d6930447a0e6739faa609a47ec3ca5d9dd8"
+    },
+    {
+      "path": "03 Storytelling chamber/Storytelling-Chamber-v03-WIP.blend",
+      "bytes": 24646342,
+      "sha256": "160f93001f0eb6310d5e8c30db09ff0dc68ce107190d6b0355cfed7eaf857996"
+    },
+    {
+      "path": "02 Dunyazad and Shahryar/Turnaround-prompts.txt",
+      "bytes": 3638,
+      "sha256": "90fee0e6a4e27f3d8815a2f747c512a58e7a281fda6597069fea98907535b0c5"
+    },
+    {
+      "path": "02 Dunyazad and Shahryar/Shahryar-head-v01.png",
+      "bytes": 2258289,
+      "sha256": "e92ec11749b1fd8ff00d415ff6a5000bbdabe651d7e55f2a305f1868ea9f052e"
+    },
+    {
+      "path": "02 Dunyazad and Shahryar/Dunyazad-head-v01.png",
+      "bytes": 2222293,
+      "sha256": "efa1448081c6913865037e6d37c97c8eaf5b57ef54ba6298dccf51d5b88f4045"
+    },
+    {
+      "path": "02 Dunyazad and Shahryar/Dunyazad-body-v01.png",
+      "bytes": 2169686,
+      "sha256": "7fd30aaf217fd669a92030150f3e857c175091d17fe2c86c1506857521962731"
+    },
+    {
+      "path": "02 Dunyazad and Shahryar/Shahryar-body-v01.png",
+      "bytes": 2320187,
+      "sha256": "c0a280853a7b1757593c90d1a78b0e6dc6b451fdc541c429f55eee4cbe5bfb3b"
+    },
+    {
+      "path": "01 Shahrazad/Shahrazad-v03-fabric-and-fit-WIP.blend",
+      "bytes": 48105044,
+      "sha256": "a1f8dc41e73739a1e6deeab190ca950140b65c37634fe2527a8512ac90de45d4"
+    },
+    {
+      "path": "01 Shahrazad/Shahrazad-v03-working-scripts.zip",
+      "bytes": 17834,
+      "sha256": "95aea0c18746cce721f74abe09e3abb8c3375b23f90d7a63be5f7cf3e82bb55c"
+    }
+  ]
+}
