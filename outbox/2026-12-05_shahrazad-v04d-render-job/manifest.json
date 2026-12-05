@@ -1,0 +1,13 @@
+{
+  "name": "2026-12-05_shahrazad-v04d-render-job",
+  "source": "Claude",
+  "created": "2026-12-06T00:20:00",
+  "note": "Colab: render('2026-12-05_shahrazad-v04d-render-job')",
+  "files": [
+    {
+      "path": "Shahrazad-v04d.blend",
+      "bytes": 55228456,
+      "sha256": "799eb5ed9a78303c6d0b1e68c542562542beaf21bb31cc06c4f5ab23a48c6caa"
+    }
+  ]
+}
