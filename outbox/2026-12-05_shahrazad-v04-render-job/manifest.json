@@ -1,0 +1,13 @@
+{
+  "name": "2026-12-05_shahrazad-v04-render-job",
+  "source": "Claude",
+  "created": "2026-12-05T22:39:53",
+  "note": "Shahrazad v04 WIP for GPU render in Colab: render('2026-12-05_shahrazad-v04-render-job')",
+  "files": [
+    {
+      "path": "Shahrazad-v04-WIP.blend",
+      "bytes": 55426264,
+      "sha256": "bd39dfc01112aa7c18397fde9c3ea921d122198af0a670b8737e512d1b554705"
+    }
+  ]
+}
