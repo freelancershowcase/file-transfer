@@ -1,0 +1,447 @@
+{
+  "name": "2026-12-05_j---the-nights-we-tell---game-development",
+  "source": "J - The Nights We Tell - Game Development",
+  "created": "2026-12-05T07:24:00",
+  "files": [
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/The-Nights-We-Tell-Storytelling-Chamber.zip",
+      "bytes": 34592738,
+      "sha256": "fd0d4e247cec4eb570de1eddec8e6eecf8c827ade6adb03f3f7f49320d26b521"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/Storytelling-Chamber.blend",
+      "bytes": 7697976,
+      "sha256": "f77dfb95a4d2b08735fc4ae68c311bf99291668d686146acdbabd8884bd03bd7"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/START_HERE.md",
+      "bytes": 3249,
+      "sha256": "feff81cd7d06aea4a1908a4f119591806119b4a948daf8eb761abb8f976d5d08"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/Prop-Inventory.tsv",
+      "bytes": 1678,
+      "sha256": "c87da6002542220d9704c3e091947ce39538005f36eb8b803d3ccf9100bcfb6a"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/27b-Second-Wall-Lantern.blend",
+      "bytes": 103954,
+      "sha256": "73581bd7645128c3a8091a7e7b3bbc0bc962cbc1ecd4fd0424d12bbb322dcea9"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/27-Wall-Lantern.blend",
+      "bytes": 104490,
+      "sha256": "14c1e39be7d81fe4f111a5f1c68cb1b63b6a28198d6ca3158e931c4df405c0a7"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/28-Shahryar-Leather-Slippers.blend",
+      "bytes": 170346,
+      "sha256": "8821843ff662d1e93915fb69373be177c43b35130f64d75baf1f0f5357031f37"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/25-Pierced-Brass-Alcove-Lamp.blend",
+      "bytes": 126557,
+      "sha256": "c1373b3722248fee374f699251d20141722e93e8d58b88a054c1f610910d48b8"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/21-Flatbread.blend",
+      "bytes": 210063,
+      "sha256": "418a707e4bf22768b2ed460f5d6df195a923a5426141990aea04237eef49626e"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/22-Blue-Ceramic-Ewer.blend",
+      "bytes": 155803,
+      "sha256": "a16c837d701450f696fd2f1b94c90ef601f9e6a0b0126ef95d97d8beff002944"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/24-Brass-Oil-Lamp.blend",
+      "bytes": 152423,
+      "sha256": "c9b6a9746252030fef9077d290fae08dbd6642b611401394d8021833f6cb56a5"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/26-Dusk-Window-Backdrop.blend",
+      "bytes": 99113,
+      "sha256": "2791e14f50e98cb7c12dbbf5dcd4542390480f5eace0fc61ae83eb50a3d044bf"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/23-Blossom-Branches-and-Blue-Vase.blend",
+      "bytes": 306670,
+      "sha256": "eb768a4268e403a720a5cce2a5a2483e0605bde37c95d53db136de60bdb1b6e6"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/15-Open-Story-Book.blend",
+      "bytes": 3070990,
+      "sha256": "60f358b95cef5ddbfec2682b51895092abbc0e5061767ace5911c7757af81771"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/18-Open-Pomegranate.blend",
+      "bytes": 304742,
+      "sha256": "7edaf1fa20026b41253d3e63f4e8b194356cfb7b42816bbb8deb5efb0e6c2fa6"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/19-Fresh-Figs.blend",
+      "bytes": 155666,
+      "sha256": "0c2399225e37b55a66e03be9889ce3c48442b416523ef5c8e957384347597603"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/17-Hammered-Golden-Serving-Tray.blend",
+      "bytes": 171797,
+      "sha256": "6c97bc3786d81313dd90b8a0df444842f23a545c7ac4031569ee31072659e3ce"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/16-Carved-Round-Low-Table.blend",
+      "bytes": 141789,
+      "sha256": "55ab97acee969a6af62bf77e4978b601a3a68e52d61c088283f7047343802874"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/20-Dates.blend",
+      "bytes": 108479,
+      "sha256": "442c5940e330433617c13258936fdf63ca7841801f9b7b4149667a0ff6a89f59"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/14-Walnut-Folding-Book-Stand.blend",
+      "bytes": 108107,
+      "sha256": "d5698c36b242ffd596e117141da2379c174b9ae3d48425133ac2271ece55deb7"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/13-Listener-Floor-Cushion.blend",
+      "bytes": 419516,
+      "sha256": "5f863dcc662aa27b9c6285698850f8af674c6cff16b1d5a3f35e39c12bddfc26"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/10-Gold-Daybed-Bolster.blend",
+      "bytes": 350396,
+      "sha256": "36c54ae5b5b597df9fc229ba6f7c0f433fc5d9144432c8c01d6300c2e1aa27ab"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/11-Indigo-Court-Rug.blend",
+      "bytes": 2166191,
+      "sha256": "3f977d58dba44dc065fc74ee4be0c638679a43a0323a11fa9b98bd611da6a20c"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/09-Royal-Walnut-Daybed.blend",
+      "bytes": 463874,
+      "sha256": "05627481e077205b0c4e07634ddb27a8ac8c7ffe9997c4183f5e083f5b915f10"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/12-Shahrazad-Floor-Cushions.blend",
+      "bytes": 433491,
+      "sha256": "407c0ea7eba5b2274eb2fa91b3449387b197292801735468b334e0d8e690d571"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/08-Floral-Vase-Chest.blend",
+      "bytes": 133109,
+      "sha256": "ad8bb41d9581c87b064a650cc8ce01d3a087107dad1ee8198e476ae7ec670ccf"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/06-Built-in-Walnut-Bookcase.blend",
+      "bytes": 218140,
+      "sha256": "765c07e93bd14e470d591f859ec82bc960a82e001d63ca1251cbe40f5fa11578"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/04-Pointed-Lattice-Window.blend",
+      "bytes": 124048,
+      "sha256": "639c46d03690539d49bfab9a88d86b991277db22c1c2ee25f0c73d659a3bd4cc"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/07-Cedar-Chest.blend",
+      "bytes": 132924,
+      "sha256": "6b7159eb85c65ed80f41866b6add456c5ceeadfa78be853937d6054481bc8f76"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/05-Carved-Double-Door.blend",
+      "bytes": 119465,
+      "sha256": "eead0d71306ee00574bd24dfa89a145453c8b7df00ab8886d806c60676019900"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/03-Exposed-Timber-Ceiling.blend",
+      "bytes": 113241,
+      "sha256": "2f7a25143b0ce1956c7fb2600ae80f78e54f95adbde6a79c81a1ac221be45f44"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/01-Limestone-Floor.blend",
+      "bytes": 167591,
+      "sha256": "cf7d308f12d98cfb5f5a6753ec1d0fd7c583994f195ab57596ba3a1b2a2033ae"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/02-East-Wall.blend",
+      "bytes": 181203,
+      "sha256": "fcc6f0a963ca15ae9ee7f51dc119c9e28900132380258e7efbd5175b3f7542be"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/02-South-Wall.blend",
+      "bytes": 177983,
+      "sha256": "3b1ad17139d9af507e0789e9b680fbe7e60e6fdd15ecefeef726d5eba7165df8"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/02-West-Wall.blend",
+      "bytes": 181493,
+      "sha256": "6dbe9ae76acb508816a82a392ddc34546a4b8e7b6d13a7f44763f1ddc64df7f5"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/01 Editable Assets/02-North-Wall.blend",
+      "bytes": 182832,
+      "sha256": "54f5071849093fd566c3b97aa89ceba6123d06cfc14afe1f9d4762a363a91034"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/02 Blender Renders/03-Reverse-Daybed.png",
+      "bytes": 2127561,
+      "sha256": "fc8b0b283f34729cc6c579d5ef27b2ce5f48547639d4775d164bae1d4ed7f92a"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/02 Blender Renders/04-Golden-Tray-Detail.png",
+      "bytes": 2093054,
+      "sha256": "e989434eb1aafc6831c84ce85e855f4d5e35b161a4f94aabf187e035caef9a1c"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/02 Blender Renders/02-Gameplay-Book.png",
+      "bytes": 1900462,
+      "sha256": "1caaeb03b298828ac90db83b97d471c75a8f9499c09157f0ebfe0592f4cd6971"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/02 Blender Renders/01-Doorway.png",
+      "bytes": 1898514,
+      "sha256": "79a200abd98e993a084a36f1901c8cf64e9dbc970d0d408765c8920db5ea5f9f"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/03 Approved Stills/Approved-Doorway.png",
+      "bytes": 2709263,
+      "sha256": "5863012e7583d56a85c6e53f8a7d28319e9ad97695e15a4a4ab76d910a07179a"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/03 Approved Stills/Approved-Gameplay.png",
+      "bytes": 2927134,
+      "sha256": "4cfdcd11eb7436581fdf52c6bff70644ed9ffe2a055f64c1a791b3181614806d"
+    },
+    {
+      "path": "06 Storytelling Chamber - Blender Environment/03 Approved Stills/Approved-Reverse.png",
+      "bytes": 2446974,
+      "sha256": "ca13b7a215c8419d8859c64805c54f8dce752c8d53162d500b630d323eb1df0b"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/05 Shahrazad v02 - Reference rebuild/Shahrazad-v02-Godot.glb",
+      "bytes": 14903344,
+      "sha256": "66ea741bd6e7bada638ce7a5f8d26cc97e44f7ad726430c7d0509e1ed83d0f6d"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/05 Shahrazad v02 - Reference rebuild/Blender Parts/Append_Shahrazad_Parts.py",
+      "bytes": 2698,
+      "sha256": "5367441e7a9913f37618ac1e4f559b8a0e3d3c24ce7fc541cdf7a71143ab77cd"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/05 Shahrazad v02 - Reference rebuild/Blender Parts/08_Leather_Slippers.blend",
+      "bytes": 289783,
+      "sha256": "6a128c67936cf0474e99764fdeaefacf3c09acc3a3588785e4e2df180f22be7f"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/05 Shahrazad v02 - Reference rebuild/Blender Parts/07_Underlayers.blend",
+      "bytes": 943246,
+      "sha256": "5bad5185ed904372132bac09847394ab5148caca92555397858623bdcf1d2058"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/05 Shahrazad v02 - Reference rebuild/Blender Parts/06_Wrap_Robe.blend",
+      "bytes": 1486983,
+      "sha256": "29346a333751213b56b66c2bb55d3743b5066c502f439cf0207297b8768dcb35"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/05 Shahrazad v02 - Reference rebuild/Blender Parts/05_Removable_Scarf.blend",
+      "bytes": 2563289,
+      "sha256": "5ba4d1920914dc04395ad1162d3d8c6bfb3a8b1cc6ef32dc641dfd2e705cedab"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/05 Shahrazad v02 - Reference rebuild/Blender Parts/04_Loose_Waves.blend",
+      "bytes": 2592379,
+      "sha256": "28043e9b914705f1c0a79c6ae36d8b786efa1807e6358bf7c708a7612745cd85"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/05 Shahrazad v02 - Reference rebuild/Blender Parts/03_Body_and_Hands.blend",
+      "bytes": 610535,
+      "sha256": "a535d16092a959fd89991df458cc2da56276c722045f1f5d6b04c6c64e69352b"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/05 Shahrazad v02 - Reference rebuild/Blender Parts/02_Head_and_Face.blend",
+      "bytes": 1659531,
+      "sha256": "8cc84e2712ad0712024616ea8de87663fbcedc88fd8ea701815127077e2118c1"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/05 Shahrazad v02 - Reference rebuild/Blender Parts/01_Rig.blend",
+      "bytes": 95007,
+      "sha256": "249deab2d0fde61ac10b8f74123c724ed3ff5e88dc2ac81d2a6cbe370c24b4c3"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/Shahrazad-Blender-Kit-v01.zip",
+      "bytes": 38986784,
+      "sha256": "d34f4228972d5fc68a48828829f2941ca7617ee6d142ee7279fd3a100bc5a2ba"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/START_HERE.md",
+      "bytes": 4588,
+      "sha256": "65db99c101e41535656c741cb9fc082cfc06c80de882c3bf71928b760c3eb9e4"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/03 Editable Blender Parts/Append_Shahrazad_Parts.py",
+      "bytes": 2698,
+      "sha256": "5367441e7a9913f37618ac1e4f559b8a0e3d3c24ce7fc541cdf7a71143ab77cd"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/03 Editable Blender Parts/08_Leather_Slippers.blend",
+      "bytes": 290803,
+      "sha256": "2364f42900ccfcf19a520758d6b9bed82e0b62ee48d0c6ad1da40291598e0a42"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/03 Editable Blender Parts/04_Loose_Waves.blend",
+      "bytes": 1210062,
+      "sha256": "e71b29a6ae22ba620e353de08864c404b9a17ad00dc39cb6650441c5e107a117"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/03 Editable Blender Parts/07_Underlayers.blend",
+      "bytes": 361336,
+      "sha256": "1111b84e9e2dea186a3d4fb2616f12993f1f6f0ece688a19ee8bfad9382238d7"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/03 Editable Blender Parts/05_Removable_Scarf.blend",
+      "bytes": 461116,
+      "sha256": "4c785a6995e191dbed4c9b4bddce683a42054a2c8644bb008d3d4a35ea276058"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/03 Editable Blender Parts/06_Wrap_Robe.blend",
+      "bytes": 951860,
+      "sha256": "92e92abf58c34351b3f3ebf958c2c1b5da454a1b0f9a7b59374f987b6b9725a6"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/03 Editable Blender Parts/03_Body_and_Hands.blend",
+      "bytes": 442157,
+      "sha256": "f7713f5d0fab7820c5af406083957d05a376183ac2fb7b868d17e7946609f443"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/03 Editable Blender Parts/02_Head_and_Face.blend",
+      "bytes": 1250735,
+      "sha256": "46ad339572666a74d9e74caa863eb07cc0c5fe0ee70edc76188b4060250f2918"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/03 Editable Blender Parts/01_Rig.blend",
+      "bytes": 94587,
+      "sha256": "085895484298670b009efa7d31ccac4409d8502c0c74ef41f97a5397a03e8793"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/03 Editable Blender Parts/00_Shahrazad_Assembly-Preview.blend",
+      "bytes": 4466785,
+      "sha256": "821c9f72763639296d27a4f2f98d7ca0c70ebbe71ea63d84d09649d299c7a04e"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/04 Godot Export and Model Previews/Shahrazad-Model-Scarf-Off.png",
+      "bytes": 3333421,
+      "sha256": "0831572215b5615c8533dcc42e60bf58df61ee27cc598c216f2d857ca2620720"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/04 Godot Export and Model Previews/Shahrazad-Model-Face.png",
+      "bytes": 2543294,
+      "sha256": "ac336be41e9b1930e47128b07204c8a300097ca2c4d9a9d4856f3894551fc34d"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/04 Godot Export and Model Previews/Shahrazad-Seated-Pose.png",
+      "bytes": 948284,
+      "sha256": "fd791429805587edaf9937b6120d5f27944aa035086d847c9c52d2adeac9f8e0"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/04 Godot Export and Model Previews/Shahrazad-Model-Turnaround.png",
+      "bytes": 3845231,
+      "sha256": "c842d9a5df6ec083d55f04d800d2ea89efc1e8c1449c6ad0f53b97051e1d10eb"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/04 Godot Export and Model Previews/Shahrazad-Godot.glb",
+      "bytes": 9815504,
+      "sha256": "3f1c0b12670791d501f47053c77c5e4748d566d5e0a7121031d3d71ef7f155d7"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/02 Character Sheets/Shahrazad-Loose-Hair-Turnaround.png",
+      "bytes": 2204621,
+      "sha256": "9c2f7c3700ccbffc970026fa58dd2dd37a5653691a412949f175243c40a62cdb"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/02 Character Sheets/Shahrazad-Full-Body-Turnaround.png",
+      "bytes": 2373067,
+      "sha256": "0c7a50d841794eb700200d16581477606cbabc9500951136285ef0f64ed38df7"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/02 Character Sheets/Shahrazad-Head-Turnaround-v01.png",
+      "bytes": 2376266,
+      "sha256": "6e9ea4de06ad3310fe82cb1d3e528e7764981879c86c5ff142949fedec714642"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/01 Approved Scene References/Shahrazad-03-Doorway-Wide.png",
+      "bytes": 2709263,
+      "sha256": "5863012e7583d56a85c6e53f8a7d28319e9ad97695e15a4a4ab76d910a07179a"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/01 Approved Scene References/Shahrazad-01-Gameplay-Profile.png",
+      "bytes": 2927134,
+      "sha256": "4cfdcd11eb7436581fdf52c6bff70644ed9ffe2a055f64c1a791b3181614806d"
+    },
+    {
+      "path": "05 Shahrazad - Character Assets/01 Approved Scene References/Shahrazad-02-Kings-Reverse-Angle.png",
+      "bytes": 2446974,
+      "sha256": "ca13b7a215c8419d8859c64805c54f8dce752c8d53162d500b630d323eb1df0b"
+    },
+    {
+      "path": "04 Chapter Slate and Branch Scripts/03_Tawaddud.docx",
+      "bytes": 97482,
+      "sha256": "73847f6ba332746964deeacafec0199c7dd23aa37c43ff93c65a9f41575793eb"
+    },
+    {
+      "path": "04 Chapter Slate and Branch Scripts/02_The_Talking_Bird.docx",
+      "bytes": 92796,
+      "sha256": "779fcf727d2e5de0903ba20cd7615ba36ded2a3f94c1d5c966667a0056c93b77"
+    },
+    {
+      "path": "04 Chapter Slate and Branch Scripts/04_Ali_Shar_and_Zumurrud.docx",
+      "bytes": 88124,
+      "sha256": "88d7781cf911e92305accbe166d03a74490331662dd95fb74fa10991c126a3bf"
+    },
+    {
+      "path": "04 Chapter Slate and Branch Scripts/01_Ali_Baba_and_the_Forty_Thieves.docx",
+      "bytes": 78767,
+      "sha256": "b0bd6c4972735d85f9081e81970344f26d8b8a41ad6fd42741f9b3298d0af56e"
+    },
+    {
+      "path": "04 Chapter Slate and Branch Scripts/00_Chapter_Slate.docx",
+      "bytes": 40026,
+      "sha256": "a4c1694963a48171aa0c1800fe0aa6e220b2cc124287c3c02f6ad5f6b5cdb7e9"
+    },
+    {
+      "path": "04 Chapter Slate and Branch Scripts/Chapter_Choice_Index.csv",
+      "bytes": 49804,
+      "sha256": "803ff63b2d15f6cfe718c70fc5412bac7d435e260baf7b0c9d062ae896c82374"
+    },
+    {
+      "path": "04 Chapter Slate and Branch Scripts/Chapter_Paths_and_Source_Passages.json",
+      "bytes": 1429327,
+      "sha256": "01b4f3e34b996889a07dd847848146b7d079b8f82918bfd90b274fed53e043b5"
+    },
+    {
+      "path": "01 The Nights We Tell - Game Design.docx",
+      "bytes": 13976,
+      "sha256": "99e84d7c00ac4358933506ce99421a0d4cd4cc30638091e7cda566088d0831c0"
+    },
+    {
+      "path": "02 Badoura - Branch Script and Art Direction.docx",
+      "bytes": 13681,
+      "sha256": "ac27e902883cd909a9e0718dd74917cdccd6fe73b3b8bea16297827c01c1ddee"
+    },
+    {
+      "path": "Badoura-Mixed-Tellings.html",
+      "bytes": 205445,
+      "sha256": "375f3fd83acd2935582a1b8efdbf63fc3a164d7e71266bef2481a44776bcbeed"
+    },
+    {
+      "path": "03 Badoura - Complete Story and Branch Script.docx",
+      "bytes": 89977,
+      "sha256": "2a29ee58e90bff9bc3092610729079c4a9445f6261c5e9fd25d3c425123f6aca"
+    },
+    {
+      "path": "The-Nights-We-Tell-Badoura.html",
+      "bytes": 17857,
+      "sha256": "0068ed567f9229fd1d5815d0dfa71b6dac0b19d53737ae056eaaa84c57d726be"
+    }
+  ]
+}
