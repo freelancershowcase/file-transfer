@@ -1,0 +1,52 @@
+{
+  "name": "2026-12-06_characters-v1",
+  "source": "Claude",
+  "created": "2026-12-06T02:10:00",
+  "note": "Colab: render('2026-12-06_characters-v1') to render; section 2 copies it to Drive",
+  "files": [
+    {
+      "path": "00 Read me.md",
+      "bytes": 1005,
+      "sha256": "55a7ceaccbb895a036bd0d49ce2c557f249d2ae55e1baf7c5868770c1d0c29f1"
+    },
+    {
+      "path": "Dunyazad-v03.blend",
+      "bytes": 55202986,
+      "sha256": "b7b910e43366fd008f6d124f057af25f31696762ec259a28aced6bdd8d3aacb3"
+    },
+    {
+      "path": "Shahrazad-v06.blend",
+      "bytes": 54948278,
+      "sha256": "7164544764c4b994be5a2f5c167a94d86e9d4c2ec538d399cea5b5dc4e1406c8"
+    },
+    {
+      "path": "Shahryar-v02.blend",
+      "bytes": 112675211,
+      "sha256": "e0b19313808bf950939b1ad9c57a81f9959cbdbadd12c7c895c72a019dd087ad",
+      "parts": [
+        "Shahryar-v02.blend.part001",
+        "Shahryar-v02.blend.part002"
+      ]
+    },
+    {
+      "path": "glb/Dunyazad-v03.glb",
+      "bytes": 68704508,
+      "sha256": "890896f878c7a8c0ea42801eb2d3644ec77cf32646cc9d1a5164c5173c07cd22"
+    },
+    {
+      "path": "glb/Shahrazad-v06.glb",
+      "bytes": 71385636,
+      "sha256": "7b960cb439a483c3c5b139b803250c99fb8325f96f97f94a30c653f86dd30a5c"
+    },
+    {
+      "path": "glb/Shahryar-v02.glb",
+      "bytes": 92493732,
+      "sha256": "68065b9b9b0b21bd7fb408b95eebb1a0d409093246682a23588c08393fe4b8af"
+    },
+    {
+      "path": "previews/All-characters-clay-check.png",
+      "bytes": 281990,
+      "sha256": "ed1a7957e62f3a4b47e20b839d8b897641bfd57558abb0abf31722d2bbfb85f0"
+    }
+  ]
+}
