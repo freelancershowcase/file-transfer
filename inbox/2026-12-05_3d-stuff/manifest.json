@@ -1,0 +1,82 @@
+{
+  "name": "2026-12-05_3d-stuff",
+  "source": "3d stuff",
+  "created": "2026-12-05T11:53:47",
+  "files": [
+    {
+      "path": "wooden_gate_2k.gltf.zip",
+      "bytes": 10564013,
+      "sha256": "a02274e0ae2c34b6a932143716798e7465f71bd993d9724c6b1b7f4c4a561d5f"
+    },
+    {
+      "path": "wood_trunk_wall_2k.gltf.zip",
+      "bytes": 9911106,
+      "sha256": "c40e6601a68a0640613879e0129f3b718a5a005c07dde9642c3dca32790e1fbd"
+    },
+    {
+      "path": "wooden_panels_2k.gltf.zip",
+      "bytes": 9113224,
+      "sha256": "f4805159ce614e8403ae7fb6e9f072fde9f17c5c4f6abb506b9ce6d8d238310b"
+    },
+    {
+      "path": "old_wooden_floor_02_2k.gltf.zip",
+      "bytes": 10153047,
+      "sha256": "158786fbf64e8a02cd297fb2ea8998658f7498d6765c1d56015dd5da5e31c1d2"
+    },
+    {
+      "path": "white_plaster_02_2k.gltf.zip",
+      "bytes": 9926173,
+      "sha256": "2b4891a05d0fe68b5aeda1b9e6d792c121dea258ed39b55df2dab5464068c076"
+    },
+    {
+      "path": "persian_malayer_carpet.zip",
+      "bytes": 14524613,
+      "sha256": "2a1b1c1f83a00757b4d2f8b541ef82064dc6c553b21704561d4a8660d05f1d47"
+    },
+    {
+      "path": "Hair.blend",
+      "bytes": 6782088,
+      "sha256": "624a86d20a65a43f469b30464670337259ed4b70001809ae7ba9e3e342a67d31"
+    },
+    {
+      "path": "Texture.rar",
+      "bytes": 3773195,
+      "sha256": "45929dc4e21df1ef55a17863eb06230c2bfdcf6757ba1ec407435a6debca1a7f"
+    },
+    {
+      "path": "hair_cards_fbx.zip",
+      "bytes": 28896535,
+      "sha256": "a7d072b774ae2823fa41bd92f43c4d19e6637a1756256ef6acbbdf9566474479"
+    },
+    {
+      "path": "leather_red_03_2k.gltf.zip",
+      "bytes": 10306344,
+      "sha256": "1a598152600ab87a436effdb95c1163019b05b636fbf2b85d72a2b88a360f75a"
+    },
+    {
+      "path": "Metal042A_2K-JPG.zip",
+      "bytes": 9438650,
+      "sha256": "bc0b44566026271d4b162252186d051425f5ec3d5b04e61196788f99f6f90f2d"
+    },
+    {
+      "path": "floral_jacquard_2k.gltf.zip",
+      "bytes": 28025127,
+      "sha256": "a656ab105d928d83dcf219d1f8431cc5ecf52cb8ccb936e9c1a4c54cd8054ed3"
+    },
+    {
+      "path": "Fabric016_2K-JPG.zip",
+      "bytes": 25250967,
+      "sha256": "258c4060fcb12e4de44cacff09ce6c177869ee7ee91a31e76fc1fec51444f718"
+    },
+    {
+      "path": "6b0f06144a160.rar",
+      "bytes": 3850725,
+      "sha256": "cfc177c68d4c0e0943b8a3acb3b5955f5461e7cdac0f0f635b9ca45ea8d4f05c"
+    },
+    {
+      "path": "6b0efe4f62c0a.rar",
+      "bytes": 54419918,
+      "sha256": "a98453a096892470f02f400e7c2a8cd2e9bed86bdaff1f0291e53c5d653ea0df"
+    }
+  ]
+}
