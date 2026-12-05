@@ -1,14 +1,18 @@
 {
- "files": [
-  {
-   "path": "Dunyazad-v01-clothes.blend",
-   "bytes": 60952233,
-   "sha256": "b259414edbc7c4fd60d76063b83d36f79420df7cef016568a85d60ac0168ba25"
-  },
-  {
-   "path": "Shahryar-v01-clothes.blend",
-   "bytes": 61052273,
-   "sha256": "2f32685052c1eb3a9a7376009ccb951c8ca3d1bd412d72b7873ca2a77bf4e93d"
-  }
- ]
+  "name": "2026-12-05_sisters-king-clothes-render-job",
+  "source": "Claude",
+  "created": "2026-12-05T23:55:00",
+  "note": "Colab: render('2026-12-05_sisters-king-clothes-render-job', 'body_front,body_threeq,body_profile,body_back')",
+  "files": [
+    {
+      "path": "Dunyazad-v01-clothes.blend",
+      "bytes": 60952233,
+      "sha256": "b259414edbc7c4fd60d76063b83d36f79420df7cef016568a85d60ac0168ba25"
+    },
+    {
+      "path": "Shahryar-v01-clothes.blend",
+      "bytes": 61052273,
+      "sha256": "2f32685052c1eb3a9a7376009ccb951c8ca3d1bd412d72b7873ca2a77bf4e93d"
+    }
+  ]
 }
