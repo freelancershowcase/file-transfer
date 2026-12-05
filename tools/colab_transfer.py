@@ -479,3 +479,46 @@ def send_blendswap(ids, name="blendswap"):
         print("Got", bid, title, lic)
     open(os.path.join(stage, "blendswap", "CREDITS.md"), "w").write("\n".join(credits) + "\n")
     return _finish(stage, dest_name, "blendswap")
+
+
+def _blender():
+    """Blender 4.5 LTS for Linux, downloaded once per Colab session."""
+    import urllib.request, glob
+    found = glob.glob("/content/blender-4.5*/blender")
+    if found: return found[0]
+    idx = urllib.request.urlopen("https://download.blender.org/release/Blender4.5/").read().decode()
+    vers = sorted(set(re.findall(r"blender-(4\.5\.\d+)-linux-x64\.tar\.xz", idx)), key=lambda v: [int(x) for x in v.split(".")])
+    v = vers[-1]; tar = f"/content/blender-{v}.tar.xz"
+    print("Downloading Blender", v, "...")
+    run(f"wget -q -O {tar} https://download.blender.org/release/Blender4.5/blender-{v}-linux-x64.tar.xz")
+    run(f"tar -xf {tar} -C /content && rm {tar}")
+    return glob.glob("/content/blender-4.5*/blender")[0]
+
+def render(OUTBOX_FOLDER, views=""):
+    """Render the .blend Claude put in outbox/<OUTBOX_FOLDER> on Colab's GPU and send the PNGs back.
+    In Colab pick Runtime > Change runtime type > T4 GPU first, or it falls back to the slow CPU."""
+    folder = OUTBOX_FOLDER.replace("outbox/", "").strip("/")
+    dest_name, stage = _new_stage(folder + "-renders")
+    src = os.path.join(CLONE, "outbox", folder)
+    jobs = os.path.join(WORK, "jobs", folder); os.makedirs(jobs, exist_ok=True)  # outside the clone, so nothing big gets committed
+    blends = []
+    mf = os.path.join(src, "manifest.json")
+    for item in (json.load(open(mf))["files"] if os.path.exists(mf) else []):
+        if not item["path"].endswith(".blend"): continue
+        out = os.path.join(jobs, os.path.basename(item["path"]))
+        with open(out, "wb") as w:
+            for part in (item.get("parts") or [item["path"]]):
+                with open(os.path.join(src, part), "rb") as r: shutil.copyfileobj(r, w)
+        blends.append(out)
+    if not blends:
+        blends = [os.path.join(dp, f) for dp, _, fs in os.walk(src) for f in fs if f.endswith(".blend")]
+    if not blends: raise RuntimeError("No .blend in outbox/" + folder)
+    blender = _blender()
+    for b in blends:
+        out = os.path.join(stage, os.path.splitext(os.path.basename(b))[0])
+        print("Rendering", os.path.basename(b), "...")
+        p = subprocess.run([blender, "-b", b, "-P", os.path.join(CLONE, "tools", "render_job.py"), "--", out, views],
+                           capture_output=True, text=True)
+        for line in (p.stdout + p.stderr).splitlines():
+            if line.startswith(("rendered", "GPU:", "Error", "Traceback")): print("  ", line)
+    return _finish(stage, dest_name, "colab-render")
