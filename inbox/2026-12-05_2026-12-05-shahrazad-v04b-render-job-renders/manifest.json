@@ -1,0 +1,57 @@
+{
+  "name": "2026-12-05_2026-12-05-shahrazad-v04b-render-job-renders",
+  "source": "colab-render",
+  "created": "2026-12-05T19:31:08",
+  "files": [
+    {
+      "path": "Shahrazad-v04b-WIP/body_back.png",
+      "bytes": 2028068,
+      "sha256": "60f0009a068cc26a1808bbd8c14d3e4b923ae24f899406c938ca3aa8effd74c2"
+    },
+    {
+      "path": "Shahrazad-v04b-WIP/body_front.png",
+      "bytes": 2057622,
+      "sha256": "c1b969ce2b134b303a5ce3286680a434d564f9b34d5f87f3d3b4c9c68263520d"
+    },
+    {
+      "path": "Shahrazad-v04b-WIP/body_profile.png",
+      "bytes": 1903627,
+      "sha256": "c7887e7b7148764871fdf3a443fe48dea327392f95735062e6ead35d37e1b8d0"
+    },
+    {
+      "path": "Shahrazad-v04b-WIP/body_threeq.png",
+      "bytes": 2047109,
+      "sha256": "215840125233ffcc0d449a385b0a9f9a565519c232722fd8bb3f27587770d1c0"
+    },
+    {
+      "path": "Shahrazad-v04b-WIP/head_back.png",
+      "bytes": 1263093,
+      "sha256": "6273b9b0f234350f1522009fca4b321199eb023cb9461a1615f152e9fd86c8a7"
+    },
+    {
+      "path": "Shahrazad-v04b-WIP/head_front.png",
+      "bytes": 1264558,
+      "sha256": "e0e8d093037954ee063b7bebfccdf82463e0c2eb15a774228ad2cbc416682937"
+    },
+    {
+      "path": "Shahrazad-v04b-WIP/head_left34.png",
+      "bytes": 1255732,
+      "sha256": "5898e874b49eabf8f7a23615d196a68629368423748963e5d4b4b5faf590fc86"
+    },
+    {
+      "path": "Shahrazad-v04b-WIP/head_leftprofile.png",
+      "bytes": 1175672,
+      "sha256": "1e87d4fa9c3953301343bd526270b331cabf5c24e85e4120ffc944321037cfff"
+    },
+    {
+      "path": "Shahrazad-v04b-WIP/head_right34.png",
+      "bytes": 1275801,
+      "sha256": "b80d5551414b68fb9b9ed34a00b005ed517c0f0465f4a51b98be64dfda725813"
+    },
+    {
+      "path": "Shahrazad-v04b-WIP/head_rightprofile.png",
+      "bytes": 1203264,
+      "sha256": "f73720fc6682b51f26a991c82de56afbe0bffe90faf9ac5511d004c1f56274bf"
+    }
+  ]
+}
