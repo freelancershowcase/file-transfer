@@ -43,6 +43,15 @@ def light(name, energy, loc, size, color, target):
 
 cam = bpy.data.objects.new('Cam', bpy.data.cameras.new('Cam')); sc.collection.objects.link(cam); sc.camera = cam
 cam.data.lens = 85
+# frame each character by its own height and head position
+arms = [o for o in bpy.data.objects if o.type == 'ARMATURE']
+HEADZ = 1.54; TOP = 1.68
+if arms:
+    a_ = arms[0]; b_ = a_.data.bones.get('Head') or a_.data.bones.get('head')
+    if b_: HEADZ = (a_.matrix_world @ b_.head_local).z
+    t_ = a_.data.bones.get('HeadTop_End')
+    TOP = (a_.matrix_world @ t_.head_local).z if t_ else HEADZ + 0.15
+K = TOP / 1.68
 ANG = {'front': 0, 'profile': 90, 'back': 180, 'threeq': 35, 'left34': 35, 'leftprofile': 90,
        'right34': -35, 'rightprofile': -90}
 lights = []
@@ -50,12 +59,12 @@ for v in VIEWS:
     mode, name = v.split('_', 1)
     for l in lights: bpy.data.objects.remove(l)
     if mode == 'body':
-        target = Vector((0, 0, 0.86)); dist = 5.4; sc.render.resolution_x, sc.render.resolution_y = 800, 2000
+        target = Vector((0, 0, 0.86 * K)); dist = 5.4 * K; sc.render.resolution_x, sc.render.resolution_y = 800, 2000
         lights = [light('Key', 260, (-1.8, -2.6, 2.6), 2.5, (1, .95, .9), (0, 0, 1.1)),
                   light('Fill', 90, (2.4, -2.0, 1.4), 3, (.9, .92, 1), (0, 0, 1.1)),
                   light('Rim', 160, (.5, 2.8, 2.4), 2, (1, .95, .9), (0, 0, 1.1))]
     else:
-        target = Vector((0, 0, 1.52)); dist = 1.9; sc.render.resolution_x, sc.render.resolution_y = 1000, 1000
+        target = Vector((0, 0, HEADZ - 0.02)); dist = 1.9; sc.render.resolution_x, sc.render.resolution_y = 1000, 1000
         lights = [light('Key', 70, (-1.8, -2.6, 2.6), 2.5, (1, .95, .9), (0, 0, 1.55)),
                   light('Fill', 30, (2.4, -2.0, 1.4), 3, (.9, .92, 1), (0, 0, 1.55)),
                   light('Rim', 50, (.5, 2.8, 2.4), 2, (1, .95, .9), (0, 0, 1.55))]

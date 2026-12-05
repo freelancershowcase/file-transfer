@@ -1,0 +1,23 @@
+{
+  "name": "2026-12-06_all-characters-render-job",
+  "source": "Claude",
+  "created": "2026-12-06T01:15:00",
+  "note": "Colab: render('2026-12-06_all-characters-render-job')",
+  "files": [
+    {
+      "path": "Shahrazad-v05.blend",
+      "bytes": 55121530,
+      "sha256": "17e33a945b5312ec125e72fc4c65ab870b5392b16e229347d932899966b0dbf9"
+    },
+    {
+      "path": "Dunyazad-v02.blend",
+      "bytes": 60977449,
+      "sha256": "31fecda5374213f8b906913ec57433431d6c36ea93477f19031fa88ea8d8c16a"
+    },
+    {
+      "path": "Shahryar-v01.blend",
+      "bytes": 61052273,
+      "sha256": "2f32685052c1eb3a9a7376009ccb951c8ca3d1bd412d72b7873ca2a77bf4e93d"
+    }
+  ]
+}
