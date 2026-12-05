@@ -1,0 +1,128 @@
+{
+  "name": "2026-12-05_astra-heads-and-chamber",
+  "source": "Claude",
+  "created": "2026-12-05T23:05:29",
+  "note": "Work package for Astra: Dunyazad and Shahryar heads, chamber v05. Start with 00 Prompts for Astra.md",
+  "files": [
+    {
+      "path": "00 Prompts for Astra.md",
+      "bytes": 6244,
+      "sha256": "4eef99cd1b3c78e775e67424bf7f937b4dc884442c9aa0c7d05247d941fec289"
+    },
+    {
+      "path": "Shahrazad-v04b.blend",
+      "bytes": 55224432,
+      "sha256": "56c503a92e691c999636acdbab0f43742aa2059128fabc4cec31f6577540d237"
+    },
+    {
+      "path": "references/Approved-Doorway.png",
+      "bytes": 2709263,
+      "sha256": "5863012e7583d56a85c6e53f8a7d28319e9ad97695e15a4a4ab76d910a07179a"
+    },
+    {
+      "path": "references/Approved-Gameplay.png",
+      "bytes": 2927134,
+      "sha256": "4cfdcd11eb7436581fdf52c6bff70644ed9ffe2a055f64c1a791b3181614806d"
+    },
+    {
+      "path": "references/Approved-Reverse.png",
+      "bytes": 2446974,
+      "sha256": "ca13b7a215c8419d8859c64805c54f8dce752c8d53162d500b630d323eb1df0b"
+    },
+    {
+      "path": "references/Chamber-v04-render-Doorway.png",
+      "bytes": 839330,
+      "sha256": "30d81806dcb28b7b211c33f4883b02e73a7a3f8118356e2831a88882882b5435"
+    },
+    {
+      "path": "references/Chamber-v04-render-Gameplay.png",
+      "bytes": 888437,
+      "sha256": "309c1903175272e8d9a0ab5404d84f49b88b6af51381e8159ff975f06cf7fdcd"
+    },
+    {
+      "path": "references/Chamber-v04-render-Reverse.png",
+      "bytes": 825410,
+      "sha256": "4d30146cc5b73d844a37ed5f08200f18fbebe0bd84432cf6ad2392b131fae3a8"
+    },
+    {
+      "path": "references/Dunyazad-body-v01.png",
+      "bytes": 2169686,
+      "sha256": "7fd30aaf217fd669a92030150f3e857c175091d17fe2c86c1506857521962731"
+    },
+    {
+      "path": "references/Dunyazad-head-v01.png",
+      "bytes": 2222293,
+      "sha256": "efa1448081c6913865037e6d37c97c8eaf5b57ef54ba6298dccf51d5b88f4045"
+    },
+    {
+      "path": "references/Shahrazad-Full-Body-Turnaround.png",
+      "bytes": 2373067,
+      "sha256": "0c7a50d841794eb700200d16581477606cbabc9500951136285ef0f64ed38df7"
+    },
+    {
+      "path": "references/Shahrazad-Head-Turnaround-v01.png",
+      "bytes": 2376266,
+      "sha256": "6e9ea4de06ad3310fe82cb1d3e528e7764981879c86c5ff142949fedec714642"
+    },
+    {
+      "path": "references/Shahrazad-Loose-Hair-Turnaround.png",
+      "bytes": 2204621,
+      "sha256": "9c2f7c3700ccbffc970026fa58dd2dd37a5653691a412949f175243c40a62cdb"
+    },
+    {
+      "path": "references/Shahrazad-v04b-vs-sheet-body.png",
+      "bytes": 3681591,
+      "sha256": "383a96989306d1effc8af719293b7d4184a41303604aeb5d18c30ee82c8e2d76"
+    },
+    {
+      "path": "references/Shahrazad-v04b-vs-sheet-head.png",
+      "bytes": 3648615,
+      "sha256": "548df7a9bac9a6cb80032d1c8ebfebac849d5e65e95fcc48ef4a159160079553"
+    },
+    {
+      "path": "references/Shahryar-body-v01.png",
+      "bytes": 2320187,
+      "sha256": "c0a280853a7b1757593c90d1a78b0e6dc6b451fdc541c429f55eee4cbe5bfb3b"
+    },
+    {
+      "path": "references/Shahryar-head-v01.png",
+      "bytes": 2258289,
+      "sha256": "e92ec11749b1fd8ff00d415ff6a5000bbdabe651d7e55f2a305f1868ea9f052e"
+    },
+    {
+      "path": "scripts/garments_v04.py",
+      "bytes": 24663,
+      "sha256": "4e00981d8b911bc0164575af7831ddfd64278dcf9be3e8119f567017f5622559"
+    },
+    {
+      "path": "scripts/graft.py",
+      "bytes": 6456,
+      "sha256": "4e3972e267677aa20eabe9ad63bef5d67647c59f5d01682b515a20d579e95741"
+    },
+    {
+      "path": "bodies/Dunyazad_body.glb",
+      "bytes": 9024124,
+      "sha256": "44bdc46f96fab26d2496a2331185c95a636a41858319fbf6afdb23867859ddcb"
+    },
+    {
+      "path": "bodies/Dunyazad_body.params.json",
+      "bytes": 528,
+      "sha256": "ec76b35c1cc98777889c6a30154277c442e8bf56bdb8f4aa4f4e8a7d44e35bd0"
+    },
+    {
+      "path": "bodies/Shahrazad_body.params.json",
+      "bytes": 458,
+      "sha256": "4aaab241099d077e7dc18edf864e766f2cd49b389f6600ac9917ce72f498808a"
+    },
+    {
+      "path": "bodies/Shahryar_body.glb",
+      "bytes": 8999744,
+      "sha256": "034af1dd4854e3b85f6d9f4882977ce1f798f7a508faf2847864c45ec037ad01"
+    },
+    {
+      "path": "bodies/Shahryar_body.params.json",
+      "bytes": 510,
+      "sha256": "8b37ede969fb9e3a6118ccf5efeb1abf603959495a88abf3fa97e8e1cfdf732a"
+    }
+  ]
+}
