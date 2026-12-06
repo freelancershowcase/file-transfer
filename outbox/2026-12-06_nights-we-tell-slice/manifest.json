@@ -1,0 +1,563 @@
+{
+  "name": "2026-12-06_nights-we-tell-slice",
+  "source": "Claude",
+  "created": "2026-12-06T14:05:00",
+  "note": "Godot slice. Colab: godot_build('2026-12-06_nights-we-tell-slice') or godot_movie('2026-12-06_nights-we-tell-slice')",
+  "files": [
+    {
+      "path": "nights_we_tell/.gitignore",
+      "bytes": 16,
+      "sha256": "a700f5e632b4dd0a3561e18cfc9f677db33f6ddc35b55abeef95c0bbf04b9c68"
+    },
+    {
+      "path": "nights_we_tell/README.md",
+      "bytes": 1868,
+      "sha256": "20a4d49e7128445d904d1e89c5005cd744b36aaf47c7ec028dc81efd55bf0aef"
+    },
+    {
+      "path": "nights_we_tell/export_presets.cfg",
+      "bytes": 1529,
+      "sha256": "bd8aebc2e6b24779a06574f247367b0fd9d4f0beb9929033a92d8b1e829e3642"
+    },
+    {
+      "path": "nights_we_tell/project.godot",
+      "bytes": 584,
+      "sha256": "1203f9b65480cfdc82e01d14fa3aefe3ed2f790b54addb29e254948fd303be9d"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast.glb",
+      "bytes": 201129984,
+      "sha256": "358698860eaa7eaf194abd640d83c17fbf5dc4ce274f241a4fe496443122cf40",
+      "parts": [
+        "nights_we_tell/assets/chamber_cast.glb.part001",
+        "nights_we_tell/assets/chamber_cast.glb.part002",
+        "nights_we_tell/assets/chamber_cast.glb.part003"
+      ]
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_Cornice.png",
+      "bytes": 78533,
+      "sha256": "fa91832b5da100ea8c9d1c57320c4a8839e028dbc17a94ab8f49cd72435d3663"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_Ear-paint.png",
+      "bytes": 19557,
+      "sha256": "8e28fdb59ad0f283e43fcf9c4cea57a753dfc9dc7d5193ca8b30316b14e56af6"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_Eye-paint.png",
+      "bytes": 116682,
+      "sha256": "7d1dda4065323b03d159d944184b419eb0718cd03f81f01f44637af8ca611119"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_Loose waves - back fall.png",
+      "bytes": 418497,
+      "sha256": "e2800e88806c4df77fb48289923e0a59ba2ea698d6517cdf0c3ec1a1429a6458"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_Loose waves - back fall_16.png",
+      "bytes": 409748,
+      "sha256": "d123dec49382aefe1b557102be3c6cdc672cc807808f4d2b3de308bfc952d355"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_Loose waves - front sweep.png",
+      "bytes": 275686,
+      "sha256": "99c1710811074971a5cf3e0b874dc7e2dfe097c3879134439d5362fa0291a07a"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_Loose waves - front sweep_18.png",
+      "bytes": 303740,
+      "sha256": "a3d97d55f8e91b8957731ffb608856972146d646b8fbd7d1fafee8c70a50173d"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_PlumBrocade.png",
+      "bytes": 225663,
+      "sha256": "8d7e104cae99f2f2c31f9e46c318bc94b2aae3bacd74ad29f4756b3a6030629e"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_Portrait-paint.png",
+      "bytes": 118752,
+      "sha256": "4e73eb8a5ec540d168fceeb8b9e9016d363060267573055f9a5b7b1acaf1da1f"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_Rug.png",
+      "bytes": 1930679,
+      "sha256": "874b793b3b7ec09f91c3507aba22b44bd6210950f5acef9df3213f26167ce4bf"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_SaffronBrocade.png",
+      "bytes": 226648,
+      "sha256": "540f79d8c464fc36c1894789985cb2f2b79bdebd1fadf25b100b6341433e656b"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_bake_Coat___body.png",
+      "bytes": 3008088,
+      "sha256": "d8794b72ccf309143a472984e8bda4ebf53daa140911d81553d5ded48d82fea3"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_bake_Coat___sleeve_L.png",
+      "bytes": 512673,
+      "sha256": "c5b63601d1fe46757e05e45db8202d3a625b3e99e21dec4cf422c50e78b2bd86"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_bake_Coat___sleeve_R.png",
+      "bytes": 1019911,
+      "sha256": "ef108e200c01444b559c065d1303d45b752aec2b3d51557e48ed265557876183"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_bake_Indigo_shawl___scarf.png",
+      "bytes": 4587464,
+      "sha256": "7ef4fbf6a684c9d4a96b24e3e308732d351ed00cac62dc6a76882e59794abebb"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_bake_Kaftan___body.png",
+      "bytes": 2996866,
+      "sha256": "c33538c30c8633e41d0e5ff9295b8f81d416022c7e4408fc0075e6312f10ce01"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_bake_Kaftan___body_001.png",
+      "bytes": 4840063,
+      "sha256": "b1f20ec1853ba9986d6315363da8db9530fd498a2a9366c0ee5062213ccf3565"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_bake_Kaftan___sleeve_L.png",
+      "bytes": 957148,
+      "sha256": "9544abc45c777f66ff8be4bb15ddbaf267d33f8d1653c5da5e5a304fff345792"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_bake_Kaftan___sleeve_L_001.png",
+      "bytes": 554547,
+      "sha256": "c114c6e5b3ebc3a6bdec29ffc8198b7477bd09955e2780de8964ebce7fc964df"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_bake_Kaftan___sleeve_R.png",
+      "bytes": 623947,
+      "sha256": "e570927af9b825651430d3db78373a66bb782dcafe6df4cf8ba54baa1864acc2"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_bake_Kaftan___sleeve_R_001.png",
+      "bytes": 928652,
+      "sha256": "79e2b6e11747522c929f13dd9fca2bda5d7ac4cbff01896e508171f20dc43745"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_bake_Madder_shawl___scarf.png",
+      "bytes": 3774101,
+      "sha256": "dfd7fcd0a801fa9f755725bc4de2e09a7c68db98fbdef742449bb67a4fb8e5c8"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_exec-aa8be0bd-3a18-48f3-a05a-322457ad1d3c.png",
+      "bytes": 2927134,
+      "sha256": "4cfdcd11eb7436581fdf52c6bff70644ed9ffe2a055f64c1a791b3181614806d"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_eyebrows_eyebrow001.png",
+      "bytes": 34504,
+      "sha256": "db8d5c28f21192bddfd00b4b80e4926c0d66687dfe89a880f1d826ffa7582ca6"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_eyelashes_eyelashes02.png",
+      "bytes": 76926,
+      "sha256": "342774ee7bab8b0952c76821dd5324ecdea0a6ba6f76cb52d4bba002e8f79456"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_eyes_darkbrown.png",
+      "bytes": 396510,
+      "sha256": "59fca6997770354cb9a3eabe98590883688f4436727be0afbf1234a7d2a81e4d"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_floral_jacquard_diff_2k.jpg",
+      "bytes": 5805407,
+      "sha256": "2c9af7d2a223df245f33cc8acd8362a0faff90aec507cc06a5c46c815016fb62"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_floral_jacquard_nor_gl_2k.jpg",
+      "bytes": 6569536,
+      "sha256": "b228b0891aabc8c5434b775766520c002c6585d495fab8437a9f8b2c5b139b26"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_leather_red_03_coll1_2k.jpg",
+      "bytes": 2894273,
+      "sha256": "46d16c77ac9ba0942562122f8a4fd1dd02e55087ed6e09cc953b4ac2eabef1e1"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_leather_red_03_nor_gl_2k.jpg",
+      "bytes": 2211401,
+      "sha256": "abc7a2f6ac4803342a37ac881ad9c556dbc08b7a44c9bf9891d52c1b96266fa9"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_leather_red_03_rough_2k.png",
+      "bytes": 4419888,
+      "sha256": "c3253d870732fec98b0d44fd45593e0b23314c2a523fea6b44e4612a0faf7ef2"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_look_1eewm8f.png",
+      "bytes": 147512,
+      "sha256": "dd823b16fb15e7b18e63f85a738e5dd92b1f2148271f596daa2d1f2ca1598b1b"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_old_wooden_floor_02_diff_2k.jpg",
+      "bytes": 3473257,
+      "sha256": "3865f2bed4cf95fae06ce740bf659161dfdc075b80c70f87179f185fede5a68b"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_skin_roughness.png",
+      "bytes": 59597,
+      "sha256": "5b93bdfbfe2b5d407c8989a0357aa63f836a60255a4c6aaf55d028fdceebee12"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_skin_roughness_28.png",
+      "bytes": 59597,
+      "sha256": "5b93bdfbfe2b5d407c8989a0357aa63f836a60255a4c6aaf55d028fdceebee12"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_skin_young_caucasian_female.jpg",
+      "bytes": 311733,
+      "sha256": "b5bded96f4de3273e3b2022c960d60147ee6e18b0abd582c086a4d0a3f76a73b"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_skin_young_caucasian_female_27.jpg",
+      "bytes": 311733,
+      "sha256": "b5bded96f4de3273e3b2022c960d60147ee6e18b0abd582c086a4d0a3f76a73b"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_skin_young_caucasian_male.jpg",
+      "bytes": 298357,
+      "sha256": "e85aafc3b6a3fadf49f7171f8f66003472bb958895fea9b54719bfa3f1b2917c"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_teeth_teeth_base.png",
+      "bytes": 697030,
+      "sha256": "3b4e7c4e1cf36e2f825927892d8181204157b4752f5615a5ce1099f21f2b0802"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_tongue_tongue01.jpg",
+      "bytes": 46643,
+      "sha256": "295c683ee7e13b012880e10cd663e79f7b163d0ee6e78a088069a9ccd87b8a14"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_white_plaster_02_diff_2k.jpg",
+      "bytes": 2568315,
+      "sha256": "0ca5245ba70777d3e41ff4566c9f8d363855461891802c55cb7dc0f6f85f084e"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_wooden_gate_diff_2k.jpg",
+      "bytes": 2620841,
+      "sha256": "3b2bb3e5fc23ea1343c849efeab7411fc2b5d7771365ecdf14c4a159d28ce855"
+    },
+    {
+      "path": "nights_we_tell/assets/chamber_cast_wooden_panels_diff_2k.jpg",
+      "bytes": 2519282,
+      "sha256": "9dc35cb40aef132d26d92ead6393ba2c95e98fc6c1a309cf5ee91bb1d21c5a6d"
+    },
+    {
+      "path": "nights_we_tell/assets/materials.json",
+      "bytes": 19567,
+      "sha256": "293692e6d855fb6922d7994d174bcf40219ecc9dc7c20f59b0e50c33aa9bcc27"
+    },
+    {
+      "path": "nights_we_tell/assets/morgiana.json",
+      "bytes": 117297,
+      "sha256": "1bdd3f4c156337dc58ab89b16c908e345f8a1f59c60d944184bf32b28d791b34"
+    },
+    {
+      "path": "nights_we_tell/assets/props.json",
+      "bytes": 3211,
+      "sha256": "d8bc3cd641ddb62ad7683910f3bdebc2f37134e6822b99173a84148fba944bf1"
+    },
+    {
+      "path": "nights_we_tell/assets/scene_info.json",
+      "bytes": 9360,
+      "sha256": "a17a0d6d7c971e089f2a472b54d659b17152b265fec73640b5606b9bb6587bc6"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/Cornice.png",
+      "bytes": 78533,
+      "sha256": "fa91832b5da100ea8c9d1c57320c4a8839e028dbc17a94ab8f49cd72435d3663"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/Dusk.png",
+      "bytes": 8379,
+      "sha256": "c84e2ae041776ce905d57874092ee0ea53c06ab80c0e22f3c039d79b1895d54a"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/Ear-paint.png",
+      "bytes": 19557,
+      "sha256": "8e28fdb59ad0f283e43fcf9c4cea57a753dfc9dc7d5193ca8b30316b14e56af6"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/Eye-paint.png",
+      "bytes": 116682,
+      "sha256": "7d1dda4065323b03d159d944184b419eb0718cd03f81f01f44637af8ca611119"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/Loose waves - back fall.L.png",
+      "bytes": 418497,
+      "sha256": "e2800e88806c4df77fb48289923e0a59ba2ea698d6517cdf0c3ec1a1429a6458"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/Loose waves - back fall.R.png",
+      "bytes": 409748,
+      "sha256": "d123dec49382aefe1b557102be3c6cdc672cc807808f4d2b3de308bfc952d355"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/Loose waves - front sweep.L.png",
+      "bytes": 275686,
+      "sha256": "99c1710811074971a5cf3e0b874dc7e2dfe097c3879134439d5362fa0291a07a"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/Loose waves - front sweep.R.png",
+      "bytes": 303740,
+      "sha256": "a3d97d55f8e91b8957731ffb608856972146d646b8fbd7d1fafee8c70a50173d"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/PlumBrocade.png",
+      "bytes": 225663,
+      "sha256": "8d7e104cae99f2f2c31f9e46c318bc94b2aae3bacd74ad29f4756b3a6030629e"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/Portrait-paint.png",
+      "bytes": 118752,
+      "sha256": "4e73eb8a5ec540d168fceeb8b9e9016d363060267573055f9a5b7b1acaf1da1f"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/Rug.png",
+      "bytes": 1930679,
+      "sha256": "874b793b3b7ec09f91c3507aba22b44bd6210950f5acef9df3213f26167ce4bf"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/SaffronBrocade.png",
+      "bytes": 226648,
+      "sha256": "540f79d8c464fc36c1894789985cb2f2b79bdebd1fadf25b100b6341433e656b"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/bake_Coat___body.png",
+      "bytes": 3008088,
+      "sha256": "d8794b72ccf309143a472984e8bda4ebf53daa140911d81553d5ded48d82fea3"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/bake_Coat___sleeve_L.png",
+      "bytes": 512673,
+      "sha256": "c5b63601d1fe46757e05e45db8202d3a625b3e99e21dec4cf422c50e78b2bd86"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/bake_Coat___sleeve_R.png",
+      "bytes": 1019911,
+      "sha256": "ef108e200c01444b559c065d1303d45b752aec2b3d51557e48ed265557876183"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/bake_Indigo_shawl___scarf.png",
+      "bytes": 4587464,
+      "sha256": "7ef4fbf6a684c9d4a96b24e3e308732d351ed00cac62dc6a76882e59794abebb"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/bake_Kaftan___body.png",
+      "bytes": 2996866,
+      "sha256": "c33538c30c8633e41d0e5ff9295b8f81d416022c7e4408fc0075e6312f10ce01"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/bake_Kaftan___body_001.png",
+      "bytes": 4840063,
+      "sha256": "b1f20ec1853ba9986d6315363da8db9530fd498a2a9366c0ee5062213ccf3565"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/bake_Kaftan___sleeve_L.png",
+      "bytes": 957148,
+      "sha256": "9544abc45c777f66ff8be4bb15ddbaf267d33f8d1653c5da5e5a304fff345792"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/bake_Kaftan___sleeve_L_001.png",
+      "bytes": 554547,
+      "sha256": "c114c6e5b3ebc3a6bdec29ffc8198b7477bd09955e2780de8964ebce7fc964df"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/bake_Kaftan___sleeve_R.png",
+      "bytes": 623947,
+      "sha256": "e570927af9b825651430d3db78373a66bb782dcafe6df4cf8ba54baa1864acc2"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/bake_Kaftan___sleeve_R_001.png",
+      "bytes": 928652,
+      "sha256": "79e2b6e11747522c929f13dd9fca2bda5d7ac4cbff01896e508171f20dc43745"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/bake_Madder_shawl___scarf.png",
+      "bytes": 3774101,
+      "sha256": "dfd7fcd0a801fa9f755725bc4de2e09a7c68db98fbdef742449bb67a4fb8e5c8"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/exec-aa8be0bd-3a18-48f3-a05a-322457ad1d3c.png",
+      "bytes": 2927134,
+      "sha256": "4cfdcd11eb7436581fdf52c6bff70644ed9ffe2a055f64c1a791b3181614806d"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/eyebrows_eyebrow001.png.png",
+      "bytes": 34504,
+      "sha256": "db8d5c28f21192bddfd00b4b80e4926c0d66687dfe89a880f1d826ffa7582ca6"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/eyebrows_eyebrow010.png.002.png",
+      "bytes": 34540,
+      "sha256": "b6dc6150b7a08967e7d33ce4b0f1825bc862d8faa69b5c8a8953d0b4c6c267e8"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/eyebrows_eyebrow010.png.png",
+      "bytes": 34540,
+      "sha256": "b6dc6150b7a08967e7d33ce4b0f1825bc862d8faa69b5c8a8953d0b4c6c267e8"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/eyelashes_eyelashes02.png.002.png",
+      "bytes": 76926,
+      "sha256": "342774ee7bab8b0952c76821dd5324ecdea0a6ba6f76cb52d4bba002e8f79456"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/eyelashes_eyelashes02.png.004.png",
+      "bytes": 76926,
+      "sha256": "342774ee7bab8b0952c76821dd5324ecdea0a6ba6f76cb52d4bba002e8f79456"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/eyelashes_eyelashes02.png.png",
+      "bytes": 76926,
+      "sha256": "342774ee7bab8b0952c76821dd5324ecdea0a6ba6f76cb52d4bba002e8f79456"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/eyes_darkbrown.png.002.png",
+      "bytes": 396510,
+      "sha256": "59fca6997770354cb9a3eabe98590883688f4436727be0afbf1234a7d2a81e4d"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/eyes_darkbrown.png.004.png",
+      "bytes": 396510,
+      "sha256": "59fca6997770354cb9a3eabe98590883688f4436727be0afbf1234a7d2a81e4d"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/eyes_darkbrown.png.png",
+      "bytes": 396510,
+      "sha256": "59fca6997770354cb9a3eabe98590883688f4436727be0afbf1234a7d2a81e4d"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/floral_jacquard_diff_2k.jpg",
+      "bytes": 5805407,
+      "sha256": "2c9af7d2a223df245f33cc8acd8362a0faff90aec507cc06a5c46c815016fb62"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/gen_hair_card.png.png",
+      "bytes": 3512,
+      "sha256": "50c01f95d273ad31bc2941cb0ed0200bdb7d00c8b8d816c0a7b7da62c8cc3c80"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/hair_afro01.png.png",
+      "bytes": 1890921,
+      "sha256": "664ab1ccc2483eda8e3a50cdd30e047a68965fc0887946af975ec6948c708dce"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/leather_red_03_coll1_2k.jpg",
+      "bytes": 2894273,
+      "sha256": "46d16c77ac9ba0942562122f8a4fd1dd02e55087ed6e09cc953b4ac2eabef1e1"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/look_1eewm8f.png.png",
+      "bytes": 147512,
+      "sha256": "dd823b16fb15e7b18e63f85a738e5dd92b1f2148271f596daa2d1f2ca1598b1b"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/look_kfondj.png.002.png",
+      "bytes": 34438,
+      "sha256": "c50b91a647872e433796d141960f3c632a4eeaf334d2b3d68b2be8c8a7df71f0"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/look_kfondj.png.png",
+      "bytes": 34438,
+      "sha256": "c50b91a647872e433796d141960f3c632a4eeaf334d2b3d68b2be8c8a7df71f0"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/old_wooden_floor_02_diff_2k.jpg",
+      "bytes": 3473257,
+      "sha256": "3865f2bed4cf95fae06ce740bf659161dfdc075b80c70f87179f185fede5a68b"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/skin_young_caucasian_female.jpg",
+      "bytes": 311733,
+      "sha256": "b5bded96f4de3273e3b2022c960d60147ee6e18b0abd582c086a4d0a3f76a73b"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/skin_young_caucasian_female.jpg.002.jpg",
+      "bytes": 311733,
+      "sha256": "b5bded96f4de3273e3b2022c960d60147ee6e18b0abd582c086a4d0a3f76a73b"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/skin_young_caucasian_male.jpg",
+      "bytes": 298357,
+      "sha256": "e85aafc3b6a3fadf49f7171f8f66003472bb958895fea9b54719bfa3f1b2917c"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/teeth_teeth_base.png.002.png",
+      "bytes": 697030,
+      "sha256": "3b4e7c4e1cf36e2f825927892d8181204157b4752f5615a5ce1099f21f2b0802"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/teeth_teeth_base.png.004.png",
+      "bytes": 697030,
+      "sha256": "3b4e7c4e1cf36e2f825927892d8181204157b4752f5615a5ce1099f21f2b0802"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/teeth_teeth_base.png.png",
+      "bytes": 697030,
+      "sha256": "3b4e7c4e1cf36e2f825927892d8181204157b4752f5615a5ce1099f21f2b0802"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/tongue_tongue01.jpg",
+      "bytes": 46643,
+      "sha256": "295c683ee7e13b012880e10cd663e79f7b163d0ee6e78a088069a9ccd87b8a14"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/tongue_tongue01.jpg.002.jpg",
+      "bytes": 46643,
+      "sha256": "295c683ee7e13b012880e10cd663e79f7b163d0ee6e78a088069a9ccd87b8a14"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/tongue_tongue01.jpg.004.jpg",
+      "bytes": 46643,
+      "sha256": "295c683ee7e13b012880e10cd663e79f7b163d0ee6e78a088069a9ccd87b8a14"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/white_plaster_02_diff_2k.jpg",
+      "bytes": 2568315,
+      "sha256": "0ca5245ba70777d3e41ff4566c9f8d363855461891802c55cb7dc0f6f85f084e"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/wooden_gate_diff_2k.jpg",
+      "bytes": 2620841,
+      "sha256": "3b2bb3e5fc23ea1343c849efeab7411fc2b5d7771365ecdf14c4a159d28ce855"
+    },
+    {
+      "path": "nights_we_tell/assets/textures/wooden_panels_diff_2k.jpg",
+      "bytes": 2519282,
+      "sha256": "9dc35cb40aef132d26d92ead6393ba2c95e98fc6c1a309cf5ee91bb1d21c5a6d"
+    },
+    {
+      "path": "nights_we_tell/scenes/main.tscn",
+      "bytes": 159,
+      "sha256": "64fe18a0958e1fef9ff9ec8f3c85e59e993ca24463f9a3f23c77669fc1762313"
+    },
+    {
+      "path": "nights_we_tell/scripts/main.gd",
+      "bytes": 25081,
+      "sha256": "d95f4483177a7f1babcee421a30a7e71a9776873d246a826919377af68363495"
+    },
+    {
+      "path": "nights_we_tell/scripts/main.gd.uid",
+      "bytes": 20,
+      "sha256": "e92509f886f4e4b5616e4d2eed691cd5cd322ab7f2816a9f0427e33d8a2419e1"
+    },
+    {
+      "path": "nights_we_tell/scripts/materials.gd",
+      "bytes": 2331,
+      "sha256": "a947c6d9b73814388b553b3eea83e930b19dee74bcd4e42f9fdba3b570cee2cf"
+    },
+    {
+      "path": "nights_we_tell/scripts/materials.gd.uid",
+      "bytes": 20,
+      "sha256": "1ad0457f8686938f0cae75f428a303547f5977920cbf96900eb98a9e55d22d0f"
+    }
+  ]
+}

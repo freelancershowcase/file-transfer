@@ -1,0 +1,1489 @@
+{
+ "mortar": {
+  "roughness": 0.82,
+  "metallic": 0.0,
+  "color": [
+   0.118,
+   0.088,
+   0.067
+  ]
+ },
+ "book blue": {
+  "roughness": 0.57,
+  "metallic": 0.0,
+  "color": [
+   0.0385,
+   0.0765,
+   0.126
+  ],
+  "color2": [
+   0.023,
+   0.052,
+   0.091
+  ]
+ },
+ "Kaftan | sash.001": {
+  "roughness": 0.9,
+  "metallic": 0.0,
+  "color": [
+   0.0252,
+   0.0212,
+   0.0513
+  ]
+ },
+ "Eyelashes": {
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "texture": "eyelashes_eyelashes02.png.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": true
+ },
+ "Slipper | walnut leather": {
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "texture": "leather_red_03_coll1_2k.jpg",
+  "tint": [
+   0.61,
+   2.24,
+   3.7
+  ]
+ },
+ "Cushion | indigo damask": {
+  "roughness": 0.81,
+  "metallic": 0.0,
+  "texture": "floral_jacquard_diff_2k.jpg",
+  "tint": [
+   0.084,
+   0.1392,
+   0.336
+  ],
+  "scale": [
+   3.4,
+   3.4,
+   3.4
+  ],
+  "coords": "Object"
+ },
+ "dusk": {
+  "roughness": 0.86,
+  "metallic": 0.0,
+  "texture": "Dusk.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emission": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "emission_energy": 1.22
+ },
+ "Lashes and lid margin.001": {
+  "roughness": 0.69,
+  "metallic": 0.0,
+  "color": [
+   0.038,
+   0.014,
+   0.009
+  ]
+ },
+ "plum": {
+  "roughness": 0.77,
+  "metallic": 0.0,
+  "texture": "PlumBrocade.png",
+  "tint": [
+   0.65,
+   0.5,
+   0.65
+  ]
+ },
+ "Kaftan | body.001 | baked": {
+  "roughness": 0.82,
+  "metallic": 0.0,
+  "texture": "bake_Kaftan___body_001.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Mouth": {
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "texture": "skin_young_caucasian_female.jpg",
+  "tint": [
+   0.107,
+   0.0612,
+   0.0612
+  ]
+ },
+ "petal blush": {
+  "roughness": 0.78,
+  "metallic": 0.0,
+  "color": [
+   0.788,
+   0.515,
+   0.451
+  ]
+ },
+ "wood edge": {
+  "roughness": 0.39,
+  "metallic": 0.0,
+  "texture": "wooden_panels_diff_2k.jpg",
+  "tint": [
+   0.74,
+   0.47,
+   0.3
+  ],
+  "scale": [
+   0.67,
+   0.67,
+   0.67
+  ],
+  "coords": "Object"
+ },
+ "Slipper | walnut leather.002": {
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "texture": "leather_red_03_coll1_2k.jpg",
+  "tint": [
+   0.61,
+   2.24,
+   3.7
+  ]
+ },
+ "Beard": {
+  "roughness": 0.75,
+  "metallic": 0.0,
+  "texture": "gen_hair_card.png.png",
+  "tint": [
+   0.0437,
+   0.0212,
+   0.0116
+  ],
+  "alpha": true
+ },
+ "plum edge": {
+  "roughness": 0.64,
+  "metallic": 0.0,
+  "color": [
+   0.11,
+   0.035,
+   0.028
+  ]
+ },
+ "Auricle.001": {
+  "roughness": 0.72,
+  "metallic": 0.0,
+  "texture": "Ear-paint.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "char": {
+  "roughness": 0.87,
+  "metallic": 0.0,
+  "color": [
+   0.031,
+   0.018,
+   0.012
+  ]
+ },
+ "book tan": {
+  "roughness": 0.59,
+  "metallic": 0.0,
+  "color": [
+   0.3015,
+   0.1995,
+   0.1255
+  ],
+  "color2": [
+   0.197,
+   0.121,
+   0.071
+  ]
+ },
+ "ceramic gold": {
+  "roughness": 0.36,
+  "metallic": 0.25,
+  "color": [
+   0.4295,
+   0.253,
+   0.0785
+  ],
+  "color2": [
+   0.297,
+   0.155,
+   0.044
+  ]
+ },
+ "petal": {
+  "roughness": 0.78,
+  "metallic": 0.0,
+  "color": [
+   0.875,
+   0.737,
+   0.56
+  ]
+ },
+ "paper edge": {
+  "roughness": 0.81,
+  "metallic": 0.0,
+  "color": [
+   0.5245,
+   0.364,
+   0.2095
+  ],
+  "color2": [
+   0.376,
+   0.234,
+   0.128
+  ]
+ },
+ "pith": {
+  "roughness": 0.78,
+  "metallic": 0.0,
+  "color": [
+   0.834,
+   0.624,
+   0.356
+  ]
+ },
+ "Mouth interior.001": {
+  "roughness": 0.66,
+  "metallic": 0.0,
+  "color": [
+   0.095,
+   0.021,
+   0.019
+  ]
+ },
+ "pollen": {
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "color": [
+   0.728,
+   0.441,
+   0.103
+  ]
+ },
+ "Skin": {
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "texture": "skin_young_caucasian_female.jpg",
+  "tint": [
+   0.6,
+   0.2923,
+   0.2
+  ]
+ },
+ "Skin.004": {
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "texture": "skin_young_caucasian_male.jpg",
+  "tint": [
+   0.8388,
+   0.552,
+   0.3712
+  ]
+ },
+ "Kaftan | sleeve.L.001 | baked": {
+  "roughness": 0.82,
+  "metallic": 0.0,
+  "texture": "bake_Kaftan___sleeve_L_001.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Coat | sash": {
+  "roughness": 0.9,
+  "metallic": 0.0,
+  "color": [
+   0.0612,
+   0.0194,
+   0.0343
+  ]
+ },
+ "hammered": {
+  "roughness": 0.31,
+  "metallic": 0.72,
+  "color": [
+   0.5505,
+   0.2875,
+   0.0635
+  ],
+  "color2": [
+   0.389,
+   0.163,
+   0.031
+  ]
+ },
+ "Loose waves | front sweep.R | hair pigment": {
+  "roughness": 0.86,
+  "metallic": 0.0,
+  "texture": "Loose waves - front sweep.R.png",
+  "tint": [
+   0.85,
+   0.8,
+   0.78
+  ]
+ },
+ "Teeth | warm ivory.001": {
+  "roughness": 0.47,
+  "metallic": 0.0,
+  "color": [
+   0.67,
+   0.57,
+   0.45
+  ]
+ },
+ "stone": {
+  "roughness": 0.2,
+  "metallic": 0.0,
+  "color": [
+   0.3,
+   0.226,
+   0.18
+  ],
+  "color2": [
+   0.204,
+   0.145,
+   0.111
+  ]
+ },
+ "wood warm": {
+  "roughness": 0.39,
+  "metallic": 0.0,
+  "texture": "wooden_panels_diff_2k.jpg",
+  "tint": [
+   0.75,
+   0.46,
+   0.32
+  ],
+  "scale": [
+   0.67,
+   0.67,
+   0.67
+  ],
+  "coords": "Object"
+ },
+ "Cushion | plum jacquard": {
+  "roughness": 0.78,
+  "metallic": 0.0,
+  "texture": "floral_jacquard_diff_2k.jpg",
+  "tint": [
+   1.692,
+   0.3858,
+   0.9322
+  ],
+  "scale": [
+   7.0,
+   7.0,
+   7.0
+  ],
+  "coords": "Object"
+ },
+ "Mouth interior": {
+  "roughness": 0.66,
+  "metallic": 0.0,
+  "color": [
+   0.095,
+   0.021,
+   0.019
+  ]
+ },
+ "plaster": {
+  "roughness": 0.79,
+  "metallic": 0.0,
+  "texture": "white_plaster_02_diff_2k.jpg",
+  "tint": [
+   1.05,
+   0.88,
+   0.7
+  ],
+  "scale": [
+   0.62,
+   0.62,
+   0.62
+  ],
+  "coords": "Object"
+ },
+ "leather": {
+  "roughness": 0.56,
+  "metallic": 0.0,
+  "color": [
+   0.116,
+   0.0505,
+   0.026
+  ],
+  "color2": [
+   0.067,
+   0.026,
+   0.014
+  ]
+ },
+ "pomegranate red": {
+  "roughness": 0.39,
+  "metallic": 0.0,
+  "color": [
+   0.466,
+   0.0755,
+   0.043
+  ],
+  "color2": [
+   0.26,
+   0.026,
+   0.024
+  ]
+ },
+ "aril blush": {
+  "roughness": 0.32,
+  "metallic": 0.0,
+  "color": [
+   0.703,
+   0.117,
+   0.135
+  ]
+ },
+ "fig skin": {
+  "roughness": 0.49,
+  "metallic": 0.0,
+  "color": [
+   0.0885,
+   0.0365,
+   0.082
+  ],
+  "color2": [
+   0.04,
+   0.016,
+   0.057
+  ]
+ },
+ "Tongue": {
+  "roughness": 0.4,
+  "metallic": 0.0,
+  "texture": "tongue_tongue01.jpg",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Trousers | charcoal plum wool.001": {
+  "roughness": 0.85,
+  "metallic": 0.0,
+  "color": [
+   0.0343,
+   0.0194,
+   0.0176
+  ]
+ },
+ "bread": {
+  "roughness": 0.79,
+  "metallic": 0.0,
+  "color": [
+   0.4535,
+   0.2695,
+   0.1265
+  ],
+  "color2": [
+   0.12,
+   0.034,
+   0.008
+  ]
+ },
+ "Trousers | charcoal plum wool": {
+  "roughness": 0.85,
+  "metallic": 0.0,
+  "color": [
+   0.0343,
+   0.0194,
+   0.0176
+  ]
+ },
+ "fig pith": {
+  "roughness": 0.69,
+  "metallic": 0.0,
+  "color": [
+   0.741,
+   0.498,
+   0.234
+  ]
+ },
+ "book green": {
+  "roughness": 0.59,
+  "metallic": 0.0,
+  "color": [
+   0.0425,
+   0.098,
+   0.084
+  ],
+  "color2": [
+   0.028,
+   0.07,
+   0.061
+  ]
+ },
+ "Madder shawl | scarf | baked": {
+  "roughness": 0.82,
+  "metallic": 0.0,
+  "texture": "bake_Madder_shawl___scarf.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Kaftan | sash": {
+  "roughness": 0.9,
+  "metallic": 0.0,
+  "color": [
+   0.0423,
+   0.0176,
+   0.0212
+  ]
+ },
+ "Loose waves | front sweep.L | hair pigment": {
+  "roughness": 0.86,
+  "metallic": 0.0,
+  "texture": "Loose waves - front sweep.L.png",
+  "tint": [
+   0.85,
+   0.8,
+   0.78
+  ]
+ },
+ "Eyebrows.004": {
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "texture": "eyebrows_eyebrow001.png.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": true
+ },
+ "fringe": {
+  "roughness": 0.91,
+  "metallic": 0.0,
+  "color": [
+   0.37,
+   0.232,
+   0.114
+  ]
+ },
+ "Kaftan | sleeve.L | baked": {
+  "roughness": 0.82,
+  "metallic": 0.0,
+  "texture": "bake_Kaftan___sleeve_L.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "lantern emitter": {
+  "roughness": 0.43,
+  "metallic": 0.0,
+  "color": [
+   0.96,
+   0.46,
+   0.095
+  ],
+  "emission": [
+   0.96,
+   0.46,
+   0.095
+  ],
+  "emission_energy": 16.416
+ },
+ "Tongue.004": {
+  "roughness": 0.4,
+  "metallic": 0.0,
+  "texture": "tongue_tongue01.jpg.004.jpg",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Mouth.002": {
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "texture": "skin_young_caucasian_female.jpg.002.jpg",
+  "tint": [
+   0.107,
+   0.0612,
+   0.0612
+  ]
+ },
+ "book umber": {
+  "roughness": 0.56,
+  "metallic": 0.0,
+  "color": [
+   0.171,
+   0.0795,
+   0.041
+  ],
+  "color2": [
+   0.099,
+   0.048,
+   0.029
+  ]
+ },
+ "book red": {
+  "roughness": 0.54,
+  "metallic": 0.0,
+  "color": [
+   0.167,
+   0.041,
+   0.024
+  ],
+  "color2": [
+   0.107,
+   0.022,
+   0.014
+  ]
+ },
+ "branch": {
+  "roughness": 0.74,
+  "metallic": 0.0,
+  "color": [
+   0.161,
+   0.075,
+   0.029
+  ]
+ },
+ "Cushion | mulberry damask": {
+  "roughness": 0.81,
+  "metallic": 0.0,
+  "texture": "floral_jacquard_diff_2k.jpg",
+  "tint": [
+   0.408,
+   0.1248,
+   0.1752
+  ],
+  "scale": [
+   3.4,
+   3.4,
+   3.4
+  ],
+  "coords": "Object"
+ },
+ "stone ash": {
+  "roughness": 0.2,
+  "metallic": 0.0,
+  "color": [
+   0.2965,
+   0.228,
+   0.1915
+  ],
+  "color2": [
+   0.205,
+   0.15,
+   0.128
+  ]
+ },
+ "stone trim": {
+  "roughness": 0.53,
+  "metallic": 0.0,
+  "color": [
+   0.3265,
+   0.2435,
+   0.197
+  ],
+  "color2": [
+   0.244,
+   0.17,
+   0.131
+  ]
+ },
+ "stone warm": {
+  "roughness": 0.2,
+  "metallic": 0.0,
+  "color": [
+   0.326,
+   0.2375,
+   0.179
+  ],
+  "color2": [
+   0.228,
+   0.149,
+   0.109
+  ]
+ },
+ "fig flesh": {
+  "roughness": 0.46,
+  "metallic": 0.0,
+  "color": [
+   0.4775,
+   0.1235,
+   0.075
+  ],
+  "color2": [
+   0.294,
+   0.049,
+   0.04
+  ]
+ },
+ "aril": {
+  "roughness": 0.29,
+  "metallic": 0.0,
+  "color": [
+   0.526,
+   0.035,
+   0.042
+  ]
+ },
+ "aril dark": {
+  "roughness": 0.29,
+  "metallic": 0.0,
+  "color": [
+   0.286,
+   0.012,
+   0.027
+  ]
+ },
+ "stone alt": {
+  "roughness": 0.2,
+  "metallic": 0.0,
+  "color": [
+   0.2965,
+   0.2175,
+   0.1695
+  ],
+  "color2": [
+   0.211,
+   0.151,
+   0.118
+  ]
+ },
+ "Teeth": {
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "texture": "teeth_teeth_base.png.png",
+  "tint": [
+   0.9047,
+   0.8632,
+   0.7913
+  ]
+ },
+ "Indigo shawl | scarf | baked": {
+  "roughness": 0.82,
+  "metallic": 0.0,
+  "texture": "bake_Indigo_shawl___scarf.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Portrait skin": {
+  "roughness": 0.78,
+  "metallic": 0.0,
+  "texture": "Portrait-paint.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Teeth | warm ivory": {
+  "roughness": 0.47,
+  "metallic": 0.0,
+  "color": [
+   0.67,
+   0.57,
+   0.45
+  ]
+ },
+ "plaster edge": {
+  "roughness": 0.82,
+  "metallic": 0.0,
+  "color": [
+   0.4005,
+   0.285,
+   0.2025
+  ],
+  "color2": [
+   0.29,
+   0.196,
+   0.132
+  ]
+ },
+ "flame": {
+  "roughness": 0.28,
+  "metallic": 0.0,
+  "color": [
+   1.0,
+   0.37,
+   0.04
+  ],
+  "emission": [
+   1.0,
+   0.37,
+   0.04
+  ],
+  "emission_energy": 26.4
+ },
+ "Tongue.002": {
+  "roughness": 0.4,
+  "metallic": 0.0,
+  "texture": "tongue_tongue01.jpg.002.jpg",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "rug": {
+  "roughness": 0.88,
+  "metallic": 0.0,
+  "texture": "Rug.png",
+  "tint": [
+   0.3,
+   0.4,
+   0.84
+  ]
+ },
+ "Eyes.004": {
+  "roughness": 0.12,
+  "metallic": 0.0,
+  "texture": "eyes_darkbrown.png.004.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Teeth.002": {
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "texture": "teeth_teeth_base.png.002.png",
+  "tint": [
+   0.9047,
+   0.8632,
+   0.7913
+  ]
+ },
+ "wood dark": {
+  "roughness": 0.39,
+  "metallic": 0.0,
+  "texture": "wooden_panels_diff_2k.jpg",
+  "tint": [
+   0.35,
+   0.21,
+   0.14
+  ],
+  "scale": [
+   0.67,
+   0.67,
+   0.67
+  ],
+  "coords": "Object"
+ },
+ "Portrait skin.001": {
+  "roughness": 0.78,
+  "metallic": 0.0,
+  "texture": "Portrait-paint.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "fruit stem": {
+  "roughness": 0.72,
+  "metallic": 0.0,
+  "color": [
+   0.149,
+   0.095,
+   0.035
+  ]
+ },
+ "approved miniature": {
+  "roughness": 0.83,
+  "metallic": 0.0,
+  "texture": "exec-aa8be0bd-3a18-48f3-a05a-322457ad1d3c.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Loose waves | back fall.L | hair pigment": {
+  "roughness": 0.86,
+  "metallic": 0.0,
+  "texture": "Loose waves - back fall.L.png",
+  "tint": [
+   0.85,
+   0.8,
+   0.78
+  ]
+ },
+ "Loose waves | back fall.R | hair pigment": {
+  "roughness": 0.86,
+  "metallic": 0.0,
+  "texture": "Loose waves - back fall.R.png",
+  "tint": [
+   0.85,
+   0.8,
+   0.78
+  ]
+ },
+ "leather sole": {
+  "roughness": 0.76,
+  "metallic": 0.0,
+  "color": [
+   0.052,
+   0.028,
+   0.0195
+  ],
+  "color2": [
+   0.028,
+   0.015,
+   0.012
+  ]
+ },
+ "Auricle": {
+  "roughness": 0.72,
+  "metallic": 0.0,
+  "texture": "Ear-paint.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Eyes.002": {
+  "roughness": 0.12,
+  "metallic": 0.0,
+  "texture": "eyes_darkbrown.png.002.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Trousers | charcoal plum wool.002": {
+  "roughness": 0.85,
+  "metallic": 0.0,
+  "color": [
+   0.0612,
+   0.0212,
+   0.0273
+  ]
+ },
+ "Coat | sleeve.R | baked": {
+  "roughness": 0.82,
+  "metallic": 0.0,
+  "texture": "bake_Coat___sleeve_R.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "ceramic blue": {
+  "roughness": 0.26,
+  "metallic": 0.0,
+  "color": [
+   0.0185,
+   0.0705,
+   0.136
+  ],
+  "color2": [
+   0.013,
+   0.044,
+   0.091
+  ]
+ },
+ "textile gold": {
+  "roughness": 0.64,
+  "metallic": 0.07,
+  "color": [
+   0.468,
+   0.252,
+   0.067
+  ]
+ },
+ "saffron": {
+  "roughness": 0.68,
+  "metallic": 0.0,
+  "texture": "SaffronBrocade.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Skin | warm olive.001": {
+  "roughness": 0.52,
+  "metallic": 0.0,
+  "color": [
+   0.4793,
+   0.2086,
+   0.1274
+  ]
+ },
+ "paper": {
+  "roughness": 0.79,
+  "metallic": 0.0,
+  "color": [
+   0.762,
+   0.5865,
+   0.389
+  ],
+  "color2": [
+   0.648,
+   0.451,
+   0.283
+  ]
+ },
+ "Coat | sleeve.L | baked": {
+  "roughness": 0.82,
+  "metallic": 0.0,
+  "texture": "bake_Coat___sleeve_L.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Eyes": {
+  "roughness": 0.12,
+  "metallic": 0.0,
+  "texture": "eyes_darkbrown.png.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Carved gate | walnut": {
+  "roughness": 0.45,
+  "metallic": 0.0,
+  "texture": "wooden_gate_diff_2k.jpg",
+  "tint": [
+   0.66,
+   0.4,
+   0.26
+  ],
+  "scale": [
+   0.47,
+   0.47,
+   0.49
+  ],
+  "coords": "Object"
+ },
+ "Skin | warm olive": {
+  "roughness": 0.52,
+  "metallic": 0.0,
+  "color": [
+   0.4793,
+   0.2086,
+   0.1274
+  ]
+ },
+ "gold": {
+  "roughness": 0.3,
+  "metallic": 0.79,
+  "color": [
+   0.531,
+   0.2965,
+   0.0925
+  ],
+  "color2": [
+   0.39,
+   0.174,
+   0.037
+  ]
+ },
+ "Shahryar | hair": {
+  "roughness": 0.55,
+  "metallic": 0.0,
+  "color": [
+   0.0212,
+   0.0103,
+   0.0065
+  ]
+ },
+ "Kaftan | sleeve.R | baked": {
+  "roughness": 0.82,
+  "metallic": 0.0,
+  "texture": "bake_Kaftan___sleeve_R.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Eyelashes.004": {
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "texture": "eyelashes_eyelashes02.png.004.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": true
+ },
+ "Skin details.004": {
+  "roughness": 0.85,
+  "metallic": 0.0,
+  "texture": "look_1eewm8f.png.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": true
+ },
+ "date": {
+  "roughness": 0.44,
+  "metallic": 0.0,
+  "color": [
+   0.2335,
+   0.0885,
+   0.0305
+  ],
+  "color2": [
+   0.14,
+   0.049,
+   0.016
+  ]
+ },
+ "Painted walnut beams": {
+  "roughness": 0.55,
+  "metallic": 0.0,
+  "texture": "old_wooden_floor_02_diff_2k.jpg",
+  "tint": [
+   0.4,
+   0.26,
+   0.19
+  ],
+  "scale": [
+   0.18,
+   0.65,
+   0.8
+  ],
+  "coords": "Object"
+ },
+ "wood lattice": {
+  "roughness": 0.61,
+  "metallic": 0.0,
+  "color": [
+   0.1115,
+   0.0475,
+   0.0235
+  ],
+  "color2": [
+   0.062,
+   0.025,
+   0.013
+  ]
+ },
+ "Eyelashes.002": {
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "texture": "eyelashes_eyelashes02.png.002.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": true
+ },
+ "Hair | chestnut ribbon": {
+  "roughness": 0.53,
+  "metallic": 0.0,
+  "color": [
+   0.0343,
+   0.0152,
+   0.0091
+  ]
+ },
+ "Skin details.002": {
+  "roughness": 0.85,
+  "metallic": 0.0,
+  "texture": "look_kfondj.png.002.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": true
+ },
+ "Mouth.004": {
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "texture": "skin_young_caucasian_male.jpg",
+  "tint": [
+   0.0908,
+   0.0369,
+   0.0262
+  ]
+ },
+ "Shahryar | beard": {
+  "roughness": 0.75,
+  "metallic": 0.0,
+  "color": [
+   0.0273,
+   0.0123,
+   0.0075
+  ]
+ },
+ "Teeth.004": {
+  "roughness": 0.3,
+  "metallic": 0.0,
+  "texture": "teeth_teeth_base.png.004.png",
+  "tint": [
+   0.9047,
+   0.8632,
+   0.7913
+  ]
+ },
+ "Coat | body | baked": {
+  "roughness": 0.82,
+  "metallic": 0.0,
+  "texture": "bake_Coat___body.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Eyebrows.002": {
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "texture": "eyebrows_eyebrow010.png.002.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": true
+ },
+ "Eyebrows": {
+  "roughness": 0.8,
+  "metallic": 0.0,
+  "texture": "eyebrows_eyebrow010.png.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": true
+ },
+ "Eye painting.001": {
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "texture": "Eye-paint.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "wood": {
+  "roughness": 0.39,
+  "metallic": 0.0,
+  "texture": "wooden_panels_diff_2k.jpg",
+  "tint": [
+   0.57,
+   0.35,
+   0.23
+  ],
+  "scale": [
+   0.67,
+   0.67,
+   0.67
+  ],
+  "coords": "Object"
+ },
+ "Hair": {
+  "roughness": 0.65,
+  "metallic": 0.0,
+  "texture": "hair_afro01.png.png",
+  "tint": [
+   0.0232,
+   0.0103,
+   0.007
+  ],
+  "alpha": true
+ },
+ "Skin.002": {
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "texture": "skin_young_caucasian_female.jpg.002.jpg",
+  "tint": [
+   0.6,
+   0.2923,
+   0.2
+  ]
+ },
+ "Kaftan | body | baked": {
+  "roughness": 0.82,
+  "metallic": 0.0,
+  "texture": "bake_Kaftan___body.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "cornice": {
+  "roughness": 0.77,
+  "metallic": 0.0,
+  "texture": "Cornice.png",
+  "tint": [
+   0.36,
+   0.55,
+   0.94
+  ]
+ },
+ "Cushion | indigo jacquard": {
+  "roughness": 0.78,
+  "metallic": 0.0,
+  "texture": "floral_jacquard_diff_2k.jpg",
+  "tint": [
+   0.7693,
+   0.8759,
+   3.6647
+  ],
+  "scale": [
+   7.0,
+   7.0,
+   7.0
+  ],
+  "coords": "Object"
+ },
+ "aged gold": {
+  "roughness": 0.43,
+  "metallic": 0.6,
+  "color": [
+   0.3355,
+   0.16,
+   0.0435
+  ],
+  "color2": [
+   0.19,
+   0.073,
+   0.016
+  ]
+ },
+ "Kaftan | sleeve.R.001 | baked": {
+  "roughness": 0.82,
+  "metallic": 0.0,
+  "texture": "bake_Kaftan___sleeve_R_001.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Eye painting": {
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "texture": "Eye-paint.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ]
+ },
+ "Dunyazad | hair": {
+  "roughness": 0.42,
+  "metallic": 0.0,
+  "color": [
+   0.028,
+   0.014,
+   0.009
+  ]
+ },
+ "date light": {
+  "roughness": 0.42,
+  "metallic": 0.0,
+  "color": [
+   0.3115,
+   0.128,
+   0.041
+  ],
+  "color2": [
+   0.192,
+   0.076,
+   0.023
+  ]
+ },
+ "cypress": {
+  "roughness": 0.83,
+  "metallic": 0.0,
+  "color": [
+   0.024,
+   0.061,
+   0.066
+  ],
+  "emission": [
+   0.024,
+   0.061,
+   0.066
+  ],
+  "emission_energy": 0.032
+ },
+ "Slipper | walnut leather.001": {
+  "roughness": 0.6,
+  "metallic": 0.0,
+  "texture": "leather_red_03_coll1_2k.jpg",
+  "tint": [
+   0.61,
+   2.24,
+   3.7
+  ]
+ },
+ "date dark": {
+  "roughness": 0.39,
+  "metallic": 0.0,
+  "color": [
+   0.1715,
+   0.062,
+   0.0185
+  ],
+  "color2": [
+   0.087,
+   0.028,
+   0.012
+  ]
+ },
+ "Skin details": {
+  "roughness": 0.85,
+  "metallic": 0.0,
+  "texture": "look_kfondj.png.png",
+  "tint": [
+   1.0,
+   1.0,
+   1.0
+  ],
+  "alpha": true
+ },
+ "Lashes and lid margin": {
+  "roughness": 0.69,
+  "metallic": 0.0,
+  "color": [
+   0.038,
+   0.014,
+   0.009
+  ]
+ }
+}

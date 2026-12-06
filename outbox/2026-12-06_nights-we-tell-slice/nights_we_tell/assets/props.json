@@ -1,0 +1,260 @@
+{
+ "props": {
+  "lamp": {
+   "center": [
+    -0.91,
+    0.2279,
+    0.64
+   ],
+   "size": [
+    0.298,
+    0.41,
+    0.298
+   ]
+  },
+  "ewer": {
+   "center": [
+    -2.0792,
+    1.687,
+    -3.7177
+   ],
+   "size": [
+    0.521,
+    0.584,
+    0.413
+   ]
+  },
+  "pomegranate": {
+   "center": [
+    1.6785,
+    0.621,
+    0.4699
+   ],
+   "size": [
+    0.377,
+    0.174,
+    0.376
+   ]
+  },
+  "blossom": {
+   "center": [
+    -3.192,
+    1.3302,
+    1.7849
+   ],
+   "size": [
+    0.91,
+    1.334,
+    0.737
+   ]
+  },
+  "slippers": {
+   "center": [
+    2.3612,
+    0.058,
+    -1.6522
+   ],
+   "size": [
+    0.393,
+    0.086,
+    0.406
+   ]
+  },
+  "bookcase": {
+   "center": [
+    -3.8035,
+    1.2165,
+    -0.78
+   ],
+   "size": [
+    0.369,
+    2.449,
+    1.478
+   ]
+  },
+  "tray": {
+   "center": [
+    1.62,
+    0.5497,
+    0.64
+   ],
+   "size": [
+    0.951,
+    0.089,
+    0.951
+   ]
+  },
+  "book": {
+   "center": [
+    0.03,
+    0.481,
+    0.7269
+   ],
+   "size": [
+    0.821,
+    0.551,
+    0.474
+   ]
+  },
+  "daybed": {
+   "center": [
+    2.15,
+    0.5813,
+    -2.5871
+   ],
+   "size": [
+    2.838,
+    1.125,
+    1.076
+   ]
+  },
+  "window": {
+   "center": [
+    0.23,
+    1.6704,
+    -3.534
+   ],
+   "size": [
+    2.13,
+    2.31,
+    0.39
+   ]
+  },
+  "rug": {
+   "center": [
+    -0.0,
+    0.0138,
+    1.1001
+   ],
+   "size": [
+    3.988,
+    0.028,
+    3.267
+   ]
+  }
+ },
+ "Left_Rect": {
+  "origin": [
+   -0.1678,
+   0.5248,
+   0.7571
+  ],
+  "x": [
+   -1.0,
+   0.0067,
+   0.0042
+  ],
+  "y": [
+   -0.0,
+   -0.5298,
+   0.8481
+  ],
+  "z": [
+   0.0079,
+   0.8481,
+   0.5297
+  ]
+ },
+ "Right_Rect": {
+  "origin": [
+   0.2278,
+   0.5248,
+   0.7571
+  ],
+  "x": [
+   -1.0,
+   -0.0067,
+   -0.0042
+  ],
+  "y": [
+   0.0,
+   -0.5298,
+   0.8481
+  ],
+  "z": [
+   -0.0079,
+   0.8481,
+   0.5297
+  ]
+ },
+ "Page grab \u00b7 hand target": {
+  "origin": [
+   0.4126,
+   0.6357,
+   0.572
+  ],
+  "x": [
+   -1.0,
+   -0.0,
+   0.0
+  ],
+  "y": [
+   -0.0,
+   0.8986,
+   -0.4387
+  ],
+  "z": [
+   0.0,
+   -0.4387,
+   -0.8986
+  ]
+ },
+ "closed_door_only": [
+  "Closed-door plaster head",
+  "Closed-door ring handle",
+  "Closed-door ring handle.001",
+  "Closed-door ring plate",
+  "Closed-door ring plate.001",
+  "Closed-door walnut lintel"
+ ],
+ "door_leaf_parts": [
+  "Brass door-knocker handle",
+  "Door crown rail.001",
+  "Door panel bronze outline",
+  "Door panel bronze outline.001",
+  "Incised vine motif",
+  "Incised vine motif.001",
+  "Lunette above door leaf.001",
+  "Meeting stile astragal",
+  "Raised carved inset panel",
+  "Raised carved inset panel.001",
+  "Ring-pull backplate",
+  "Walnut door leaf",
+  "Brass door-knocker handle.001",
+  "Door crown rail",
+  "Door panel bronze outline.002",
+  "Door panel bronze outline.003",
+  "Incised vine motif.002",
+  "Incised vine motif.003",
+  "Lunette above door leaf",
+  "Raised carved inset panel.002",
+  "Raised carved inset panel.003",
+  "Ring-pull backplate.001",
+  "Walnut door leaf.001"
+ ],
+ "hidden_always": [
+  "Lunette above door leaf",
+  "Lunette above door leaf.001"
+ ],
+ "Shahrazad": {
+  "head": [
+   -0.5308,
+   1.0476,
+   1.4861
+  ]
+ },
+ "Dunyazad": {
+  "head": [
+   -0.5246,
+   0.9681,
+   -1.0004
+  ]
+ },
+ "Shahryar": {
+  "head": [
+   2.4345,
+   1.4328,
+   -2.4564
+  ]
+ }
+}

@@ -522,3 +522,103 @@ def render(OUTBOX_FOLDER, views=""):
         for line in (p.stdout + p.stderr).splitlines():
             if line.startswith(("rendered", "GPU:", "Error", "Traceback")): print("  ", line)
     return _finish(stage, dest_name, "colab-render")
+
+
+# ---------------------------------------------------------------- jobs that run on Colab (added for The Nights We Tell)
+GODOT_VER = "4.4.1"
+
+
+def _reassemble(OUTBOX_FOLDER):
+    """Join split files from outbox/<folder> into /content/ft/jobs/<folder>, keeping their paths."""
+    folder = OUTBOX_FOLDER.replace("outbox/", "").strip("/")
+    src = os.path.join(CLONE, "outbox", folder)
+    if not os.path.isdir(src):
+        clone(); run(["git", "pull", "-q"], cwd=CLONE)
+    job = os.path.join(WORK, "jobs", folder); os.makedirs(job, exist_ok=True)
+    mf = os.path.join(src, "manifest.json")
+    items = json.load(open(mf))["files"] if os.path.exists(mf) else []
+    for item in items:
+        out = os.path.join(job, item["path"]); os.makedirs(os.path.dirname(out), exist_ok=True)
+        with open(out, "wb") as w:
+            for part in (item.get("parts") or [item["path"]]):
+                with open(os.path.join(src, part), "rb") as r: shutil.copyfileobj(r, w)
+    return folder, job
+
+
+def blender_job(OUTBOX_FOLDER, script, args="", gpu=True):
+    """Run one of Claude's Blender scripts (from tools/ in the repo) on Colab, and send its output folder back.
+    In args, {job} is the reassembled outbox folder and {out} is the folder that gets sent back.
+    Example: blender_job("2026-12-06_nights-we-tell-slice", "export_game.py", "{job}/Chamber-v06-with-cast.blend {out} 2048")"""
+    folder, job = _reassemble(OUTBOX_FOLDER)
+    dest_name, stage = _new_stage(folder + "-" + os.path.splitext(script)[0])
+    blender = _blender()
+    env = dict(os.environ); env["GPU"] = "1" if gpu else ""
+    cmd = [blender, "-b", "-P", os.path.join(CLONE, "tools", script), "--"] + args.format(job=job, out=stage).split()
+    print("Running", script, "...")
+    p = subprocess.run(cmd, capture_output=True, text=True, env=env)
+    for line in (p.stdout + p.stderr).splitlines()[-40:]:
+        if not line.startswith(("Fra:", "Info")): print("  ", line)
+    return _finish(stage, dest_name, "colab-blender-job")
+
+
+def _godot():
+    """Godot editor binary and export templates, downloaded once per Colab session."""
+    gd = os.path.join(WORK, "godot"); os.makedirs(gd, exist_ok=True)
+    exe = os.path.join(gd, f"Godot_v{GODOT_VER}-stable_linux.x86_64")
+    base = f"https://github.com/godotengine/godot/releases/download/{GODOT_VER}-stable/"
+    if not os.path.exists(exe):
+        run(["wget", "-q", base + f"Godot_v{GODOT_VER}-stable_linux.x86_64.zip", "-O", gd + "/g.zip"])
+        run(["unzip", "-oq", gd + "/g.zip", "-d", gd]); os.chmod(exe, 0o755)
+    tpl = os.path.expanduser(f"~/.local/share/godot/export_templates/{GODOT_VER}.stable")
+    if not os.path.isdir(tpl):
+        print("Downloading export templates (about 1 GB, Colab's internet, not yours) ...")
+        run(["wget", "-q", base + f"Godot_v{GODOT_VER}-stable_export_templates.tpz", "-O", gd + "/t.zip"])
+        run(["unzip", "-oq", gd + "/t.zip", "-d", gd])
+        os.makedirs(os.path.dirname(tpl), exist_ok=True); shutil.move(os.path.join(gd, "templates"), tpl)
+    return exe
+
+
+def _godot_project(job):
+    for dp, _, fs in os.walk(job):
+        if "project.godot" in fs: return dp
+    raise RuntimeError("No project.godot in the outbox folder")
+
+
+def godot_build(OUTBOX_FOLDER, preset="Windows Desktop"):
+    """Build the game from outbox/<folder> and put the zip in My Drive/file-transfer/builds/.
+    preset: "Windows Desktop" or "Web". Nothing big goes through your connection."""
+    from google.colab import drive as gdrive
+    gdrive.mount("/content/drive")
+    folder, job = _reassemble(OUTBOX_FOLDER); proj = _godot_project(job); exe = _godot()
+    print("Importing assets ..."); subprocess.run([exe, "--headless", "--path", proj, "--import"], capture_output=True)
+    sub = "web" if preset == "Web" else "windows"
+    outdir = os.path.join(proj, "export", sub); os.makedirs(outdir, exist_ok=True)
+    target = os.path.join(outdir, "index.html" if preset == "Web" else "TheNightsWeTell.exe")
+    print("Exporting", preset, "...")
+    p = subprocess.run([exe, "--headless", "--path", proj, "--export-release", preset, target], capture_output=True, text=True)
+    for line in (p.stdout + p.stderr).splitlines()[-15:]: print("  ", line)
+    dst = "/content/drive/MyDrive/file-transfer/builds"; os.makedirs(dst, exist_ok=True)
+    zipbase = os.path.join(dst, f"{folder}-{sub}")
+    shutil.make_archive(zipbase, "zip", outdir)
+    print("Build saved to Drive:", zipbase + ".zip")
+    return zipbase + ".zip"
+
+
+def godot_movie(OUTBOX_FOLDER, seconds=240, fps=24):
+    """Play the game on autoplay and record it with Godot's movie maker. A small MP4 lands in
+    My Drive/file-transfer/movies/, so you can watch progress without downloading the game."""
+    from google.colab import drive as gdrive
+    gdrive.mount("/content/drive")
+    folder, job = _reassemble(OUTBOX_FOLDER); proj = _godot_project(job); exe = _godot()
+    run(["bash", "-c", "which Xvfb >/dev/null || (apt-get -qq update && apt-get -qq install -y xvfb > /dev/null)"])
+    subprocess.run([exe, "--headless", "--path", proj, "--import"], capture_output=True)
+    avi = os.path.join(WORK, f"{folder}.avi")
+    print("Recording", seconds, "seconds of play ...")
+    subprocess.run(["xvfb-run", "-a", "-s", "-screen 0 1280x720x24", exe, "--path", proj, "--rendering-driver", "opengl3",
+                    "--resolution", "1280x720", "--write-movie", avi, "--fixed-fps", str(fps), "--quit-after", str(seconds * fps),
+                    "--", "--autoplay", "--watch"], capture_output=True)
+    dst = "/content/drive/MyDrive/file-transfer/movies"; os.makedirs(dst, exist_ok=True)
+    mp4 = os.path.join(dst, f"{folder}.mp4")
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", avi, "-vf", "scale=960:-2", "-c:v", "libx264", "-crf", "30", "-preset", "veryfast", mp4])
+    print("Movie saved to Drive:", mp4, f"({os.path.getsize(mp4) // 1048576} MB)")
+    return mp4
