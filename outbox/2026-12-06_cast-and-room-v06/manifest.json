@@ -1,0 +1,98 @@
+{
+  "name": "2026-12-06_cast-and-room-v06",
+  "source": "Claude",
+  "created": "2026-12-06T13:20:00",
+  "note": "Characters, room and cast blocking for Drive",
+  "files": [
+    {
+      "path": "00 Read me.md",
+      "bytes": 1374,
+      "sha256": "fec5f088e1dd9a263e4145048b0f86fe530b1e74a6dec2aa1dbaa3902e5ea6f7"
+    },
+    {
+      "path": "Chamber-v06-with-cast.blend",
+      "bytes": 198661817,
+      "sha256": "bbe5969b253e3d2b341a76cfdf9edfbed4230060bd0094e2e68629030bf078a7",
+      "parts": [
+        "Chamber-v06-with-cast.blend.part001",
+        "Chamber-v06-with-cast.blend.part002",
+        "Chamber-v06-with-cast.blend.part003"
+      ]
+    },
+    {
+      "path": "Storytelling-Chamber-v06.blend",
+      "bytes": 36949739,
+      "sha256": "76a7af5d3901ac603a9c0f8f1e9b2cd1aa78552720659d492eebc9c740526acb"
+    },
+    {
+      "path": "characters/Dunyazad-v04.blend",
+      "bytes": 55063972,
+      "sha256": "ef08371e9bd6485a728ede09203f4e249e6133c695be42ee5708effd13106919"
+    },
+    {
+      "path": "characters/Shahrazad-v07.blend",
+      "bytes": 54819624,
+      "sha256": "307f831396a7c79ba3aece7d5b174f83f4057e4d0b68957e86ec2b6ca0cbf015"
+    },
+    {
+      "path": "characters/Shahryar-v03.blend",
+      "bytes": 68148031,
+      "sha256": "cd77542468f949ff2802b9ca088683e6f1e79164912bfe6a061f10f2759a520a"
+    },
+    {
+      "path": "scripts/add_hair.py",
+      "bytes": 1953,
+      "sha256": "9668e2da75b3bf9e8f5964800fb4c456c4f814b46cfec5b40a2624392740c67f"
+    },
+    {
+      "path": "scripts/book_fix.py",
+      "bytes": 6755,
+      "sha256": "3954b34f7e7c9f2e379c32f5a5cb09a3b9a167080281ebc5eb95213554dafaf8"
+    },
+    {
+      "path": "scripts/chamber_fix.py",
+      "bytes": 13344,
+      "sha256": "7503f909685c86289dd5ea900cd9ab5297e10781d18b1f63bcd74966750f7c2b"
+    },
+    {
+      "path": "scripts/garments_char.py",
+      "bytes": 39048,
+      "sha256": "f69f06ffdb43495b5eb642d30aa8df74d98c5f048412fbbe9f4dcfa1e10e9c10"
+    },
+    {
+      "path": "scripts/place_chars.py",
+      "bytes": 4861,
+      "sha256": "a6f5a724b1bb392b90a18ddaba6360e8786cd2ee686e779af72fbbfc6da05fe6"
+    },
+    {
+      "path": "scripts/shy_hair.py",
+      "bytes": 8785,
+      "sha256": "5833dc03226e345bbe69c7dfd28b4df8e8e96053798381f6ff050d830b0e0a53"
+    },
+    {
+      "path": "renders/Cast-blocking-01 Doorway.png",
+      "bytes": 642154,
+      "sha256": "8686455ada41b0d446404f550a54f313617c343af1cbee1473829fc893b63362"
+    },
+    {
+      "path": "renders/Cast-blocking-02 Gameplay.png",
+      "bytes": 752474,
+      "sha256": "6feea98a42d53da0ba0134579b12a805606c4a7a666d7d554f4ce03cf5004b50"
+    },
+    {
+      "path": "renders/Cast-blocking-03 Reverse.png",
+      "bytes": 618262,
+      "sha256": "bb160a250dabc0ba94e0465bcc8b8ff85b948cb5cb6d8ab71ae5aa5a4dd70ba8"
+    },
+    {
+      "path": "renders/Cast-blocking-all-shots.png",
+      "bytes": 2012282,
+      "sha256": "83313fc9e8718d73cb40308b37d1f08e2f80ea873efa0ee1ec3a357fa346c2e8"
+    },
+    {
+      "path": "renders/pageturn.png",
+      "bytes": 412030,
+      "sha256": "247270ba4c541a34dc64c417de9ba70c46420fd44cedcb2d2d99cddbd81b0409"
+    }
+  ]
+}
