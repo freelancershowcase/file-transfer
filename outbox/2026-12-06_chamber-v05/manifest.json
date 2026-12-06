@@ -1,0 +1,48 @@
+{
+  "name": "2026-12-06_chamber-v05",
+  "source": "Claude",
+  "created": "2026-12-06T12:45:00",
+  "note": "Chamber v05 for Drive",
+  "files": [
+    {
+      "path": "00 Read me.md",
+      "bytes": 1097,
+      "sha256": "28c58b3f64721a345b0709676cbb7b664296fb71db80259353865d3a56792254"
+    },
+    {
+      "path": "Storytelling-Chamber-v05.blend",
+      "bytes": 37172595,
+      "sha256": "0197dca4bb21306169c563883b096c838df94ee6566bc3a0f93f6241bd6bfb9f"
+    },
+    {
+      "path": "scripts/chamber_fix.py",
+      "bytes": 13344,
+      "sha256": "7503f909685c86289dd5ea900cd9ab5297e10781d18b1f63bcd74966750f7c2b"
+    },
+    {
+      "path": "renders/01 Doorway.png",
+      "bytes": 1142665,
+      "sha256": "b21c006c15d39fdd66cf0be2bd82401c4dcad8f60ab9896f92380323abb53472"
+    },
+    {
+      "path": "renders/02 Gameplay.png",
+      "bytes": 1263291,
+      "sha256": "12ab0f000952beb7cf187aed77ff8063c6acd14eafbca4ae48faef37bdd72c66"
+    },
+    {
+      "path": "renders/03 Reverse.png",
+      "bytes": 1141331,
+      "sha256": "93edc7828e6eb389b0f773f9a8d75f952729e66eb9818a4010d586f628988882"
+    },
+    {
+      "path": "renders/04 Tray detail.png",
+      "bytes": 1213222,
+      "sha256": "c7a1e36ec9257bb73787d0d374432d01995fc70185586f1a4fda6a07c306df56"
+    },
+    {
+      "path": "renders/Chamber-v05-vs-approved.png",
+      "bytes": 2538245,
+      "sha256": "f3e9a72571433f1941c1d1b3dafbbf5f933218870d5d1f11a05beeea21e7ae72"
+    }
+  ]
+}
