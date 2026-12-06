@@ -1,0 +1,157 @@
+{
+  "name": "2026-12-06_2026-12-06-characters-v1-renders",
+  "source": "colab-render",
+  "created": "2026-12-06T08:26:00",
+  "files": [
+    {
+      "path": "Shahryar-v02/body_back.png",
+      "bytes": 1987573,
+      "sha256": "9c90843412c271245e4ad09a276cd5b073e9bca9b87809c1cbb43042c49b0872"
+    },
+    {
+      "path": "Shahryar-v02/body_front.png",
+      "bytes": 2069290,
+      "sha256": "e07db456d1ae07a0efafb9541363a13f1fa8da1005e45c22243f7ad5912680bc"
+    },
+    {
+      "path": "Shahryar-v02/body_profile.png",
+      "bytes": 1846698,
+      "sha256": "61b85fa7ff03c22cf7336bd821b1d08a9e69fd8fcef2e98b107a395758fd24d1"
+    },
+    {
+      "path": "Shahryar-v02/body_threeq.png",
+      "bytes": 2047938,
+      "sha256": "21217d4206fc4485d03a975efbd3bd330666d595dba0a4d2b77a82a4a5d1ce1f"
+    },
+    {
+      "path": "Shahryar-v02/head_back.png",
+      "bytes": 1201074,
+      "sha256": "4e17c3507c4fd109f13ed73277376061e3a126a1c299f328702a210238872192"
+    },
+    {
+      "path": "Shahryar-v02/head_front.png",
+      "bytes": 1243499,
+      "sha256": "9f36d8bee83127e8d437fbb643ec1af8340228a9b8220fd124463aff39a2b34c"
+    },
+    {
+      "path": "Shahryar-v02/head_left34.png",
+      "bytes": 1244760,
+      "sha256": "eef07b1622324beb89ea6284d0910cc8e8f938aaf0fa19d6382bff47ab6fa800"
+    },
+    {
+      "path": "Shahryar-v02/head_leftprofile.png",
+      "bytes": 1125242,
+      "sha256": "3ceb1be6cfa5305000d7943fb5f92a16c3dc24750ca61ea8c9557e46f66acaa0"
+    },
+    {
+      "path": "Shahryar-v02/head_right34.png",
+      "bytes": 1238436,
+      "sha256": "30bcffeed9b0e605759bc6f437a908d37721d28bec94de9668c0b024e9092541"
+    },
+    {
+      "path": "Shahryar-v02/head_rightprofile.png",
+      "bytes": 1127114,
+      "sha256": "fe451c213152111816b98a729a96098e6fa84d0eed48431562a2ac40f8de6081"
+    },
+    {
+      "path": "Dunyazad-v03/body_back.png",
+      "bytes": 2065244,
+      "sha256": "1ad8d3528a9b7560af6c597b7abbcb6703f876cee75c48f482ffb91a171c16a5"
+    },
+    {
+      "path": "Dunyazad-v03/body_front.png",
+      "bytes": 2081097,
+      "sha256": "2aa8dcbcc96a9fdbb4159a069083e0e3b25d5bd7ed644135f04224ea493df557"
+    },
+    {
+      "path": "Dunyazad-v03/body_profile.png",
+      "bytes": 1875083,
+      "sha256": "efe5b8d83291cc9c03e893a04b2fb646e727670c2cdef7c59e10f8f7fb5f0c9d"
+    },
+    {
+      "path": "Dunyazad-v03/body_threeq.png",
+      "bytes": 2074221,
+      "sha256": "cc010093682ab9bf763037540c71a2a20dc3dc2d156f93b7c434e65004e26ca2"
+    },
+    {
+      "path": "Dunyazad-v03/head_back.png",
+      "bytes": 1253003,
+      "sha256": "c64a7f4a00102b398a444e8ad6d370fbf236cfbba524752eb2363bfa866ae180"
+    },
+    {
+      "path": "Dunyazad-v03/head_front.png",
+      "bytes": 1252088,
+      "sha256": "a97088a892c12c2397cef1e716ee9e4c83df23b02c6a2e42e84a5ecf399e3a62"
+    },
+    {
+      "path": "Dunyazad-v03/head_left34.png",
+      "bytes": 1256840,
+      "sha256": "0ed9d0c0377dc55953c0748dad1e090c2d8ba02f0c61348148d123d4dee53d94"
+    },
+    {
+      "path": "Dunyazad-v03/head_leftprofile.png",
+      "bytes": 1165223,
+      "sha256": "ff751c749882371cfd4c531ac6f9e81455f978a85c5f853a756ba5ae61710cb7"
+    },
+    {
+      "path": "Dunyazad-v03/head_right34.png",
+      "bytes": 1254334,
+      "sha256": "595e4ed854f998058f8d170ba992754bdd0a3bc55cec81f30a3f8fb10e0b31fc"
+    },
+    {
+      "path": "Dunyazad-v03/head_rightprofile.png",
+      "bytes": 1167648,
+      "sha256": "931b22848db3bf69a615b1c7700aab9012804e25c5badadf3fc79cb12fe32986"
+    },
+    {
+      "path": "Shahrazad-v06/body_back.png",
+      "bytes": 2015148,
+      "sha256": "bee53165c7e46897401696ce6288dbce2921574155d15171df0be9a5815cd9ac"
+    },
+    {
+      "path": "Shahrazad-v06/body_front.png",
+      "bytes": 2021567,
+      "sha256": "f56b151b28d8bf1610c36557c3d4617fd5e663c2324918e1aac92196fec59f74"
+    },
+    {
+      "path": "Shahrazad-v06/body_profile.png",
+      "bytes": 1827006,
+      "sha256": "bcd73204580f912af37a07b08b5f59eb0d1791935dfac637be4ef3c4a348b950"
+    },
+    {
+      "path": "Shahrazad-v06/body_threeq.png",
+      "bytes": 2012119,
+      "sha256": "2e4dfa0ae6eb6eccbcf9d77ddce875126bc964fcf451f27a8f0c34d02740ae58"
+    },
+    {
+      "path": "Shahrazad-v06/head_back.png",
+      "bytes": 1251788,
+      "sha256": "2b710aa200c8a7b9c314b7e18c7ee2b6b56a5d23ae9fab1bb0c2c4ae6ff66eaa"
+    },
+    {
+      "path": "Shahrazad-v06/head_front.png",
+      "bytes": 1250264,
+      "sha256": "907a31c551e543f637930f70bfc475753cb468207a6165a94282247c8b0973bb"
+    },
+    {
+      "path": "Shahrazad-v06/head_left34.png",
+      "bytes": 1247826,
+      "sha256": "795c2d1e88da6517372f116d4a5fa40548d3124fb4805b12408b1c058d2e85cb"
+    },
+    {
+      "path": "Shahrazad-v06/head_leftprofile.png",
+      "bytes": 1150265,
+      "sha256": "c1ef927c7c33288adc8a732d961e67c076f4a0c5f75586c816302a3b8b4bde7f"
+    },
+    {
+      "path": "Shahrazad-v06/head_right34.png",
+      "bytes": 1247021,
+      "sha256": "0d7f98cc1d2f949cea5bd858ea514fec217507af1944e1260b4a4bbff9b91c6c"
+    },
+    {
+      "path": "Shahrazad-v06/head_rightprofile.png",
+      "bytes": 1149025,
+      "sha256": "ac6e821eb03f0d8e9649875e5a980c88342b8fdff50c950e451eb17493ffcca3"
+    }
+  ]
+}
