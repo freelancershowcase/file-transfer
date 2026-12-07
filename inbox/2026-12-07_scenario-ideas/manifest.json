@@ -1,0 +1,32 @@
+{
+  "name": "2026-12-07_scenario-ideas",
+  "source": "scenario ideas",
+  "created": "2026-12-07T11:18:43",
+  "files": [
+    {
+      "path": "scientific",
+      "bytes": 21874969,
+      "sha256": "c17112857e57034e5d8befeeb0fafae799468c1dcaf03e818b2dcb48edd287a9"
+    },
+    {
+      "path": "ali & pegah",
+      "bytes": 12363915,
+      "sha256": "c7ca3863db82b490920ee40614e359f23b05b48eb0abed8ddb1ebbe2d903cf3b"
+    },
+    {
+      "path": "English",
+      "bytes": 8386464,
+      "sha256": "039eff1c77df85d3b46fb9f1d38c7a2610e181b9f7094f6201553e926ac47cec"
+    },
+    {
+      "path": "motion",
+      "bytes": 17225118,
+      "sha256": "095d206552d904f2f4c62f6d25b33e346a614547c0ce73851b389e40c1066675"
+    },
+    {
+      "path": "cosmetics and beauty",
+      "bytes": 11673905,
+      "sha256": "4531c885b49278fa4bf54eb8f3c34c538f74dd4aa62a90d099fac2bd7ec756e5"
+    }
+  ]
+}
