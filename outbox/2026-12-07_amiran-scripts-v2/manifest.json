@@ -1,0 +1,26 @@
+{
+  "name": "2026-12-07_amiran-scripts-v2",
+  "source": "Amiran reel 01 pitch scripts v2",
+  "files": [
+    {
+      "path": "Amiran-Reel-01-Negahban.docx",
+      "bytes": 168241,
+      "sha256": "2cc8532c79158817b7d7999f00cb9e61329901d4ee9d132394c151a1921d7566"
+    },
+    {
+      "path": "Amiran-Reel-01-Negahban.pdf",
+      "bytes": 86981,
+      "sha256": "cff818cc858d9eb4e6ba3e99e21195047929cde7c1eb342d5cdbcde601834177"
+    },
+    {
+      "path": "Amiran-Reel-01-Yek-Kalagh.docx",
+      "bytes": 168764,
+      "sha256": "4a0d86f9bb9c1eddb9b2d3582968f8c34d5ee09592f80280fdc04847a28f9c88"
+    },
+    {
+      "path": "Amiran-Reel-01-Yek-Kalagh.pdf",
+      "bytes": 93383,
+      "sha256": "2b287248d2d86bd96fc10c2076b7e9b3ef07dbb5dfc16a0a1c0a85126a7a288c"
+    }
+  ]
+}
