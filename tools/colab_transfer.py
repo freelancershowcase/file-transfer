@@ -18,10 +18,12 @@ CLONE = f"{WORK}/repo"
 
 def run(cmd, cwd=None):
     """Run a shell command, hiding the token from anything printed."""
-    p = subprocess.run(cmd, cwd=cwd, shell=True, capture_output=True, text=True)
+    shell = isinstance(cmd, str)
+    p = subprocess.run(cmd, cwd=cwd, shell=shell, capture_output=True, text=True)
     out = (p.stdout + p.stderr).replace(TOKEN, "***")
     if p.returncode:
-        raise RuntimeError(f"Command failed: {cmd.replace(TOKEN, '***')}\n{out}")
+        shown = cmd if shell else " ".join(cmd)
+        raise RuntimeError(f"Command failed: {shown.replace(TOKEN, '***')}\n{out}")
     return out
 
 def sha256(path):
@@ -533,7 +535,7 @@ def _reassemble(OUTBOX_FOLDER):
     folder = OUTBOX_FOLDER.replace("outbox/", "").strip("/")
     src = os.path.join(CLONE, "outbox", folder)
     if not os.path.isdir(src):
-        clone(); run(["git", "pull", "-q"], cwd=CLONE)
+        print("Downloading the outbox folder from GitHub ..."); clone()
     job = os.path.join(WORK, "jobs", folder); os.makedirs(job, exist_ok=True)
     mf = os.path.join(src, "manifest.json")
     items = json.load(open(mf))["files"] if os.path.exists(mf) else []
@@ -609,9 +611,10 @@ def godot_movie(OUTBOX_FOLDER, seconds=240, fps=24):
     My Drive/file-transfer/movies/, so you can watch progress without downloading the game."""
     from google.colab import drive as gdrive
     gdrive.mount("/content/drive")
-    folder, job = _reassemble(OUTBOX_FOLDER); proj = _godot_project(job); exe = _godot()
+    folder, job = _reassemble(OUTBOX_FOLDER); proj = _godot_project(job)
+    print("Getting Godot ..."); exe = _godot()
     run(["bash", "-c", "which Xvfb >/dev/null || (apt-get -qq update && apt-get -qq install -y xvfb > /dev/null)"])
-    subprocess.run([exe, "--headless", "--path", proj, "--import"], capture_output=True)
+    print("Importing assets ..."); subprocess.run([exe, "--headless", "--path", proj, "--import"], capture_output=True)
     avi = os.path.join(WORK, f"{folder}.avi")
     print("Recording", seconds, "seconds of play ...")
     subprocess.run(["xvfb-run", "-a", "-s", "-screen 0 1280x720x24", exe, "--path", proj, "--rendering-driver", "opengl3",
