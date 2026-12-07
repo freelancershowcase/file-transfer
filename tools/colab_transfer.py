@@ -9,6 +9,7 @@ PART_MB = 90
 
 
 
+import time
 import hashlib, io, json, os, re, shutil, subprocess, datetime
 from google.colab import userdata
 
@@ -606,7 +607,7 @@ def godot_build(OUTBOX_FOLDER, preset="Windows Desktop"):
     return zipbase + ".zip"
 
 
-def godot_movie(OUTBOX_FOLDER, seconds=240, fps=24):
+def godot_movie(OUTBOX_FOLDER, seconds=240, fps=10, size="854x480"):
     """Play the game on autoplay and record it with Godot's movie maker. A small MP4 lands in
     My Drive/file-transfer/movies/, so you can watch progress without downloading the game."""
     from google.colab import drive as gdrive
@@ -616,10 +617,17 @@ def godot_movie(OUTBOX_FOLDER, seconds=240, fps=24):
     run(["bash", "-c", "which Xvfb >/dev/null || (apt-get -qq update && apt-get -qq install -y xvfb > /dev/null)"])
     print("Importing assets ..."); subprocess.run([exe, "--headless", "--path", proj, "--import"], capture_output=True)
     avi = os.path.join(WORK, f"{folder}.avi")
-    print("Recording", seconds, "seconds of play ...")
-    subprocess.run(["xvfb-run", "-a", "-s", "-screen 0 1280x720x24", exe, "--path", proj, "--rendering-driver", "opengl3",
-                    "--resolution", "1280x720", "--write-movie", avi, "--fixed-fps", str(fps), "--quit-after", str(seconds * fps),
-                    "--", "--autoplay", "--watch"], capture_output=True)
+    frames = seconds * fps
+    print(f"Recording {seconds} seconds of play at {size}, {fps} fps ({frames} frames). A progress line prints every 2 minutes.")
+    w, h = size.split("x")
+    gp = subprocess.Popen(["xvfb-run", "-a", "-s", f"-screen 0 {w}x{h}x24", exe, "--path", proj, "--rendering-driver", "opengl3",
+                           "--resolution", size, "--write-movie", avi, "--fixed-fps", str(fps), "--quit-after", str(frames),
+                           "--", "--autoplay", "--watch"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    t0 = time.time()
+    while gp.poll() is None:
+        time.sleep(120)
+        mb = os.path.getsize(avi) // 1048576 if os.path.exists(avi) else 0
+        print(f"  {int(time.time() - t0) // 60} min in, recording is {mb} MB so far", flush=True)
     dst = "/content/drive/MyDrive/file-transfer/movies"; os.makedirs(dst, exist_ok=True)
     mp4 = os.path.join(dst, f"{folder}.mp4")
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", avi, "-vf", "scale=960:-2", "-c:v", "libx264", "-crf", "30", "-preset", "veryfast", mp4])
