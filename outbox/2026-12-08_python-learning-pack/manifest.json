@@ -1,0 +1,247 @@
+{
+  "name": "2026-12-08_python-learning-pack",
+  "source": "Claude",
+  "created": "2026-12-08T21:04:40",
+  "note": "Free Python learning pack: books, courses, games and exercises. Start with README.md.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 6698,
+      "sha256": "109681d1ab465c2559e31e7b2f4da6ffd28823ea279ff1ca53f2130a27e48f4e"
+    },
+    {
+      "path": "03 Visual and cheat sheets/Comprehensive Python cheatsheet.zip",
+      "bytes": 8515064,
+      "sha256": "ba4a33f1fe84599910dc29cd44ba9999254c1a496c45744d75d01767b358e2c5"
+    },
+    {
+      "path": "03 Visual and cheat sheets/Python Crash Course 3rd edition - code and all cheat sheets.zip",
+      "bytes": 36387068,
+      "sha256": "6cdcc52f52a7a1646942f89e337c5f83dfd3345837a1df9d1a4d669ee68e4e52"
+    },
+    {
+      "path": "03 Visual and cheat sheets/Python is cool.zip",
+      "bytes": 14402,
+      "sha256": "487d0f2ce350e5f2a776380fed19ce74f6d9e3aba7fd9b7db590104bafcbd15f"
+    },
+    {
+      "path": "03 Visual and cheat sheets/Turtle drawing tutorial.zip",
+      "bytes": 17824143,
+      "sha256": "14fbb88d6fb2091768172dc7144ffd5a4bde5b4e834f7d62a7055a7dd4fe5a02"
+    },
+    {
+      "path": "03 Visual and cheat sheets/thonny-5.0.1-py3-none-any.whl",
+      "bytes": 2725257,
+      "sha256": "94eb9fc3d9f45acffcda51c17e75f56bb4b14427fee0467e14fb4f6210c33041"
+    },
+    {
+      "path": "00 Read first/100 Page Python Intro - book.html",
+      "bytes": 999183,
+      "sha256": "e85bc0b3f7a2240d905a27afb978c226447193b755d9a3e7967984716058bd36"
+    },
+    {
+      "path": "00 Read first/A Byte of Python - book.html",
+      "bytes": 4636507,
+      "sha256": "0f72adc25eda4ff10c0aa268aff36b81348c8fa71f43b9f812ddad91e3b96bd6"
+    },
+    {
+      "path": "00 Read first/Python Crash Course - cheat sheets.pdf",
+      "bytes": 758659,
+      "sha256": "31a628f6d2545930d4e5007531dc021f7cb99c99e42b1d676fed906c3fd11d70"
+    },
+    {
+      "path": "00 Read first/Python for Everybody - book.pdf",
+      "bytes": 2057320,
+      "sha256": "75a0cad5535730ae28af4fe78248c39c5cba9cbd2e307d8e6659c27512853f1f"
+    },
+    {
+      "path": "00 Read first/Python for Everybody - lecture slides.zip",
+      "bytes": 14207731,
+      "sha256": "48b2630de6a0fc9a3c1eafe64f1b7cb2f5fd9c9943a2054e20f424d08971d825"
+    },
+    {
+      "path": "00 Read first/Think Python - glossary by chapter.pdf",
+      "bytes": 289547,
+      "sha256": "226ae229c8b48aea8fbdaeabe72dd5802fa163999d897f3848bab05834317203"
+    },
+    {
+      "path": "00 Read first/Think Python 3rd edition - full book as notebooks.zip",
+      "bytes": 584398,
+      "sha256": "14a573936a0bc85f4c8c4803c7e6eb9fa7479accc0d9f80ba1dc4ada76406607"
+    },
+    {
+      "path": "05 Make games/KidsCanCode Pygame tutorials.zip",
+      "bytes": 144130882,
+      "sha256": "71843a9344773caa46da82161973fb8bee6d4e7ffba0f9386b2efc98aef4e683",
+      "parts": [
+        "05 Make games/KidsCanCode Pygame tutorials.zip.part001",
+        "05 Make games/KidsCanCode Pygame tutorials.zip.part002"
+      ]
+    },
+    {
+      "path": "05 Make games/Pygame Zero.zip",
+      "bytes": 3122565,
+      "sha256": "5d934b89f3cce0ec326e488bbc95ebddfcfa01c5c8cd7de71e372f0a0eb0a0b8"
+    },
+    {
+      "path": "05 Make games/Python Arcade - docs and examples.zip",
+      "bytes": 63662613,
+      "sha256": "391396eec9413b9daf2f81eb80a8fbcdcee035cb9c4fc346091467fde722442b"
+    },
+    {
+      "path": "05 Make games/Ultimate Pygame intro - Clear Code.zip",
+      "bytes": 13040082,
+      "sha256": "1d5963acea9c48a0d0818cb30245f70aa7f77fb148634de113fdb0b2a958bddc"
+    },
+    {
+      "path": "06 Practice and projects/100 Python exercises.zip",
+      "bytes": 780793,
+      "sha256": "526b4f0a9492ac1910ec0797a42f9d465d50f9adb82b91503bf2189381df5be2"
+    },
+    {
+      "path": "06 Practice and projects/Build your own X.zip",
+      "bytes": 31485,
+      "sha256": "9f128598526b1606c2195e9bc34483f7b51bbf7a49e9a624320877c6718d5f8a"
+    },
+    {
+      "path": "06 Practice and projects/Interactive coding challenges.zip",
+      "bytes": 3102437,
+      "sha256": "fa63038b61cc64e18b6c98baf4b3f80382957aca473849b0bb79cccb423e434f"
+    },
+    {
+      "path": "06 Practice and projects/Project based learning list.zip",
+      "bytes": 54123,
+      "sha256": "c4c0d99c8d0c5985664508fc539af446b0e94514171691c282b6928d3ea4e512"
+    },
+    {
+      "path": "06 Practice and projects/Project ideas list.zip",
+      "bytes": 1599016,
+      "sha256": "a0ccb67804159991ca7dd98b55f7ac9b62b01f661e8147a6a47e35790e33559b"
+    },
+    {
+      "path": "06 Practice and projects/Python mini projects.zip",
+      "bytes": 55147824,
+      "sha256": "eb849bb8fe0b23d6aa1e5d9f2821306f34c3ee85fd86a681a977431043b089b7"
+    },
+    {
+      "path": "06 Practice and projects/WTF Python - surprising Python.zip",
+      "bytes": 276622,
+      "sha256": "05771fadb9e944103eb24d54b8083ec460da84ef84239c1446ae30a8ee1abb0f"
+    },
+    {
+      "path": "01 Courses/30 Days of Python.zip",
+      "bytes": 30692048,
+      "sha256": "5ee43c0a23841daea3c910a382c0dadd93378b49bfbbb039482f5e393065d37d"
+    },
+    {
+      "path": "01 Courses/Akuli Python tutorial.zip",
+      "bytes": 659851,
+      "sha256": "8d649df8b0fd48b717677b1cb65e13096c5905234a0f343f4a9d1e6bbbd8bc16"
+    },
+    {
+      "path": "01 Courses/Complete Python 3 Bootcamp notebooks.zip",
+      "bytes": 30334329,
+      "sha256": "ce5104ce28fe6f0c9d66d759912095bce06f7e5e26eee12352c3b51e90e7b583"
+    },
+    {
+      "path": "01 Courses/Learn Python 3 notebooks.zip",
+      "bytes": 3231566,
+      "sha256": "8979ec9baa0f1f1e436a51101c50ff59ac3a2e22ed160e75b592abd3f2f47bf8"
+    },
+    {
+      "path": "01 Courses/Learn Python playground.zip",
+      "bytes": 106400,
+      "sha256": "0d4bfb3c66c762d30cec671393b9b3589017d09db71d6396f90586ece16d398e"
+    },
+    {
+      "path": "01 Courses/Practical Python - David Beazley.zip",
+      "bytes": 373794,
+      "sha256": "7dda3fcccc3d03cf04ec63658b1372c0e489dd59da8a194d28ca9c67c8dce986"
+    },
+    {
+      "path": "01 Courses/Python for Everybody - code files.zip",
+      "bytes": 1354711,
+      "sha256": "dbabe943dfb221ebca057707130b4e043c4d91ee9ce5db625e456912b63646ec"
+    },
+    {
+      "path": "02 Books/100 Page Python Intro - source and exercises.zip",
+      "bytes": 786747,
+      "sha256": "8d362d15f32c2c91d1a7449cb4e6d3cf03418881483c87c8918dedbbbb24a37a"
+    },
+    {
+      "path": "02 Books/A Byte of Python - source.zip",
+      "bytes": 2578278,
+      "sha256": "4d41c797f1180a4062ee6a07fcfac436dafee705424ba9bdbc28053e3f0a33be"
+    },
+    {
+      "path": "02 Books/Automate the Boring Stuff - code.zip",
+      "bytes": 1361926,
+      "sha256": "bd0eb748c35b43321b4b9cbcb766c1255f1ef210b736b736d5f4aa2911f3eb93"
+    },
+    {
+      "path": "02 Books/Cracking Codes with Python - code.zip",
+      "bytes": 366125,
+      "sha256": "7c82008f868f427210a1f39a09c2d49004c0abb21b3cc7353bbe9852149cafec"
+    },
+    {
+      "path": "02 Books/Hitchhikers Guide to Python.zip",
+      "bytes": 4893539,
+      "sha256": "0d6b78086c60d16544dc41a44d7d4a5d38646fe312ba0827eacbc96fb062d587"
+    },
+    {
+      "path": "02 Books/Think Python 2nd edition - source and code.zip",
+      "bytes": 2927544,
+      "sha256": "8664d2322bda15737244fc88e61cf0aa3c69aee3897b64ce52cc913709a31823"
+    },
+    {
+      "path": "02 Books/Think Python 3rd edition - source.zip",
+      "bytes": 3558220,
+      "sha256": "bfb05e15144819e209ac41b78bccd81e12715573cb6b9dabeadcf265c3cbc9ad"
+    },
+    {
+      "path": "02 Books/Whirlwind Tour of Python.zip",
+      "bytes": 266267,
+      "sha256": "8175d41db24aa2301be0b4b5bb3cc486bf6e93b5f59619f0322181bad544e4d8"
+    },
+    {
+      "path": "04 Learn by playing/Big Book of Small Python Projects.zip",
+      "bytes": 238145,
+      "sha256": "9249a950fb828ba715250e5250996b1b9ead6c33c33106be301a5449f8cd6fd9"
+    },
+    {
+      "path": "04 Learn by playing/Exercism Python exercises.zip",
+      "bytes": 2552212,
+      "sha256": "4cebdf6c35bb15a7d9e6f89242f37a39f5a21614129d9b974385646c4539e789"
+    },
+    {
+      "path": "04 Learn by playing/Free Python Games.zip",
+      "bytes": 1545578,
+      "sha256": "c08c452ac0003e447e8d3e1d14faa6038bf52cf4f11d1071c2065f129df955f8"
+    },
+    {
+      "path": "04 Learn by playing/Reeborgs World - robot game.zip",
+      "bytes": 9538848,
+      "sha256": "4ac0cf4df18bc0ca31e29debe38273ed2c298cd7afef53968baab1cf96420cf6"
+    },
+    {
+      "path": "04 Learn by playing/Small text games.zip",
+      "bytes": 2183624,
+      "sha256": "da4efe02dbcc84751d6b00712e3057986a684deb3924b82e2094fdc1baab2273"
+    },
+    {
+      "path": "07 Big lists and roadmaps/Awesome Python applications.zip",
+      "bytes": 1614854,
+      "sha256": "28baa5e9a25467e6d4c0be840b0006cac14be4591f45a9c966f1fa67a41ca563"
+    },
+    {
+      "path": "07 Big lists and roadmaps/Awesome Python.zip",
+      "bytes": 555878,
+      "sha256": "47ac603325b1b2a2d9abcea425ee113997898d3360621ec97d4ffeff884bad16"
+    },
+    {
+      "path": "07 Big lists and roadmaps/OSSU free computer science degree.zip",
+      "bytes": 387298,
+      "sha256": "25361287c069719bf503ba80f9c94ca5bf729682b42de7ccb60aefd10bb24f3d"
+    }
+  ]
+}
