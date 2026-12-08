@@ -1,0 +1,148 @@
+{
+  "name": "2026-12-08_gamification-gamedev-pack",
+  "source": "Claude",
+  "created": "2026-12-08T21:12:49",
+  "note": "Gamification and game dev pack for a Python learning game on Android. Start with README.md, then the research file in 00 Read first.",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 4245,
+      "sha256": "248fd643c5047a0a2486dc2392efdb7f8c94095f00102db5e19b357cbf006fca"
+    },
+    {
+      "path": "00 Read first/Game Programming Patterns - full book.zip",
+      "bytes": 5808640,
+      "sha256": "bc49d3d064cf1ddec47322a8f0b8b127548936270337da6633f1c8a142039c23"
+    },
+    {
+      "path": "00 Read first/Research - Python learning game for Android.html",
+      "bytes": 32077,
+      "sha256": "698d34ec13f33cb095192368bf5bde1692db75b14de88b1a66c09cbdaa844e24"
+    },
+    {
+      "path": "00 Read first/Research - Python learning game for Android.md",
+      "bytes": 19368,
+      "sha256": "4384a04eede9fa091a772cd2e2ebf3d465d05728462542bdcb38309c264f7659"
+    },
+    {
+      "path": "03 Python on Android and web/BeeWare Briefcase template.zip",
+      "bytes": 26912,
+      "sha256": "0dbcc93688e863332678321b505ce1e0de00c4d70f28b4f05c0d6b14c5388968"
+    },
+    {
+      "path": "03 Python on Android and web/Chaquopy console - Android app with Python.zip",
+      "bytes": 165076,
+      "sha256": "3a35a192cf8e38b0e6635ab8608e75bfe366db480bb6ec651503bfefe152eb5e"
+    },
+    {
+      "path": "03 Python on Android and web/Pyxel - retro game engine.zip",
+      "bytes": 29067382,
+      "sha256": "d4018818403f5eeeacb424bff341da89ab062a03e7f78f0394d2119632c5b527"
+    },
+    {
+      "path": "03 Python on Android and web/py4godot examples - desktop only.zip",
+      "bytes": 15646213,
+      "sha256": "64e2c5739734b8545f1f0779b3409fc04843e4df30407ae52b266ec5d221695f"
+    },
+    {
+      "path": "03 Python on Android and web/pygbag - pygame in the browser.zip",
+      "bytes": 767743,
+      "sha256": "6790588173c79ba066f7f5a3a3da000f538a56c976d2ca2f6c041450af86e80a"
+    },
+    {
+      "path": "05 Game ideas and code/BASIC Computer Games - modern ports.zip",
+      "bytes": 3865256,
+      "sha256": "78009f7e60f152e17bb5ebb0ae7c8fff703790437b571d0efb13694958f65cf8"
+    },
+    {
+      "path": "05 Game ideas and code/Game Programming Patterns - code samples.zip",
+      "bytes": 64982,
+      "sha256": "01fcb6d9e5d5acb8e8a60d9de086a681d2a27606b6751936198516bd7070e8ce"
+    },
+    {
+      "path": "04 Story and dialogue tools/Dialogic - Godot dialogue.zip",
+      "bytes": 6248833,
+      "sha256": "5452550951041ebc48d4a6a61a29c41425bea4c88dbc980456582ddd07f176e0"
+    },
+    {
+      "path": "04 Story and dialogue tools/Godot Dialogue Manager.zip",
+      "bytes": 2436960,
+      "sha256": "49a164ff040afaf3007011c1dfb5f1414a4edb15fa50d00569237d9a68ee8b41"
+    },
+    {
+      "path": "04 Story and dialogue tools/Godot Open RPG.zip",
+      "bytes": 19016922,
+      "sha256": "e40039413f944c96cc4a1dabbd67cf53d7b54ebf3af033060c47087797d78883"
+    },
+    {
+      "path": "04 Story and dialogue tools/ink - narrative scripting.zip",
+      "bytes": 525715,
+      "sha256": "b2ecdfdbc278b5ce97079865c9a49bff5e05d76d6230d817e87d6112b1151369"
+    },
+    {
+      "path": "01 Learning apps to study/Git-it - challenge app.zip",
+      "bytes": 350771,
+      "sha256": "92950fd54abb6dfdac71deb4724ce9dcae0a5b01aa97313bf831c3ec0f7f7a1f"
+    },
+    {
+      "path": "01 Learning apps to study/Hedy - gradual Python.zip",
+      "bytes": 31190729,
+      "sha256": "0ba79c7e9f5346fda15b1b24f9f6b4c1a90f7da7331b68a9954d2125009da527"
+    },
+    {
+      "path": "01 Learning apps to study/Learn GDScript From Zero - Godot project.zip",
+      "bytes": 22407066,
+      "sha256": "b480832c27049b4a8de8614f9963e7547eb61a8e6b3b65e096b9eed3c15184bc"
+    },
+    {
+      "path": "01 Learning apps to study/Rustlings - exercise app.zip",
+      "bytes": 274724,
+      "sha256": "dd70e92937c072e9e4da51cac5c8968383b0091db19bb2840a2f1489ef0a0fd8"
+    },
+    {
+      "path": "01 Learning apps to study/futurecoder - Python course with visual debuggers.zip",
+      "bytes": 3498337,
+      "sha256": "91acc1aa9f6921bd91e8efddfe12b16d623b6d6010199904680edcdfb482bc06"
+    },
+    {
+      "path": "06 Big lists/Awesome Godot.zip",
+      "bytes": 32559,
+      "sha256": "69e7c01560b3edf9e42d21e24229e618eb79f04b277c0d057ebcb8d0e0c5cf25"
+    },
+    {
+      "path": "06 Big lists/Awesome gamedev - free tools and assets.zip",
+      "bytes": 29211,
+      "sha256": "4b4b2789dbd4868b44b4179882670c5c5c2322594fc10b4d664117a9321272b5"
+    },
+    {
+      "path": "06 Big lists/GameDev resources.zip",
+      "bytes": 53697,
+      "sha256": "5b8d7309943648cd15e9c6b3f7c0fe9d1882dfdaaafd12af1e3346681fa76baf"
+    },
+    {
+      "path": "06 Big lists/Games that teach coding - list.zip",
+      "bytes": 13812,
+      "sha256": "6eded8e7ffc924ec869a94bc220a38f484d33367de1f80ddd0e7ec48fcb08727"
+    },
+    {
+      "path": "06 Big lists/Learn to program - list.zip",
+      "bytes": 4216,
+      "sha256": "b2563e42c57a8177a2a8a6420bdd54e9dcefa55066467a35eea5d5cd61953dc3"
+    },
+    {
+      "path": "06 Big lists/Magic tools - game dev tools list.zip",
+      "bytes": 98920,
+      "sha256": "b2773db9a05dd5b4c8ad86e112e941a07285d928cd8d1cc34ddc2750cb3ac538"
+    },
+    {
+      "path": "06 Big lists/Open source games list.zip",
+      "bytes": 21413,
+      "sha256": "7b97e349c3dc4f36ddcd8e1d228d6d8b3e0175c6954ebba5b943cda7eb1d7ac3"
+    },
+    {
+      "path": "02 Code input on phones/js-parsons - Parsons puzzle library.zip",
+      "bytes": 265738,
+      "sha256": "3796361ac7d2f2feb919cf5c50eb7f8e90a622a73297535d4467dccb97f99c5e"
+    }
+  ]
+}

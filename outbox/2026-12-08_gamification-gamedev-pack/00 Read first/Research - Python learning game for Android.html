@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="" xml:lang="">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>Python learning game for Android: research</title>
+  <style>
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      background-color: #1a1a1a;
+      border: none;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    .display.math{display: block; text-align: center; margin: 0.5rem auto;}
+  </style>
+</head>
+<body>
+<header id="title-block-header">
+<h1 class="title">Python learning game for Android: research</h1>
+</header>
+<nav id="TOC" role="doc-toc">
+<ul>
+<li><a href="#a-game-or-gamified-app-for-learning-python-on-android"
+id="toc-a-game-or-gamified-app-for-learning-python-on-android">A game or
+gamified app for learning Python on Android</a>
+<ul>
+<li><a href="#the-short-version" id="toc-the-short-version">The short
+version</a></li>
+<li><a href="#1-who-youd-be-competing-with"
+id="toc-1-who-youd-be-competing-with">1. Who you'd be competing with</a>
+<ul>
+<li><a href="#lesson-apps" id="toc-lesson-apps">Lesson apps</a></li>
+<li><a href="#games-that-teach-programming"
+id="toc-games-that-teach-programming">Games that teach
+programming</a></li>
+<li><a
+href="#open-source-learning-apps-in-this-pack-so-you-can-open-them-and-see-how-theyre-built"
+id="toc-open-source-learning-apps-in-this-pack-so-you-can-open-them-and-see-how-theyre-built">Open-source
+learning apps (in this pack, so you can open them and see how they're
+built)</a></li>
+</ul></li>
+<li><a href="#2-gaps-what-learners-say-is-missing"
+id="toc-2-gaps-what-learners-say-is-missing">2. Gaps: what learners say
+is missing</a></li>
+<li><a href="#3-what-the-research-says-about-gamification"
+id="toc-3-what-the-research-says-about-gamification">3. What the
+research says about gamification</a>
+<ul>
+<li><a href="#effect-sizes" id="toc-effect-sizes">Effect sizes</a></li>
+<li><a href="#streaks" id="toc-streaks">Streaks</a></li>
+<li><a href="#frameworks-worth-reading"
+id="toc-frameworks-worth-reading">Frameworks worth reading</a></li>
+</ul></li>
+<li><a href="#4-typing-code-on-a-phone"
+id="toc-4-typing-code-on-a-phone">4. Typing code on a phone</a></li>
+<li><a href="#5-how-to-run-python-on-android"
+id="toc-5-how-to-run-python-on-android">5. How to run Python on
+Android</a></li>
+<li><a href="#6-twelve-ideas-to-react-to"
+id="toc-6-twelve-ideas-to-react-to">6. Twelve ideas to react to</a></li>
+<li><a href="#7-questions-to-untangle-before-you-start"
+id="toc-7-questions-to-untangle-before-you-start">7. Questions to
+untangle before you start</a></li>
+<li><a href="#sources" id="toc-sources">Sources</a></li>
+</ul></li>
+</ul>
+</nav>
+<h1 id="a-game-or-gamified-app-for-learning-python-on-android">A game or
+gamified app for learning Python on Android</h1>
+<p>Research notes, 8 December 2026. Written for planning your own
+project: who is already doing this, what learners complain about, what
+the research says about gamification, how to run Python on a phone, and
+12 ideas to react to.</p>
+<p>How sure each claim is: lines with a source link were checked today.
+Lines marked [not checked] come from general knowledge and need a quick
+check before you rely on them.</p>
+<h2 id="the-short-version">The short version</h2>
+<ol type="1">
+<li>The market is full of short-lesson apps (Mimo, Sololearn, Enki,
+Coddy, Programiz). They all copy Duolingo: tiny lessons, XP, streaks, a
+subscription.</li>
+<li>The games that teach programming well (Human Resource Machine, while
+True: learn(), The Farmer Was Replaced) either don't use Python or
+aren't on phones. The Farmer Was Replaced is the closest thing to what
+you describe, and it is PC only.</li>
+<li>Learners keep raising the same problems: the sandbox isn't real
+Python, nothing works offline, typing code on a phone is painful, and
+they finish every lesson but still can't build anything.</li>
+<li>The research on gamification says levels and progression help
+learning. Points, badges and leaderboards matter much less. Streaks keep
+people opening the app, which is a different thing from learning.</li>
+<li>A story-driven, choice-based Python game on Android, with real
+Python, offline, and phone-friendly code input, is a real gap as far as
+I could find.</li>
+</ol>
+<h2 id="1-who-youd-be-competing-with">1. Who you'd be competing
+with</h2>
+<h3 id="lesson-apps">Lesson apps</h3>
+<table>
+<thead>
+<tr class="header">
+<th>App</th>
+<th>Approach</th>
+<th>Money</th>
+<th>What people say</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mimo</td>
+<td>Short lessons, XP, streaks, AI help, portfolio projects. Google Play
+Editor's Choice.</td>
+<td>Free tier, Pro and Max plans. Web access needs Max.</td>
+<td>Polished. Many reviews praise clear explanations.</td>
+</tr>
+<tr class="even">
+<td>Sololearn</td>
+<td>20+ languages, community, code playground, head-to-head coding
+battles.</td>
+<td>Free basics, Pro about $48 to $80 a year.</td>
+<td>Paywall complaints. One reviewer calls it "a game with coding
+elements".</td>
+</tr>
+<tr class="odd">
+<td>Enki</td>
+<td>AI coach builds a short daily workout.</td>
+<td>Learn Mode about $39 to $60 a year.</td>
+<td>Aimed at working professionals.</td>
+</tr>
+<tr class="even">
+<td>Coddy</td>
+<td>Real code from the first lesson, markets itself as "Duolingo for
+coding", 18+ languages.</td>
+<td>Free, cheap Pro (US $9.99 a year for its Python app).</td>
+<td>Newer, pushing hard on price.</td>
+</tr>
+<tr class="odd">
+<td>Programiz Learn Python</td>
+<td>Python only.</td>
+<td>Cheap one-off upgrade.</td>
+<td>Budget pick.</td>
+</tr>
+<tr class="even">
+<td>Programming Hub</td>
+<td>Run real examples.</td>
+<td>Pro $6.99 a month.</td>
+<td>Called "too basic" by advanced users.</td>
+</tr>
+<tr class="odd">
+<td>Brilliant</td>
+<td>Concepts through puzzles and visuals.</td>
+<td>Subscription.</td>
+<td>Good for understanding, no real coding environment.</td>
+</tr>
+<tr class="even">
+<td>Pydroid 3</td>
+<td>A Python editor, not a course. Rated 4.4.</td>
+<td>Free with ads.</td>
+<td>Where people go after the lesson apps.</td>
+</tr>
+<tr class="odd">
+<td>Grasshopper (Google)</td>
+<td>Puzzle-style JavaScript lessons.</td>
+<td>Was free.</td>
+<td>Shut down 15 June 2023 after 1.6 million installs.</td>
+</tr>
+</tbody>
+</table>
+<p>Sources: Coddy's comparison (<a
+href="https://coddy.tech/vs/best-coding-apps">https://coddy.tech/vs/best-coding-apps</a>),
+Mimo's own comparisons (<a
+href="https://mimo.org/blog/coding-apps-for-beginners">https://mimo.org/blog/coding-apps-for-beginners</a>,
+<a
+href="https://mimo.org/blog/mimo-vs-sololearn">https://mimo.org/blog/mimo-vs-sololearn</a>),
+Play Store search results, Product Hunt reviews of Sololearn, Chrome
+Unboxed on Grasshopper. Mimo and Coddy each wrote their own comparison,
+so treat their rankings as marketing.</p>
+<p>The Grasshopper shutdown matters for you in two ways. It showed
+demand (1.6 million installs for a free, puzzle-like app), and Google's
+exit left free beginner learners with fewer options.</p>
+<h3 id="games-that-teach-programming">Games that teach programming</h3>
+<table>
+<thead>
+<tr class="header">
+<th>Game</th>
+<th>Platforms</th>
+<th>Language</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Human Resource Machine</td>
+<td>Android ($4.99), iOS, PC, Switch</td>
+<td>Visual, assembly-like commands</td>
+<td>Rated 4.8 on Play. You automate an office worker. Teaches logic, not
+Python.</td>
+</tr>
+<tr class="even">
+<td>while True: learn()</td>
+<td>Android ($3.49), iOS, PC, consoles</td>
+<td>Prepared visual blocks, no typing</td>
+<td>Machine-learning theme with a cat. Players complain about bugs.</td>
+</tr>
+<tr class="odd">
+<td>The Farmer Was Replaced</td>
+<td>PC only (Steam)</td>
+<td>Python-like subset, saved as .py files</td>
+<td>Overwhelmingly Positive, about 8,600 reviews. Continuous progression
+instead of levels. A tech tree unlocks new commands.</td>
+</tr>
+<tr class="even">
+<td>Bitburner</td>
+<td>Free, PC and browser</td>
+<td>JavaScript</td>
+<td>Idle hacker game with real code.</td>
+</tr>
+<tr class="odd">
+<td>AlgoRun</td>
+<td>Android, iOS, free</td>
+<td>Visual commands</td>
+<td>Simple algorithm puzzles.</td>
+</tr>
+<tr class="even">
+<td>Rodocodo</td>
+<td>Android, iOS, web</td>
+<td>Kids' visual coding</td>
+<td>For schools.</td>
+</tr>
+<tr class="odd">
+<td>TIS-100, Exapunks, Shenzhen I/O</td>
+<td>PC</td>
+<td>Made-up assembly</td>
+<td>For people who already like programming [not checked for
+mobile].</td>
+</tr>
+<tr class="even">
+<td>CodeCombat</td>
+<td>Browser</td>
+<td>Python and JavaScript</td>
+<td>Fantasy RPG where you type real code. Open source.</td>
+</tr>
+</tbody>
+</table>
+<p>The Farmer Was Replaced is worth studying closely. It proves people
+will pay for and love a calm, systems-based game where you write
+Python-like code. Its creator, Timon Herzog, is a solo developer. It has
+no phone version.</p>
+<h3
+id="open-source-learning-apps-in-this-pack-so-you-can-open-them-and-see-how-theyre-built">Open-source
+learning apps (in this pack, so you can open them and see how they're
+built)</h3>
+<ul>
+<li>Learn GDScript From Zero by GDQuest: a free app that teaches coding
+inside Godot. It's a Godot 4 project, so you can open it in your engine
+and see how lessons, code checking and the practice screen are put
+together. The closest technical model for you if you build in
+Godot.</li>
+<li>Hedy: Python taught in gradual levels, where the syntax gets
+stricter level by level. A good model for "fading" difficulty.</li>
+<li>futurecoder: a full Python course with built-in visual debuggers,
+free, no account.</li>
+<li>Rustlings and Git-it: small exercise apps people love. Look at how
+they give feedback.</li>
+</ul>
+<h2 id="2-gaps-what-learners-say-is-missing">2. Gaps: what learners say
+is missing</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Complaint</th>
+<th>Evidence</th>
+<th>What it means for your design</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>The sandbox isn't real Python, and nothing works offline</td>
+<td>A developer who quit Mimo wrote that most apps run code in "a fake
+little sandbox" and are useless on a bus or in a dead zone (<a
+href="https://dev.to/xmadmaxdx/why-i-stopped-using-mimo-and-built-my-own-python-app-5dld">https://dev.to/xmadmaxdx/why-i-stopped-using-mimo-and-built-my-own-python-app-5dld</a>).</td>
+<td>Run real Python on the device (see section 5). This matters even
+more in Iran, with unstable internet.</td>
+</tr>
+<tr class="even">
+<td>Typing code on a phone is painful</td>
+<td>Autocorrect fights syntax; commenters say you need the muscle memory
+of typing to really learn (SitePoint, AlgoCademy).</td>
+<td>Don't make people type everything. Use tiles, blanks and a code
+keyboard (section 4).</td>
+</tr>
+<tr class="odd">
+<td>Tutorial hell</td>
+<td>Learners finish every guided exercise and still can't start their
+own project (dev.to roundup).</td>
+<td>Every chapter should end with something the player built and can
+keep or share.</td>
+</tr>
+<tr class="even">
+<td>Game layer without learning</td>
+<td>"Now it's just a game with coding elements" (Product Hunt,
+Sololearn).</td>
+<td>The game mechanics must be the code. Points stuck on top of quizzes
+don't count.</td>
+</tr>
+<tr class="odd">
+<td>Paywalls and subscriptions</td>
+<td>Repeated in reviews of Sololearn and others.</td>
+<td>A one-off price, or free with fair limits, would stand out.</td>
+</tr>
+<tr class="even">
+<td>Streak pressure</td>
+<td>See section 3.</td>
+<td>Keep a gentle habit tracker, but drop the guilt.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="3-what-the-research-says-about-gamification">3. What the
+research says about gamification</h2>
+<h3 id="effect-sizes">Effect sizes</h3>
+<ul>
+<li>Programming specifically: a 2023 multi-level meta-analysis of
+gamification in programming courses found a medium effect (Cohen's d =
+0.4). The gain came mainly from levels. Points, badges, avatars and
+leaderboards didn't carry it. Costa, Computer Applications in
+Engineering Education. Free PDF: <a
+href="https://repositorio.iscte-iul.pt/bitstream/10071/29213/1/article_95533.pdf">https://repositorio.iscte-iul.pt/bitstream/10071/29213/1/article_95533.pdf</a></li>
+<li>All education: Sailer and Homner (2020) found gamification helps
+learning, and that effects on behaviour were stronger when the design
+included game fiction (a story world) and social interaction.
+Competition combined with collaboration worked better than competition
+alone. <a
+href="https://link.springer.com/article/10.1007/s10648-019-09498-w">https://link.springer.com/article/10.1007/s10648-019-09498-w</a></li>
+<li>Other meta-analyses: g = 0.46 in formal education (<a
+href="https://link.springer.com/10.1007/s11423-020-09807-z">https://link.springer.com/10.1007/s11423-020-09807-z</a>)
+and g = 0.82 across 41 studies (<a
+href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10591086/">https://pmc.ncbi.nlm.nih.gov/articles/PMC10591086/</a>),
+both open.</li>
+<li>Intrinsic motivation: only a small effect (g = 0.26 across 35
+interventions). Gamification helps people do the work. It doesn't
+reliably make them love it. <a
+href="https://link.springer.com/article/10.1007/s11423-023-10337-7">https://link.springer.com/article/10.1007/s11423-023-10337-7</a></li>
+</ul>
+<p>What to take from it: build progression and story into the structure.
+Treat badges and leaderboards as decoration.</p>
+<h3 id="streaks">Streaks</h3>
+<ul>
+<li>A study in the Journal of Consumer Research found people start
+caring more about the streak than the activity, and people who break a
+streak are more likely to quit the platform entirely (summarised by The
+Decision Lab: <a
+href="https://thedecisionlab.com/insights/consumer-insights/streak-creep-the-perils-of-too-much-gamification">https://thedecisionlab.com/insights/consumer-insights/streak-creep-the-perils-of-too-much-gamification</a>).</li>
+<li>Mobbin studied 859 streak designs. Almost all count days opened, not
+learning. Duolingo itself found that lowering the bar to one lesson kept
+over 40% more people on a 7-day streak, which shows the streak protects
+itself more than the learning (<a
+href="https://mobbin.com/blog/streaks-are-about-losing-a-study-of-859-streak-designs">https://mobbin.com/blog/streaks-are-about-losing-a-study-of-859-streak-designs</a>).</li>
+<li>Duolingo openly says its streak uses loss aversion (<a
+href="https://blog.duolingo.com/how-duolingo-streak-builds-habit">https://blog.duolingo.com/how-duolingo-streak-builds-habit</a>).</li>
+</ul>
+<p>Here I disagree with copying the market. Every competitor uses a
+fear-based streak. A game that rewards progress in the story instead,
+and doesn't punish a missed day, is both kinder and a clearer point of
+difference. The case for streaks is that they do raise daily opens, and
+daily practice helps memory. A middle option: count weekly practice,
+with built-in rest days.</p>
+<h3 id="frameworks-worth-reading">Frameworks worth reading</h3>
+<ul>
+<li>MDA (Mechanics, Dynamics, Aesthetics), Hunicke, LeBlanc and Zubek,
+2004. Short and free: <a
+href="https://users.cs.northwestern.edu/~hunicke/MDA.pdf">https://users.cs.northwestern.edu/~hunicke/MDA.pdf</a>
+[not checked today]</li>
+<li>Self-Determination Theory: people stay motivated when they feel
+autonomy, competence and relatedness. Most gamification research uses it
+as the lens.</li>
+<li>Octalysis by Yu-kai Chou: 8 "core drives". Its split between "white
+hat" drives (meaning, creativity, mastery) and "black hat" drives
+(scarcity, loss, unpredictability) is a useful ethics check. Overview:
+<a
+href="https://yukaichou.com/gamification-examples/octalysis-complete-gamification-framework/">https://yukaichou.com/gamification-examples/octalysis-complete-gamification-framework/</a>
+[not checked today]</li>
+<li>Player motivation models: Quantic Foundry (already in your 1001
+Nights research).</li>
+</ul>
+<h2 id="4-typing-code-on-a-phone">4. Typing code on a phone</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Method</th>
+<th>How it works</th>
+<th>Evidence or example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Parsons problems</td>
+<td>Drag mixed-up lines of real code into the right order (and indent
+them).</td>
+<td>Systematic review: Ericson et al. 2022 (<a
+href="https://acris.aalto.fi/ws/portalfiles/portal/131069230/Parsons_Problems_and_Beyond_-_Systematic_Literature_Review_and_Empirical_Study_Designs_.pdf">https://acris.aalto.fi/ws/portalfiles/portal/131069230/Parsons_Problems_and_Beyond_-_Systematic_Literature_Review_and_Empirical_Study_Designs_.pdf</a>).
+Offering a Parsons version when students are stuck cut the time to solve
+write-code problems (ICER 2022, <a
+href="https://par.nsf.gov/servlets/purl/10432947">https://par.nsf.gov/servlets/purl/10432947</a>).</td>
+</tr>
+<tr class="even">
+<td>Parsons plus "why" menus</td>
+<td>After ordering the code, pick from a menu why it works.</td>
+<td>PyKinetic, a mobile Python tutor from the University of Canterbury:
+effective, especially for beginners with low prior knowledge (Fabic,
+Mitrovic and Neshatian 2019). Thesis free at <a
+href="https://core.ac.uk/download/237503305.pdf">https://core.ac.uk/download/237503305.pdf</a></td>
+</tr>
+<tr class="odd">
+<td>Fill in the blank</td>
+<td>Real code with a gap; tap a token chip to fill it.</td>
+<td>Used by Mimo and Sololearn.</td>
+</tr>
+<tr class="even">
+<td>Code keyboard</td>
+<td>Extra row with <code>:</code> <code>()</code> <code>[]</code>
+<code>=</code> and indent/outdent keys, autocorrect off.</td>
+<td>DataCamp's mobile app has one.</td>
+</tr>
+<tr class="odd">
+<td>Blocks that turn into text</td>
+<td>Start with blocks, show the Python text under them, then fade the
+blocks.</td>
+<td>Common in kids' tools [not checked].</td>
+</tr>
+</tbody>
+</table>
+<p>Suggested ladder for your game: read code, then reorder it (Parsons),
+then fill blanks, then write short lines with the code keyboard. Each
+new idea climbs the ladder again. The js-parsons library in this pack is
+open source and works in a web view.</p>
+<h2 id="5-how-to-run-python-on-android">5. How to run Python on
+Android</h2>
+<p>Android has no Python built in. The Python docs say the only way is
+to embed an interpreter inside your app (<a
+href="https://docs.python.org/using/android.html">https://docs.python.org/using/android.html</a>).</p>
+<table>
+<thead>
+<tr class="header">
+<th>Route</th>
+<th>How</th>
+<th>Good</th>
+<th>Bad</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>A. Web app with Pyodide</td>
+<td>Real CPython compiled to WebAssembly, running in the browser. Make
+it an installable web app (PWA) that caches itself for offline use, or
+wrap it as an Android app.</td>
+<td>Real Python, works offline once cached, one codebase for Android,
+iOS and desktop. A demo of an installable offline PyScript app: <a
+href="https://www.github.com/jhanley-com/pyscript_pwa_demo_1">https://www.github.com/jhanley-com/pyscript_pwa_demo_1</a>.
+An iOS app built on Pyodide (Pyodios) reached the App Store in April
+2026.</td>
+<td>First load is heavy (tens of MB). Game feel depends on your web
+skills.</td>
+</tr>
+<tr class="even">
+<td>B. Godot game plus Pyodide in a web view</td>
+<td>Godot draws the game; a web view plugin on Android (or
+JavaScriptBridge in a web export) runs the Python.</td>
+<td>You stay in your engine.</td>
+<td>Wiring Godot to a web view is fiddly [not checked: which Android web
+view plugins are current]. py4godot, the Python plugin for Godot, only
+works on Windows, Linux and Mac, not Android (<a
+href="https://godotengine.org/asset-library/asset/3234">https://godotengine.org/asset-library/asset/3234</a>).</td>
+</tr>
+<tr class="odd">
+<td>C. Your own mini-Python inside Godot</td>
+<td>Write a small interpreter for a Python subset in GDScript, as The
+Farmer Was Replaced does with its own language.</td>
+<td>Full control, tiny app, works offline, you decide what errors
+say.</td>
+<td>Not real Python, and building an interpreter is real work. A subset
+of variables, if, for, while and functions is doable with an AI coding
+partner.</td>
+</tr>
+<tr class="even">
+<td>D. Native Android with Chaquopy</td>
+<td>Android Studio app (Kotlin) with Python embedded. Starter app in
+this pack (chaquopy-console).</td>
+<td>Real Python, native performance.</td>
+<td>Means learning Android Studio and Kotlin. Farthest from your current
+tools.</td>
+</tr>
+<tr class="odd">
+<td>E. Make the game in Python</td>
+<td>Pyxel (retro engine, web export) or pygame via pygbag, which runs
+pygame games in a mobile browser. Both in this pack.</td>
+<td>The whole thing is Python, good for your own learning.</td>
+<td>Harder to make it feel like a polished mobile product.</td>
+</tr>
+</tbody>
+</table>
+<p>My recommendation, open to debate: prototype with route A or C. If
+the game is mostly story and puzzles, C in Godot keeps everything in one
+tool you know, and The Farmer Was Replaced shows a subset is enough. If
+"real Python" is your main selling point, go with A. B sounds like the
+best of both, but it's the most likely to eat weeks in plumbing.</p>
+<p>Publishing: Google Play Console has not accepted developers based in
+Iran because of sanctions; Iranian stores such as Cafe Bazaar and Myket
+are the local route [not checked today]. If you register from the UAE,
+Play should be open to you.</p>
+<h2 id="6-twelve-ideas-to-react-to">6. Twelve ideas to react to</h2>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>Idea</th>
+<th>Core loop</th>
+<th>Code input</th>
+<th>Hook</th>
+<th>Gap it fills</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td>Stories within stories</td>
+<td>A storyteller survives by telling tales. Each nested tale is a
+function call, and the call stack is drawn as tales inside tales.
+Recursion becomes a story that tells itself.</td>
+<td>Parsons, then blanks</td>
+<td>Frame narrative as a visual model of the call stack</td>
+<td>Story-driven Python on mobile. Links to your 1001 Nights
+research.</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Kitchen tickets</td>
+<td>Orders arrive; you write recipes as functions with ingredients as
+parameters; loops run the line.</td>
+<td>Tiles, then code keyboard</td>
+<td>Watching your function cook a full service</td>
+<td>Visual mental model for functions and loops</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Case files</td>
+<td>A detective game where evidence is data. Filter logs with
+<code>if</code> and <code>for</code> to find the lie. Choices change who
+you accuse.</td>
+<td>Blanks, then short lines</td>
+<td>Detroit-style branching with consequences</td>
+<td>Problem solving rather than syntax drills</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>The phone in the drawer</td>
+<td>You find someone's old phone; its apps are broken Python scripts.
+Fix them to unlock messages and the story.</td>
+<td>Code keyboard inside a fake phone OS</td>
+<td>Diegetic UI: the phone you hold is the game</td>
+<td>Learning that feels like a story, not a course</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Pocket garden</td>
+<td>A mobile, story-light take on The Farmer Was Replaced: automate a
+garden with real Python.</td>
+<td>Tiles that turn into text</td>
+<td>Calm automation, things keep growing</td>
+<td>The Farmer Was Replaced has no phone version</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Code to canvas</td>
+<td>Python draws posters, patterns and type experiments. Each lesson
+ends with art you can export.</td>
+<td>Fill in the blank with sliders for numbers</td>
+<td>Shareable output</td>
+<td>Designers learning Python; tutorial hell</td>
+</tr>
+<tr class="odd">
+<td>7</td>
+<td>Memory house</td>
+<td>Variables are labelled boxes in rooms of a house; lists are shelves;
+watch them change line by line.</td>
+<td>Read and predict, then edit</td>
+<td>Python Tutor turned into a cosy space</td>
+<td>Visual learners</td>
+</tr>
+<tr class="even">
+<td>8</td>
+<td>Bug of the day</td>
+<td>A daily five-minute broken snippet. Fix it, then pick why it was
+broken from a menu.</td>
+<td>Parsons with "why" menus</td>
+<td>Small daily habit without a guilt streak</td>
+<td>Based directly on the PyKinetic evidence</td>
+</tr>
+<tr class="odd">
+<td>9</td>
+<td>Town of scripts</td>
+<td>An idle game: automations you write keep running while you're away
+and grow a town.</td>
+<td>Short lines</td>
+<td>Your code works for you overnight</td>
+<td>Idle loop with real code</td>
+</tr>
+<tr class="even">
+<td>10</td>
+<td>Two-player relay</td>
+<td>Two learners each write half a program to solve a shared
+puzzle.</td>
+<td>Tiles</td>
+<td>Collaboration instead of leaderboards</td>
+<td>Research says social play plus collaboration helps</td>
+</tr>
+<tr class="odd">
+<td>11</td>
+<td>Persian-first Python</td>
+<td>A beginner path with Persian explanations and English code.</td>
+<td>Any</td>
+<td>A large audience with few native options [not checked]</td>
+<td>Local market gap, if it's real</td>
+</tr>
+<tr class="even">
+<td>12</td>
+<td>Learn by modding</td>
+<td>Start with a tiny finished game; each lesson changes one rule in its
+Python code.</td>
+<td>Edit numbers, then logic</td>
+<td>You break and fix a real game</td>
+<td>Gets people past lessons and into their own projects</td>
+</tr>
+</tbody>
+</table>
+<h2 id="7-questions-to-untangle-before-you-start">7. Questions to
+untangle before you start</h2>
+<ol type="1">
+<li>Who is it for first: you, absolute beginners in general, designers,
+or Persian speakers? Each one leads to a different first chapter.</li>
+<li>Is "real Python" a must, or is a Python-like subset enough for
+version 1? This one decides your technical route.</li>
+<li>Game first or app first? A game sells on story and feel; an app
+sells on curriculum and progress.</li>
+<li>How much story can you write and draw alongside your other games (A
+Toast to Whom?, Room Service, The Nights We Tell)? Could this become a
+mechanic inside one of them instead of a new project?</li>
+<li>What is the smallest thing you could test in two weeks? For example,
+one chapter of idea 1 or 8 with five Parsons puzzles, played by three
+beginners.</li>
+</ol>
+<h2 id="sources">Sources</h2>
+<p>All links appear next to the claims above. Main ones:</p>
+<ul>
+<li>Coddy, Best coding apps 2026: <a
+href="https://coddy.tech/vs/best-coding-apps">https://coddy.tech/vs/best-coding-apps</a></li>
+<li>Mimo blog comparisons: <a
+href="https://mimo.org/blog/coding-apps-for-beginners">https://mimo.org/blog/coding-apps-for-beginners</a>
+and <a
+href="https://mimo.org/blog/mimo-vs-sololearn">https://mimo.org/blog/mimo-vs-sololearn</a></li>
+<li>Why I stopped using Mimo: <a
+href="https://dev.to/xmadmaxdx/why-i-stopped-using-mimo-and-built-my-own-python-app-5dld">https://dev.to/xmadmaxdx/why-i-stopped-using-mimo-and-built-my-own-python-app-5dld</a></li>
+<li>Grasshopper shutdown: <a
+href="https://chromeunboxed.com/google-shutting-down-grasshopper-coding-app">https://chromeunboxed.com/google-shutting-down-grasshopper-coding-app</a></li>
+<li>The Farmer Was Replaced on Steam: <a
+href="https://store.steampowered.com/app/2060160/The_Farmer_Was_Replaced/">https://store.steampowered.com/app/2060160/The_Farmer_Was_Replaced/</a></li>
+<li>Human Resource Machine and while True: learn() on Android: <a
+href="https://www.bluestacks.com/blog/bluestacks-roundups/top-programmers-android-games-en.html">https://www.bluestacks.com/blog/bluestacks-roundups/top-programmers-android-games-en.html</a></li>
+<li>Costa 2023 meta-analysis: <a
+href="https://repositorio.iscte-iul.pt/bitstream/10071/29213/1/article_95533.pdf">https://repositorio.iscte-iul.pt/bitstream/10071/29213/1/article_95533.pdf</a></li>
+<li>Sailer and Homner 2020: <a
+href="https://link.springer.com/article/10.1007/s10648-019-09498-w">https://link.springer.com/article/10.1007/s10648-019-09498-w</a></li>
+<li>Streak research summary: <a
+href="https://thedecisionlab.com/insights/consumer-insights/streak-creep-the-perils-of-too-much-gamification">https://thedecisionlab.com/insights/consumer-insights/streak-creep-the-perils-of-too-much-gamification</a></li>
+<li>Mobbin streak study: <a
+href="https://mobbin.com/blog/streaks-are-about-losing-a-study-of-859-streak-designs">https://mobbin.com/blog/streaks-are-about-losing-a-study-of-859-streak-designs</a></li>
+<li>Parsons problems review: <a
+href="https://acris.aalto.fi/ws/portalfiles/portal/131069230/Parsons_Problems_and_Beyond_-_Systematic_Literature_Review_and_Empirical_Study_Designs_.pdf">https://acris.aalto.fi/ws/portalfiles/portal/131069230/Parsons_Problems_and_Beyond_-_Systematic_Literature_Review_and_Empirical_Study_Designs_.pdf</a></li>
+<li>PyKinetic thesis: <a
+href="https://core.ac.uk/download/237503305.pdf">https://core.ac.uk/download/237503305.pdf</a></li>
+<li>Python on Android (official docs): <a
+href="https://docs.python.org/using/android.html">https://docs.python.org/using/android.html</a></li>
+<li>py4godot: <a
+href="https://godotengine.org/asset-library/asset/3234">https://godotengine.org/asset-library/asset/3234</a></li>
+<li>Offline PyScript app demo: <a
+href="https://www.github.com/jhanley-com/pyscript_pwa_demo_1">https://www.github.com/jhanley-com/pyscript_pwa_demo_1</a></li>
+</ul>
+</body>
+</html>
